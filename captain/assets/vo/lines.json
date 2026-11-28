@@ -1,0 +1,651 @@
+[
+ {
+  "i": 0,
+  "id": "h1",
+  "text": "Center field looks like the easiest spot in the outfield. Until you realize how much ground one player has to cover.",
+  "spoken": "Center field looks like the easiest spot in the outfield. Until you realize how much ground one player has to cover.",
+  "dur": 4.971,
+  "words": [
+   {
+    "w": "Center",
+    "start": 0.09,
+    "end": 0.315
+   },
+   {
+    "w": "field",
+    "start": 0.39,
+    "end": 0.59
+   },
+   {
+    "w": "looks",
+    "start": 0.64,
+    "end": 0.765
+   },
+   {
+    "w": "like",
+    "start": 0.79,
+    "end": 0.915
+   },
+   {
+    "w": "the",
+    "start": 0.94,
+    "end": 1.04
+   },
+   {
+    "w": "easiest",
+    "start": 1.165,
+    "end": 1.415
+   },
+   {
+    "w": "spot",
+    "start": 1.465,
+    "end": 1.715
+   },
+   {
+    "w": "in",
+    "start": 1.74,
+    "end": 1.79
+   },
+   {
+    "w": "the",
+    "start": 1.79,
+    "end": 1.84
+   },
+   {
+    "w": "outfield.",
+    "start": 1.89,
+    "end": 2.615
+   },
+   {
+    "w": "Until",
+    "start": 2.74,
+    "end": 2.915
+   },
+   {
+    "w": "you",
+    "start": 2.94,
+    "end": 3.015
+   },
+   {
+    "w": "realize",
+    "start": 3.065,
+    "end": 3.39
+   },
+   {
+    "w": "how",
+    "start": 3.44,
+    "end": 3.54
+   },
+   {
+    "w": "much",
+    "start": 3.565,
+    "end": 3.69
+   },
+   {
+    "w": "ground",
+    "start": 3.74,
+    "end": 3.99
+   },
+   {
+    "w": "one",
+    "start": 4.04,
+    "end": 4.19
+   },
+   {
+    "w": "player",
+    "start": 4.24,
+    "end": 4.44
+   },
+   {
+    "w": "has",
+    "start": 4.465,
+    "end": 4.54
+   },
+   {
+    "w": "to",
+    "start": 4.565,
+    "end": 4.615
+   },
+   {
+    "w": "cover.",
+    "start": 4.665,
+    "end": 4.971
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "id": "p1",
+  "text": "First, center fielders have to cover the biggest area. A ball hit into either gap can quickly become an extra-base hit.",
+  "spoken": "First, center fielders have to cover the biggest area. A ball hit into either gap can quickly become an extra-base hit.",
+  "dur": 4.864,
+  "words": [
+   {
+    "w": "First,",
+    "start": 0.073,
+    "end": 0.373
+   },
+   {
+    "w": "center",
+    "start": 0.473,
+    "end": 0.623
+   },
+   {
+    "w": "fielders",
+    "start": 0.673,
+    "end": 0.948
+   },
+   {
+    "w": "have",
+    "start": 0.973,
+    "end": 1.073
+   },
+   {
+    "w": "to",
+    "start": 1.098,
+    "end": 1.148
+   },
+   {
+    "w": "cover",
+    "start": 1.198,
+    "end": 1.373
+   },
+   {
+    "w": "the",
+    "start": 1.398,
+    "end": 1.448
+   },
+   {
+    "w": "biggest",
+    "start": 1.523,
+    "end": 1.723
+   },
+   {
+    "w": "area.",
+    "start": 1.823,
+    "end": 2.473
+   },
+   {
+    "w": "A",
+    "start": 2.473,
+    "end": 2.473
+   },
+   {
+    "w": "ball",
+    "start": 2.523,
+    "end": 2.698
+   },
+   {
+    "w": "hit",
+    "start": 2.723,
+    "end": 2.823
+   },
+   {
+    "w": "into",
+    "start": 2.873,
+    "end": 2.998
+   },
+   {
+    "w": "either",
+    "start": 3.073,
+    "end": 3.223
+   },
+   {
+    "w": "gap",
+    "start": 3.273,
+    "end": 3.448
+   },
+   {
+    "w": "can",
+    "start": 3.473,
+    "end": 3.548
+   },
+   {
+    "w": "quickly",
+    "start": 3.598,
+    "end": 3.873
+   },
+   {
+    "w": "become",
+    "start": 3.898,
+    "end": 4.148
+   },
+   {
+    "w": "an",
+    "start": 4.148,
+    "end": 4.173
+   },
+   {
+    "w": "extra-base",
+    "start": 4.248,
+    "end": 4.648
+   },
+   {
+    "w": "hit.",
+    "start": 4.698,
+    "end": 4.864
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "id": "p2",
+  "text": "But getting there isn\u2019t just about speed. Great center fielders read the ball off the bat and recognize its trajectory immediately.",
+  "spoken": "But getting there isn't just about speed. Great center fielders read the ball off the bat and recognize its trajectory immediately.",
+  "dur": 5.547,
+  "words": [
+   {
+    "w": "But",
+    "start": 0.023,
+    "end": 0.123
+   },
+   {
+    "w": "getting",
+    "start": 0.148,
+    "end": 0.323
+   },
+   {
+    "w": "there",
+    "start": 0.348,
+    "end": 0.473
+   },
+   {
+    "w": "isn't",
+    "start": 0.548,
+    "end": 0.673
+   },
+   {
+    "w": "just",
+    "start": 0.698,
+    "end": 0.848
+   },
+   {
+    "w": "about",
+    "start": 0.873,
+    "end": 1.023
+   },
+   {
+    "w": "speed.",
+    "start": 1.073,
+    "end": 1.698
+   },
+   {
+    "w": "Great",
+    "start": 1.873,
+    "end": 2.023
+   },
+   {
+    "w": "center",
+    "start": 2.073,
+    "end": 2.298
+   },
+   {
+    "w": "fielders",
+    "start": 2.373,
+    "end": 2.748
+   },
+   {
+    "w": "read",
+    "start": 2.798,
+    "end": 2.948
+   },
+   {
+    "w": "the",
+    "start": 2.973,
+    "end": 3.023
+   },
+   {
+    "w": "ball",
+    "start": 3.073,
+    "end": 3.273
+   },
+   {
+    "w": "off",
+    "start": 3.348,
+    "end": 3.398
+   },
+   {
+    "w": "the",
+    "start": 3.423,
+    "end": 3.473
+   },
+   {
+    "w": "bat",
+    "start": 3.523,
+    "end": 3.848
+   },
+   {
+    "w": "and",
+    "start": 3.898,
+    "end": 3.973
+   },
+   {
+    "w": "recognize",
+    "start": 4.023,
+    "end": 4.373
+   },
+   {
+    "w": "its",
+    "start": 4.398,
+    "end": 4.473
+   },
+   {
+    "w": "trajectory",
+    "start": 4.498,
+    "end": 4.973
+   },
+   {
+    "w": "immediately.",
+    "start": 5.023,
+    "end": 5.547
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "id": "p3",
+  "text": "And when two outfielders can both make the play, someone has to take charge. Center fielders often have priority over the corner outfielders.",
+  "spoken": "And when two outfielders can both make the play, someone has to take charge. Center fielders often have priority over the corner outfielders.",
+  "dur": 6.144,
+  "words": [
+   {
+    "w": "And",
+    "start": 0.094,
+    "end": 0.169
+   },
+   {
+    "w": "when",
+    "start": 0.194,
+    "end": 0.269
+   },
+   {
+    "w": "two",
+    "start": 0.319,
+    "end": 0.419
+   },
+   {
+    "w": "outfielders",
+    "start": 0.469,
+    "end": 0.944
+   },
+   {
+    "w": "can",
+    "start": 0.969,
+    "end": 1.044
+   },
+   {
+    "w": "both",
+    "start": 1.094,
+    "end": 1.294
+   },
+   {
+    "w": "make",
+    "start": 1.319,
+    "end": 1.444
+   },
+   {
+    "w": "the",
+    "start": 1.469,
+    "end": 1.519
+   },
+   {
+    "w": "play,",
+    "start": 1.569,
+    "end": 1.994
+   },
+   {
+    "w": "someone",
+    "start": 2.119,
+    "end": 2.294
+   },
+   {
+    "w": "has",
+    "start": 2.319,
+    "end": 2.444
+   },
+   {
+    "w": "to",
+    "start": 2.469,
+    "end": 2.519
+   },
+   {
+    "w": "take",
+    "start": 2.569,
+    "end": 2.694
+   },
+   {
+    "w": "charge.",
+    "start": 2.744,
+    "end": 3.394
+   },
+   {
+    "w": "Center",
+    "start": 3.569,
+    "end": 3.719
+   },
+   {
+    "w": "fielders",
+    "start": 3.769,
+    "end": 4.119
+   },
+   {
+    "w": "often",
+    "start": 4.244,
+    "end": 4.394
+   },
+   {
+    "w": "have",
+    "start": 4.419,
+    "end": 4.544
+   },
+   {
+    "w": "priority",
+    "start": 4.594,
+    "end": 5.044
+   },
+   {
+    "w": "over",
+    "start": 5.094,
+    "end": 5.194
+   },
+   {
+    "w": "the",
+    "start": 5.219,
+    "end": 5.269
+   },
+   {
+    "w": "corner",
+    "start": 5.319,
+    "end": 5.519
+   },
+   {
+    "w": "outfielders.",
+    "start": 5.569,
+    "end": 6.144
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "id": "p4",
+  "text": "Then, after making the catch, they still have to get the ball back to the infield quickly and accurately.",
+  "spoken": "Then, after making the catch, they still have to get the ball back to the infield quickly and accurately.",
+  "dur": 3.989,
+  "words": [
+   {
+    "w": "Then,",
+    "start": 0.048,
+    "end": 0.248
+   },
+   {
+    "w": "after",
+    "start": 0.348,
+    "end": 0.448
+   },
+   {
+    "w": "making",
+    "start": 0.473,
+    "end": 0.673
+   },
+   {
+    "w": "the",
+    "start": 0.698,
+    "end": 0.748
+   },
+   {
+    "w": "catch,",
+    "start": 0.798,
+    "end": 1.273
+   },
+   {
+    "w": "they",
+    "start": 1.348,
+    "end": 1.423
+   },
+   {
+    "w": "still",
+    "start": 1.473,
+    "end": 1.623
+   },
+   {
+    "w": "have",
+    "start": 1.648,
+    "end": 1.748
+   },
+   {
+    "w": "to",
+    "start": 1.773,
+    "end": 1.823
+   },
+   {
+    "w": "get",
+    "start": 1.848,
+    "end": 1.923
+   },
+   {
+    "w": "the",
+    "start": 1.948,
+    "end": 1.998
+   },
+   {
+    "w": "ball",
+    "start": 2.048,
+    "end": 2.223
+   },
+   {
+    "w": "back",
+    "start": 2.248,
+    "end": 2.398
+   },
+   {
+    "w": "to",
+    "start": 2.423,
+    "end": 2.448
+   },
+   {
+    "w": "the",
+    "start": 2.448,
+    "end": 2.548
+   },
+   {
+    "w": "infield",
+    "start": 2.573,
+    "end": 2.898
+   },
+   {
+    "w": "quickly",
+    "start": 2.948,
+    "end": 3.298
+   },
+   {
+    "w": "and",
+    "start": 3.348,
+    "end": 3.423
+   },
+   {
+    "w": "accurately.",
+    "start": 3.548,
+    "end": 3.989
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "id": "e1",
+  "text": "Center field isn\u2019t just about catching fly balls. It\u2019s about controlling the entire outfield.",
+  "spoken": "Center field isn't just about catching fly balls. It's about controlling the entire outfield.",
+  "dur": 4.096,
+  "words": [
+   {
+    "w": "Center",
+    "start": 0.094,
+    "end": 0.319
+   },
+   {
+    "w": "field",
+    "start": 0.394,
+    "end": 0.594
+   },
+   {
+    "w": "isn't",
+    "start": 0.644,
+    "end": 0.769
+   },
+   {
+    "w": "just",
+    "start": 0.794,
+    "end": 0.944
+   },
+   {
+    "w": "about",
+    "start": 0.969,
+    "end": 1.119
+   },
+   {
+    "w": "catching",
+    "start": 1.169,
+    "end": 1.419
+   },
+   {
+    "w": "fly",
+    "start": 1.469,
+    "end": 1.669
+   },
+   {
+    "w": "balls.",
+    "start": 1.719,
+    "end": 2.244
+   },
+   {
+    "w": "It's",
+    "start": 2.369,
+    "end": 2.444
+   },
+   {
+    "w": "about",
+    "start": 2.469,
+    "end": 2.619
+   },
+   {
+    "w": "controlling",
+    "start": 2.644,
+    "end": 3.044
+   },
+   {
+    "w": "the",
+    "start": 3.069,
+    "end": 3.119
+   },
+   {
+    "w": "entire",
+    "start": 3.144,
+    "end": 3.519
+   },
+   {
+    "w": "outfield.",
+    "start": 3.569,
+    "end": 4.096
+   }
+  ]
+ }
+]
