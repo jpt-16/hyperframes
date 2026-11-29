@@ -1,0 +1,525 @@
+{
+ "duration": 29.66,
+ "lines": [
+  {
+   "i": 0,
+   "id": "h1",
+   "text": "You\u2019ve probably heard that a tie goes to the runner. But that\u2019s actually NOT a rule in baseball.",
+   "spoken": "You\u2019ve probably heard that a tie goes to the runner. But that\u2019s actually not a rule in baseball.",
+   "t0": 0.2,
+   "t1": 5.447,
+   "words": [
+    {
+     "w": "You\u2019ve",
+     "t0": 0.245,
+     "t1": 0.345
+    },
+    {
+     "w": "probably",
+     "t0": 0.395,
+     "t1": 0.845
+    },
+    {
+     "w": "heard",
+     "t0": 0.895,
+     "t1": 1.22
+    },
+    {
+     "w": "that",
+     "t0": 1.27,
+     "t1": 1.445
+    },
+    {
+     "w": "a",
+     "t0": 1.445,
+     "t1": 1.445
+    },
+    {
+     "w": "tie",
+     "t0": 1.52,
+     "t1": 1.845
+    },
+    {
+     "w": "goes",
+     "t0": 1.895,
+     "t1": 2.145
+    },
+    {
+     "w": "to",
+     "t0": 2.195,
+     "t1": 2.245
+    },
+    {
+     "w": "the",
+     "t0": 2.27,
+     "t1": 2.345
+    },
+    {
+     "w": "runner.",
+     "t0": 2.395,
+     "t1": 2.995
+    },
+    {
+     "w": "But",
+     "t0": 3.145,
+     "t1": 3.245
+    },
+    {
+     "w": "that\u2019s",
+     "t0": 3.295,
+     "t1": 3.52
+    },
+    {
+     "w": "actually",
+     "t0": 3.67,
+     "t1": 4.02
+    },
+    {
+     "w": "not",
+     "t0": 4.07,
+     "t1": 4.32
+    },
+    {
+     "w": "a",
+     "t0": 4.32,
+     "t1": 4.32
+    },
+    {
+     "w": "rule",
+     "t0": 4.42,
+     "t1": 4.745
+    },
+    {
+     "w": "in",
+     "t0": 4.77,
+     "t1": 4.87
+    },
+    {
+     "w": "baseball.",
+     "t0": 4.92,
+     "t1": 5.477
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "id": "p1",
+   "text": "The runner has to reach first base before the fielder catches the ball. If the ball gets there first, the runner is out.",
+   "spoken": "The runner has to reach first base before the fielder catches the ball. If the ball gets there first, the runner is out.",
+   "t0": 5.527,
+   "t1": 12.129,
+   "words": [
+    {
+     "w": "The",
+     "t0": 5.573,
+     "t1": 5.648
+    },
+    {
+     "w": "runner",
+     "t0": 5.723,
+     "t1": 6.023
+    },
+    {
+     "w": "has",
+     "t0": 6.073,
+     "t1": 6.223
+    },
+    {
+     "w": "to",
+     "t0": 6.273,
+     "t1": 6.348
+    },
+    {
+     "w": "reach",
+     "t0": 6.398,
+     "t1": 6.648
+    },
+    {
+     "w": "first",
+     "t0": 6.723,
+     "t1": 6.998
+    },
+    {
+     "w": "base",
+     "t0": 7.073,
+     "t1": 7.398
+    },
+    {
+     "w": "before",
+     "t0": 7.448,
+     "t1": 7.698
+    },
+    {
+     "w": "the",
+     "t0": 7.723,
+     "t1": 7.773
+    },
+    {
+     "w": "fielder",
+     "t0": 7.848,
+     "t1": 8.148
+    },
+    {
+     "w": "catches",
+     "t0": 8.223,
+     "t1": 8.598
+    },
+    {
+     "w": "the",
+     "t0": 8.648,
+     "t1": 8.698
+    },
+    {
+     "w": "ball.",
+     "t0": 8.748,
+     "t1": 9.398
+    },
+    {
+     "w": "If",
+     "t0": 9.548,
+     "t1": 9.623
+    },
+    {
+     "w": "the",
+     "t0": 9.648,
+     "t1": 9.698
+    },
+    {
+     "w": "ball",
+     "t0": 9.748,
+     "t1": 10.023
+    },
+    {
+     "w": "gets",
+     "t0": 10.073,
+     "t1": 10.298
+    },
+    {
+     "w": "there",
+     "t0": 10.348,
+     "t1": 10.498
+    },
+    {
+     "w": "first,",
+     "t0": 10.598,
+     "t1": 11.123
+    },
+    {
+     "w": "the",
+     "t0": 11.248,
+     "t1": 11.323
+    },
+    {
+     "w": "runner",
+     "t0": 11.398,
+     "t1": 11.673
+    },
+    {
+     "w": "is",
+     "t0": 11.723,
+     "t1": 11.823
+    },
+    {
+     "w": "out.",
+     "t0": 11.998,
+     "t1": 12.191
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "id": "p2",
+   "text": "The umpire isn\u2019t looking for a tie. They\u2019re judging whether the runner beat the throw or not.",
+   "spoken": "The umpire isn't looking for a tie. They're judging whether the runner beat the throw or not.",
+   "t0": 12.229,
+   "t1": 17.417,
+   "words": [
+    {
+     "w": "The",
+     "t0": 12.262,
+     "t1": 12.362
+    },
+    {
+     "w": "umpire",
+     "t0": 12.487,
+     "t1": 12.912
+    },
+    {
+     "w": "isn't",
+     "t0": 12.987,
+     "t1": 13.162
+    },
+    {
+     "w": "looking",
+     "t0": 13.212,
+     "t1": 13.462
+    },
+    {
+     "w": "for",
+     "t0": 13.512,
+     "t1": 13.712
+    },
+    {
+     "w": "a",
+     "t0": 13.712,
+     "t1": 13.712
+    },
+    {
+     "w": "tie.",
+     "t0": 13.787,
+     "t1": 14.462
+    },
+    {
+     "w": "They're",
+     "t0": 14.612,
+     "t1": 14.762
+    },
+    {
+     "w": "judging",
+     "t0": 14.837,
+     "t1": 15.312
+    },
+    {
+     "w": "whether",
+     "t0": 15.362,
+     "t1": 15.537
+    },
+    {
+     "w": "the",
+     "t0": 15.587,
+     "t1": 15.662
+    },
+    {
+     "w": "runner",
+     "t0": 15.737,
+     "t1": 16.037
+    },
+    {
+     "w": "beat",
+     "t0": 16.112,
+     "t1": 16.312
+    },
+    {
+     "w": "the",
+     "t0": 16.362,
+     "t1": 16.437
+    },
+    {
+     "w": "throw",
+     "t0": 16.537,
+     "t1": 16.912
+    },
+    {
+     "w": "or",
+     "t0": 16.962,
+     "t1": 17.087
+    },
+    {
+     "w": "not.",
+     "t0": 17.137,
+     "t1": 17.498
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "id": "p3",
+   "text": "From the stands, these plays can look simultaneous. But the umpire has to make a judgment based on what happened.",
+   "spoken": "From the stands, these plays can look simultaneous. But the umpire has to make a judgment based on what happened.",
+   "t0": 17.517,
+   "t1": 23.995,
+   "words": [
+    {
+     "w": "From",
+     "t0": 17.565,
+     "t1": 17.74
+    },
+    {
+     "w": "the",
+     "t0": 17.74,
+     "t1": 17.815
+    },
+    {
+     "w": "stands,",
+     "t0": 17.865,
+     "t1": 18.44
+    },
+    {
+     "w": "these",
+     "t0": 18.54,
+     "t1": 18.79
+    },
+    {
+     "w": "plays",
+     "t0": 18.84,
+     "t1": 19.165
+    },
+    {
+     "w": "can",
+     "t0": 19.215,
+     "t1": 19.315
+    },
+    {
+     "w": "look",
+     "t0": 19.365,
+     "t1": 19.515
+    },
+    {
+     "w": "simultaneous.",
+     "t0": 19.59,
+     "t1": 20.815
+    },
+    {
+     "w": "But",
+     "t0": 20.94,
+     "t1": 21.04
+    },
+    {
+     "w": "the",
+     "t0": 21.065,
+     "t1": 21.165
+    },
+    {
+     "w": "umpire",
+     "t0": 21.29,
+     "t1": 21.74
+    },
+    {
+     "w": "has",
+     "t0": 21.79,
+     "t1": 21.94
+    },
+    {
+     "w": "to",
+     "t0": 21.99,
+     "t1": 22.04
+    },
+    {
+     "w": "make",
+     "t0": 22.09,
+     "t1": 22.315
+    },
+    {
+     "w": "a",
+     "t0": 22.315,
+     "t1": 22.315
+    },
+    {
+     "w": "judgment",
+     "t0": 22.39,
+     "t1": 22.84
+    },
+    {
+     "w": "based",
+     "t0": 22.89,
+     "t1": 23.165
+    },
+    {
+     "w": "on",
+     "t0": 23.24,
+     "t1": 23.29
+    },
+    {
+     "w": "what",
+     "t0": 23.34,
+     "t1": 23.465
+    },
+    {
+     "w": "happened.",
+     "t0": 23.515,
+     "t1": 23.996
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "id": "e1",
+   "text": "So no, a tie doesn\u2019t go to the runner. The runner has to beat the ball.",
+   "spoken": "So no, a tie doesn't go to the runner. The runner has to beat the ball.",
+   "t0": 24.095,
+   "t1": 28.156,
+   "words": [
+    {
+     "w": "So",
+     "t0": 24.185,
+     "t1": 24.335
+    },
+    {
+     "w": "no,",
+     "t0": 24.385,
+     "t1": 24.81
+    },
+    {
+     "w": "a",
+     "t0": 24.81,
+     "t1": 24.81
+    },
+    {
+     "w": "tie",
+     "t0": 24.885,
+     "t1": 25.21
+    },
+    {
+     "w": "doesn't",
+     "t0": 25.26,
+     "t1": 25.485
+    },
+    {
+     "w": "go",
+     "t0": 25.535,
+     "t1": 25.685
+    },
+    {
+     "w": "to",
+     "t0": 25.735,
+     "t1": 25.785
+    },
+    {
+     "w": "the",
+     "t0": 25.81,
+     "t1": 25.885
+    },
+    {
+     "w": "runner.",
+     "t0": 25.935,
+     "t1": 26.485
+    },
+    {
+     "w": "The",
+     "t0": 26.635,
+     "t1": 26.71
+    },
+    {
+     "w": "runner",
+     "t0": 26.785,
+     "t1": 27.06
+    },
+    {
+     "w": "has",
+     "t0": 27.11,
+     "t1": 27.26
+    },
+    {
+     "w": "to",
+     "t0": 27.31,
+     "t1": 27.385
+    },
+    {
+     "w": "beat",
+     "t0": 27.46,
+     "t1": 27.66
+    },
+    {
+     "w": "the",
+     "t0": 27.71,
+     "t1": 27.76
+    },
+    {
+     "w": "ball.",
+     "t0": 27.81,
+     "t1": 28.18
+    }
+   ]
+  }
+ ]
+}
