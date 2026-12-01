@@ -49,10 +49,10 @@ HISVIEW = dict(c0=[0.2, 4.4, 5.4], c1=[0.2, 4.2, 4.6], l=[8, 3.0, -55], f0=58, n
 TOPGZ = dict(c0=[0, 560, -170], l=[0, 0, -170], up=[0, 0, -1], f0=44)                                                       # straight down on the whole field
 SIGNCU = dict(c0=[0.5, 0.9, -0.9], c1=[0.35, 0.95, -0.2], l=[0.25, 1.05, 2.5], f0=20, close=1)                           # the sign between his thighs
 MOUNDV = dict(c0=[-3.2, 4.6, 5.0], c1=[-3.0, 4.6, 5.0], l=[-0.3, 4.4, -59.0], f0=14, noump=1)                            # down the line to the mound
-ZONEV = dict(c0=[1.2, 4.2, 6.4], c1=[0.9, 4.0, 5.6], l=[0.2, 2.5, -1.4], f0=26, noump=1)                                  # the zone from behind him
+ZONEV = dict(c0=[3.0, 4.6, 5.4], c1=[3.3, 4.6, 5.0], l=[0.3, 2.4, -1.4], f0=24, noump=1)                                  # the zone and the called location, from behind and to his right                                  # the zone from behind him
 FRONTC = dict(c0=[-1.2, 2.4, -8.0], c1=[-0.9, 2.5, -6.0], look="ball", lo=[0.3, 0, 1.6], f0=30, close=1)                    # low in front: the pitch comes at the lens
 FRAMEC = dict(c0=[-0.9, 2.6, -3.6], c1=[-0.5, 2.6, -2.8], l=[0.6, 2.4, 2.2], f0=24, close=1)                              # low in front: the mitt after the catch
-UMPC = dict(c0=[-2.4, 3.8, 6.4], c1=[-1.8, 3.8, 5.6], l=[0.3, 3.4, 5.6], f0=30)                                          # the umpire's call
+UMPC = dict(c0=[-2.6, 4.8, -5.0], c1=[-2.0, 4.8, -4.4], l=[0.4, 4.3, 5.8], f0=20)                                          # the umpire, from the front: the call                                          # the umpire's call
 LOWBLK = dict(c0=[-6.2, 1.1, -6.6], c1=[-4.5, 1.2, -4.0], l=[0.5, 1.0, 1.7], f0=36, close=1)                              # low in front, the dirt ball and the block
 FIRSTCU = dict(c0=[67, 2.4, -58], c1=[65, 2.8, -60], l=[55, 3.2, -73], f0=34)                                           # the runner in his lead
 RUNFAR = dict(c0=[70, 10, -40], c1=[66, 9, -44], l=[44, 2.5, -78], f0=40)                                                 # the runner's break, a little higher
