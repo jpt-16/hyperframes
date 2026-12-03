@@ -1,0 +1,993 @@
+[
+ {
+  "i": 0,
+  "id": "h1",
+  "text": "Throwing a hundred miles an hour is the easy part of pitching.",
+  "spoken": "Throwing a hundred miles an hour is the easy part of pitching.",
+  "dur": 3.392,
+  "words": [
+   {
+    "w": "Throwing",
+    "start": 0.098,
+    "end": 0.498
+   },
+   {
+    "w": "a",
+    "start": 0.498,
+    "end": 0.498
+   },
+   {
+    "w": "hundred",
+    "start": 0.548,
+    "end": 0.923
+   },
+   {
+    "w": "miles",
+    "start": 0.973,
+    "end": 1.323
+   },
+   {
+    "w": "an",
+    "start": 1.323,
+    "end": 1.373
+   },
+   {
+    "w": "hour",
+    "start": 1.523,
+    "end": 1.923
+   },
+   {
+    "w": "is",
+    "start": 1.998,
+    "end": 2.098
+   },
+   {
+    "w": "the",
+    "start": 2.123,
+    "end": 2.198
+   },
+   {
+    "w": "easy",
+    "start": 2.348,
+    "end": 2.548
+   },
+   {
+    "w": "part",
+    "start": 2.598,
+    "end": 2.798
+   },
+   {
+    "w": "of",
+    "start": 2.823,
+    "end": 2.898
+   },
+   {
+    "w": "pitching.",
+    "start": 2.948,
+    "end": 3.392
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "id": "h2",
+  "text": "Here\u2019s everything else a pitcher is doing at once.",
+  "spoken": "Here's everything else a pitcher is doing at once.",
+  "dur": 2.475,
+  "words": [
+   {
+    "w": "Here's",
+    "start": 0.051,
+    "end": 0.251
+   },
+   {
+    "w": "everything",
+    "start": 0.376,
+    "end": 0.726
+   },
+   {
+    "w": "else",
+    "start": 0.826,
+    "end": 1.151
+   },
+   {
+    "w": "a",
+    "start": 1.151,
+    "end": 1.151
+   },
+   {
+    "w": "pitcher",
+    "start": 1.201,
+    "end": 1.501
+   },
+   {
+    "w": "is",
+    "start": 1.526,
+    "end": 1.626
+   },
+   {
+    "w": "doing",
+    "start": 1.676,
+    "end": 2.026
+   },
+   {
+    "w": "at",
+    "start": 2.026,
+    "end": 2.101
+   },
+   {
+    "w": "once.",
+    "start": 2.101,
+    "end": 2.475
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "id": "p1",
+  "text": "Before every pitch, there\u2019s a plan. Show the hitter a fastball up, and the changeup down looks like the same pitch, until it isn\u2019t. Every pitch sets up the next one.",
+  "spoken": "Before every pitch, there's a plan. Show the hitter a fastball up, and the changeup down looks like the same pitch, until it isn't. Every pitch sets up the next one.",
+  "dur": 8.768,
+  "words": [
+   {
+    "w": "Before",
+    "start": 0.03,
+    "end": 0.28
+   },
+   {
+    "w": "every",
+    "start": 0.38,
+    "end": 0.58
+   },
+   {
+    "w": "pitch,",
+    "start": 0.63,
+    "end": 0.88
+   },
+   {
+    "w": "there's",
+    "start": 0.93,
+    "end": 1.105
+   },
+   {
+    "w": "a",
+    "start": 1.105,
+    "end": 1.105
+   },
+   {
+    "w": "plan.",
+    "start": 1.155,
+    "end": 1.805
+   },
+   {
+    "w": "Show",
+    "start": 1.955,
+    "end": 2.105
+   },
+   {
+    "w": "the",
+    "start": 2.13,
+    "end": 2.18
+   },
+   {
+    "w": "hitter",
+    "start": 2.23,
+    "end": 2.48
+   },
+   {
+    "w": "a",
+    "start": 2.48,
+    "end": 2.48
+   },
+   {
+    "w": "fastball",
+    "start": 2.555,
+    "end": 3.055
+   },
+   {
+    "w": "up,",
+    "start": 3.18,
+    "end": 3.455
+   },
+   {
+    "w": "and",
+    "start": 3.555,
+    "end": 3.63
+   },
+   {
+    "w": "the",
+    "start": 3.655,
+    "end": 3.705
+   },
+   {
+    "w": "changeup",
+    "start": 3.755,
+    "end": 4.23
+   },
+   {
+    "w": "down",
+    "start": 4.28,
+    "end": 4.53
+   },
+   {
+    "w": "looks",
+    "start": 4.58,
+    "end": 4.78
+   },
+   {
+    "w": "like",
+    "start": 4.805,
+    "end": 4.93
+   },
+   {
+    "w": "the",
+    "start": 4.955,
+    "end": 5.005
+   },
+   {
+    "w": "same",
+    "start": 5.08,
+    "end": 5.33
+   },
+   {
+    "w": "pitch,",
+    "start": 5.38,
+    "end": 5.83
+   },
+   {
+    "w": "until",
+    "start": 5.93,
+    "end": 6.23
+   },
+   {
+    "w": "it",
+    "start": 6.255,
+    "end": 6.305
+   },
+   {
+    "w": "isn't.",
+    "start": 6.405,
+    "end": 6.955
+   },
+   {
+    "w": "Every",
+    "start": 7.18,
+    "end": 7.38
+   },
+   {
+    "w": "pitch",
+    "start": 7.43,
+    "end": 7.68
+   },
+   {
+    "w": "sets",
+    "start": 7.73,
+    "end": 7.93
+   },
+   {
+    "w": "up",
+    "start": 8.005,
+    "end": 8.105
+   },
+   {
+    "w": "the",
+    "start": 8.13,
+    "end": 8.18
+   },
+   {
+    "w": "next",
+    "start": 8.23,
+    "end": 8.48
+   },
+   {
+    "w": "one.",
+    "start": 8.53,
+    "end": 8.768
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "id": "p2",
+  "text": "Then he has to put it where he wants it. A pitch on the corner can beat one that\u2019s thrown harder, because location is what makes a hitter\u2019s job difficult.",
+  "spoken": "Then he has to put it where he wants it. A pitch on the corner can beat one that's thrown harder, because location is what makes a hitter's job difficult.",
+  "dur": 7.808,
+  "words": [
+   {
+    "w": "Then",
+    "start": 0.051,
+    "end": 0.151
+   },
+   {
+    "w": "he",
+    "start": 0.176,
+    "end": 0.251
+   },
+   {
+    "w": "has",
+    "start": 0.276,
+    "end": 0.426
+   },
+   {
+    "w": "to",
+    "start": 0.476,
+    "end": 0.551
+   },
+   {
+    "w": "put",
+    "start": 0.601,
+    "end": 0.751
+   },
+   {
+    "w": "it",
+    "start": 0.801,
+    "end": 0.876
+   },
+   {
+    "w": "where",
+    "start": 0.926,
+    "end": 1.026
+   },
+   {
+    "w": "he",
+    "start": 1.051,
+    "end": 1.126
+   },
+   {
+    "w": "wants",
+    "start": 1.176,
+    "end": 1.501
+   },
+   {
+    "w": "it.",
+    "start": 1.551,
+    "end": 2.126
+   },
+   {
+    "w": "A",
+    "start": 2.126,
+    "end": 2.126
+   },
+   {
+    "w": "pitch",
+    "start": 2.201,
+    "end": 2.451
+   },
+   {
+    "w": "on",
+    "start": 2.526,
+    "end": 2.626
+   },
+   {
+    "w": "the",
+    "start": 2.626,
+    "end": 2.676
+   },
+   {
+    "w": "corner",
+    "start": 2.726,
+    "end": 3.051
+   },
+   {
+    "w": "can",
+    "start": 3.101,
+    "end": 3.251
+   },
+   {
+    "w": "beat",
+    "start": 3.326,
+    "end": 3.551
+   },
+   {
+    "w": "one",
+    "start": 3.601,
+    "end": 3.776
+   },
+   {
+    "w": "that's",
+    "start": 3.826,
+    "end": 4.026
+   },
+   {
+    "w": "thrown",
+    "start": 4.076,
+    "end": 4.351
+   },
+   {
+    "w": "harder,",
+    "start": 4.401,
+    "end": 4.976
+   },
+   {
+    "w": "because",
+    "start": 5.101,
+    "end": 5.351
+   },
+   {
+    "w": "location",
+    "start": 5.401,
+    "end": 6.001
+   },
+   {
+    "w": "is",
+    "start": 6.051,
+    "end": 6.151
+   },
+   {
+    "w": "what",
+    "start": 6.201,
+    "end": 6.326
+   },
+   {
+    "w": "makes",
+    "start": 6.376,
+    "end": 6.626
+   },
+   {
+    "w": "a",
+    "start": 6.626,
+    "end": 6.626
+   },
+   {
+    "w": "hitter's",
+    "start": 6.676,
+    "end": 6.951
+   },
+   {
+    "w": "job",
+    "start": 7.001,
+    "end": 7.351
+   },
+   {
+    "w": "difficult.",
+    "start": 7.401,
+    "end": 7.808
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "id": "p3",
+  "text": "And all the while, he\u2019s pitching to one player and watching another. Holding the runner close, varying his timing, even throwing over, so the runner can\u2019t relax.",
+  "spoken": "And all the while, he's pitching to one player and watching another. Holding the runner close, varying his timing, even throwing over, so the runner can't relax.",
+  "dur": 8.619,
+  "words": [
+   {
+    "w": "And",
+    "start": 0.055,
+    "end": 0.13
+   },
+   {
+    "w": "all",
+    "start": 0.23,
+    "end": 0.33
+   },
+   {
+    "w": "the",
+    "start": 0.355,
+    "end": 0.405
+   },
+   {
+    "w": "while,",
+    "start": 0.455,
+    "end": 0.88
+   },
+   {
+    "w": "he's",
+    "start": 0.955,
+    "end": 1.105
+   },
+   {
+    "w": "pitching",
+    "start": 1.155,
+    "end": 1.455
+   },
+   {
+    "w": "to",
+    "start": 1.505,
+    "end": 1.58
+   },
+   {
+    "w": "one",
+    "start": 1.63,
+    "end": 1.805
+   },
+   {
+    "w": "player",
+    "start": 1.855,
+    "end": 2.13
+   },
+   {
+    "w": "and",
+    "start": 2.18,
+    "end": 2.255
+   },
+   {
+    "w": "watching",
+    "start": 2.305,
+    "end": 2.655
+   },
+   {
+    "w": "another.",
+    "start": 2.705,
+    "end": 3.355
+   },
+   {
+    "w": "Holding",
+    "start": 3.555,
+    "end": 3.88
+   },
+   {
+    "w": "the",
+    "start": 3.905,
+    "end": 3.955
+   },
+   {
+    "w": "runner",
+    "start": 4.005,
+    "end": 4.205
+   },
+   {
+    "w": "close,",
+    "start": 4.255,
+    "end": 4.78
+   },
+   {
+    "w": "varying",
+    "start": 4.93,
+    "end": 5.28
+   },
+   {
+    "w": "his",
+    "start": 5.305,
+    "end": 5.43
+   },
+   {
+    "w": "timing,",
+    "start": 5.48,
+    "end": 5.855
+   },
+   {
+    "w": "even",
+    "start": 5.98,
+    "end": 6.18
+   },
+   {
+    "w": "throwing",
+    "start": 6.255,
+    "end": 6.555
+   },
+   {
+    "w": "over,",
+    "start": 6.655,
+    "end": 7.055
+   },
+   {
+    "w": "so",
+    "start": 7.18,
+    "end": 7.28
+   },
+   {
+    "w": "the",
+    "start": 7.305,
+    "end": 7.38
+   },
+   {
+    "w": "runner",
+    "start": 7.43,
+    "end": 7.655
+   },
+   {
+    "w": "can't",
+    "start": 7.73,
+    "end": 8.005
+   },
+   {
+    "w": "relax.",
+    "start": 8.055,
+    "end": 8.619
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "id": "p4",
+  "text": "Then there\u2019s the fielding. Comebackers, bunts, and covering first base on ground balls to the right side.",
+  "spoken": "Then there's the fielding. Comebackers, bunts, and covering first base on ground balls to the right side.",
+  "dur": 5.376,
+  "words": [
+   {
+    "w": "Then",
+    "start": 0.055,
+    "end": 0.23
+   },
+   {
+    "w": "there's",
+    "start": 0.28,
+    "end": 0.455
+   },
+   {
+    "w": "the",
+    "start": 0.48,
+    "end": 0.53
+   },
+   {
+    "w": "fielding.",
+    "start": 0.605,
+    "end": 1.255
+   },
+   {
+    "w": "Comebackers,",
+    "start": 1.38,
+    "end": 1.98
+   },
+   {
+    "w": "bunts,",
+    "start": 2.055,
+    "end": 2.48
+   },
+   {
+    "w": "and",
+    "start": 2.555,
+    "end": 2.63
+   },
+   {
+    "w": "covering",
+    "start": 2.68,
+    "end": 3.03
+   },
+   {
+    "w": "first",
+    "start": 3.105,
+    "end": 3.355
+   },
+   {
+    "w": "base",
+    "start": 3.405,
+    "end": 3.63
+   },
+   {
+    "w": "on",
+    "start": 3.705,
+    "end": 3.805
+   },
+   {
+    "w": "ground",
+    "start": 3.855,
+    "end": 4.18
+   },
+   {
+    "w": "balls",
+    "start": 4.23,
+    "end": 4.53
+   },
+   {
+    "w": "to",
+    "start": 4.58,
+    "end": 4.63
+   },
+   {
+    "w": "the",
+    "start": 4.655,
+    "end": 4.705
+   },
+   {
+    "w": "right",
+    "start": 4.755,
+    "end": 4.98
+   },
+   {
+    "w": "side.",
+    "start": 5.03,
+    "end": 5.376
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "id": "p5",
+  "text": "Add a one-run lead in the ninth, and one mistake can end the game. Then comes the hard part: letting it go, and making the next pitch.",
+  "spoken": "Add a one-run lead in the ninth, and one mistake can end the game. Then comes the hard part: letting it go, and making the next pitch.",
+  "dur": 7.317,
+  "words": [
+   {
+    "w": "Add",
+    "start": 0.194,
+    "end": 0.319
+   },
+   {
+    "w": "a",
+    "start": 0.319,
+    "end": 0.319
+   },
+   {
+    "w": "one-run",
+    "start": 0.369,
+    "end": 0.744
+   },
+   {
+    "w": "lead",
+    "start": 0.794,
+    "end": 1.044
+   },
+   {
+    "w": "in",
+    "start": 1.069,
+    "end": 1.144
+   },
+   {
+    "w": "the",
+    "start": 1.144,
+    "end": 1.194
+   },
+   {
+    "w": "ninth,",
+    "start": 1.244,
+    "end": 1.619
+   },
+   {
+    "w": "and",
+    "start": 1.719,
+    "end": 1.794
+   },
+   {
+    "w": "one",
+    "start": 1.844,
+    "end": 2.019
+   },
+   {
+    "w": "mistake",
+    "start": 2.069,
+    "end": 2.469
+   },
+   {
+    "w": "can",
+    "start": 2.519,
+    "end": 2.619
+   },
+   {
+    "w": "end",
+    "start": 2.744,
+    "end": 2.869
+   },
+   {
+    "w": "the",
+    "start": 2.894,
+    "end": 2.944
+   },
+   {
+    "w": "game.",
+    "start": 2.994,
+    "end": 3.669
+   },
+   {
+    "w": "Then",
+    "start": 3.819,
+    "end": 3.994
+   },
+   {
+    "w": "comes",
+    "start": 4.044,
+    "end": 4.294
+   },
+   {
+    "w": "the",
+    "start": 4.319,
+    "end": 4.369
+   },
+   {
+    "w": "hard",
+    "start": 4.419,
+    "end": 4.669
+   },
+   {
+    "w": "part:",
+    "start": 4.719,
+    "end": 5.194
+   },
+   {
+    "w": "letting",
+    "start": 5.319,
+    "end": 5.544
+   },
+   {
+    "w": "it",
+    "start": 5.569,
+    "end": 5.644
+   },
+   {
+    "w": "go,",
+    "start": 5.694,
+    "end": 6.044
+   },
+   {
+    "w": "and",
+    "start": 6.119,
+    "end": 6.194
+   },
+   {
+    "w": "making",
+    "start": 6.244,
+    "end": 6.494
+   },
+   {
+    "w": "the",
+    "start": 6.519,
+    "end": 6.569
+   },
+   {
+    "w": "next",
+    "start": 6.619,
+    "end": 6.869
+   },
+   {
+    "w": "pitch.",
+    "start": 6.919,
+    "end": 7.317
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "id": "p6",
+  "text": "And he has to do it again and again, keeping his mechanics, his command, and his focus for an entire outing.",
+  "spoken": "And he has to do it again and again, keeping his mechanics, his command, and his focus for an entire outing.",
+  "dur": 6.059,
+  "words": [
+   {
+    "w": "And",
+    "start": 0.034,
+    "end": 0.109
+   },
+   {
+    "w": "he",
+    "start": 0.134,
+    "end": 0.209
+   },
+   {
+    "w": "has",
+    "start": 0.234,
+    "end": 0.384
+   },
+   {
+    "w": "to",
+    "start": 0.434,
+    "end": 0.509
+   },
+   {
+    "w": "do",
+    "start": 0.559,
+    "end": 0.734
+   },
+   {
+    "w": "it",
+    "start": 0.809,
+    "end": 0.909
+   },
+   {
+    "w": "again",
+    "start": 0.959,
+    "end": 1.309
+   },
+   {
+    "w": "and",
+    "start": 1.359,
+    "end": 1.434
+   },
+   {
+    "w": "again,",
+    "start": 1.459,
+    "end": 2.034
+   },
+   {
+    "w": "keeping",
+    "start": 2.159,
+    "end": 2.459
+   },
+   {
+    "w": "his",
+    "start": 2.484,
+    "end": 2.609
+   },
+   {
+    "w": "mechanics,",
+    "start": 2.659,
+    "end": 3.384
+   },
+   {
+    "w": "his",
+    "start": 3.484,
+    "end": 3.634
+   },
+   {
+    "w": "command,",
+    "start": 3.684,
+    "end": 4.159
+   },
+   {
+    "w": "and",
+    "start": 4.209,
+    "end": 4.284
+   },
+   {
+    "w": "his",
+    "start": 4.309,
+    "end": 4.434
+   },
+   {
+    "w": "focus",
+    "start": 4.509,
+    "end": 4.859
+   },
+   {
+    "w": "for",
+    "start": 4.909,
+    "end": 5.084
+   },
+   {
+    "w": "an",
+    "start": 5.084,
+    "end": 5.109
+   },
+   {
+    "w": "entire",
+    "start": 5.159,
+    "end": 5.634
+   },
+   {
+    "w": "outing.",
+    "start": 5.759,
+    "end": 6.059
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "id": "e1",
+  "text": "Velocity gets noticed. Everything else gets hitters out.",
+  "spoken": "Velocity gets noticed. Everything else gets hitters out.",
+  "dur": 2.987,
+  "words": [
+   {
+    "w": "Velocity",
+    "start": 0.055,
+    "end": 0.555
+   },
+   {
+    "w": "gets",
+    "start": 0.605,
+    "end": 0.83
+   },
+   {
+    "w": "noticed.",
+    "start": 0.88,
+    "end": 1.43
+   },
+   {
+    "w": "Everything",
+    "start": 1.605,
+    "end": 1.905
+   },
+   {
+    "w": "else",
+    "start": 2.005,
+    "end": 2.155
+   },
+   {
+    "w": "gets",
+    "start": 2.205,
+    "end": 2.405
+   },
+   {
+    "w": "hitters",
+    "start": 2.455,
+    "end": 2.68
+   },
+   {
+    "w": "out.",
+    "start": 2.805,
+    "end": 2.987
+   }
+  ]
+ }
+]
