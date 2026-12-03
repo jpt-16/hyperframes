@@ -18,7 +18,7 @@ speed gauge, shoulder arcs), `shortstop` (fielders, ground balls, throws, covera
 the ball squashing against the bat, a camera that trails the batted ball),
 `copy-swing` (five swing styles on one rig, a balance marker, a film room with three screens, stacked
 split screens; style parameters are in `STY`, `BODY`, `HANDS_K`, `BAT_K`),
-`slow-roller` (a slow roller vs a hard grounder, top-down camera `up`), `game` (a catcher's story: framing `c.fr`, a shake-off `c.shake`, a missed block `c.miss`, the home umpire's call `s.ucall`, a runner who retreats, the zone/target `s.zone`/`s.mk`, the gaze overhead `s.gaze`+`s.arr`), `no-tie` (a close play at first set to the frame: `rn` `tArr`/`touch`/`short`; the first base umpire's call `s.ump`/`s.call`), `captain` (an outfielder `tech:"fly"`: curved route, running catch, throw to third; fly balls `FLY` with a catch point; a yielding fielder `s.yield`; route/trajectory/coverage overlays `s.route`/`s.traj`/`s.cov`), `right-out` (runners `s.rn`, a base-state widget, overhead arrows `s.arr`, a held ball `thr.how:"hold"`, a fielder's look `s.flook`), `engine` (a full double play `s.dp`: feed, pivot, hop, throw, first baseman, runner's slide; timings in `tools/dp.json`), `hot-corner` (a third baseman `who:"b3"`, a bunt `s.bunt`, a camera on the ball `who="ball"`), `setup-pitch` (any pitch id on the hitter scene via `hit.pitch`, a taken pitch `hit.take`, the catcher receiving non-contact pitches, a second ball `ball2` with glows, expected-path lines `expect`, tiny eyes `eyes` with cameras `eyes`/`hpov`/`hride`, a top-down replay with `up`).
+`slow-roller` (a slow roller vs a hard grounder, top-down camera `up`), `pitcher` (a pitcher rig for plays: pickoff `s.pick`, fielding as `FP.p`, covering first `thr.to:"p"`, plate locations `s.spots`, release dots `s.rd`, `s.tempo`/`s.plook`/`s.breath`; a persistent situation widget), `game` (a catcher's story: framing `c.fr`, a shake-off `c.shake`, a missed block `c.miss`, the home umpire's call `s.ucall`, a runner who retreats, the zone/target `s.zone`/`s.mk`, the gaze overhead `s.gaze`+`s.arr`), `no-tie` (a close play at first set to the frame: `rn` `tArr`/`touch`/`short`; the first base umpire's call `s.ump`/`s.call`), `captain` (an outfielder `tech:"fly"`: curved route, running catch, throw to third; fly balls `FLY` with a catch point; a yielding fielder `s.yield`; route/trajectory/coverage overlays `s.route`/`s.traj`/`s.cov`), `right-out` (runners `s.rn`, a base-state widget, overhead arrows `s.arr`, a held ball `thr.how:"hold"`, a fielder's look `s.flook`), `engine` (a full double play `s.dp`: feed, pivot, hop, throw, first baseman, runner's slide; timings in `tools/dp.json`), `hot-corner` (a third baseman `who:"b3"`, a bunt `s.bunt`, a camera on the ball `who="ball"`), `setup-pitch` (any pitch id on the hitter scene via `hit.pitch`, a taken pitch `hit.take`, the catcher receiving non-contact pitches, a second ball `ball2` with glows, expected-path lines `expect`, tiny eyes `eyes` with cameras `eyes`/`hpov`/`hride`, a top-down replay with `up`).
 
 ## 0. Standing choices (keep unless the user changes them)
 
@@ -58,7 +58,7 @@ scene-by-scene table: time, beat, on screen, why). Post the plan as text, then b
 ## 3. Scaffold from the newest episode
 
 ```bash
-NEW=<new-folder>; SRC=game   # the newest episode
+NEW=<new-folder>; SRC=pitcher   # the newest episode
 mkdir -p $NEW/assets/vo $NEW/tools
 cp -r $SRC/assets/fonts $SRC/assets/sfx $SRC/assets/vendor $NEW/assets/
 cp $SRC/assets/field.js $NEW/assets/
@@ -199,7 +199,7 @@ The phone copy should be about 10–12 MB at 1080×1920. Check the frames from t
 
 - **Page:** a single HTML file with the video player and a **Save video to phone** button.
   The button uses the `downloads` capability, and the video is an uploaded asset.
-  Copy `game/artifact.html` and change the title, heading, file name, duration, size and
+  Copy `pitcher/artifact.html` and change the title, heading, file name, duration, size and
   scene list. Its video `src` is a placeholder (`__VIDEO_URL__`) until the asset is uploaded; the
   committed copy keeps the last published `/_blob/<id>` URL, so replace that with the new one.
   Commit the page into the episode folder when the episode is final.
