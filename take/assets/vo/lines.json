@@ -1,0 +1,1158 @@
+[
+ {
+  "i": 0,
+  "id": "h1",
+  "text": "Have you ever seen an MLB hitter watch a pitch go right down the middle\u2026 without even swinging?",
+  "spoken": "Have you ever seen an M L B hitter watch a pitch go right down the middle, without even swinging?",
+  "dur": 4.203,
+  "words": [
+   {
+    "w": "Have",
+    "start": 0.048,
+    "end": 0.123
+   },
+   {
+    "w": "you",
+    "start": 0.148,
+    "end": 0.223
+   },
+   {
+    "w": "ever",
+    "start": 0.273,
+    "end": 0.373
+   },
+   {
+    "w": "seen",
+    "start": 0.448,
+    "end": 0.698
+   },
+   {
+    "w": "an",
+    "start": 0.698,
+    "end": 0.748
+   },
+   {
+    "w": "M",
+    "start": 0.898,
+    "end": 1.048
+   },
+   {
+    "w": "L",
+    "start": 1.148,
+    "end": 1.248
+   },
+   {
+    "w": "B",
+    "start": 1.298,
+    "end": 1.423
+   },
+   {
+    "w": "hitter",
+    "start": 1.473,
+    "end": 1.648
+   },
+   {
+    "w": "watch",
+    "start": 1.698,
+    "end": 1.923
+   },
+   {
+    "w": "a",
+    "start": 1.923,
+    "end": 1.923
+   },
+   {
+    "w": "pitch",
+    "start": 1.973,
+    "end": 2.198
+   },
+   {
+    "w": "go",
+    "start": 2.248,
+    "end": 2.373
+   },
+   {
+    "w": "right",
+    "start": 2.423,
+    "end": 2.548
+   },
+   {
+    "w": "down",
+    "start": 2.573,
+    "end": 2.723
+   },
+   {
+    "w": "the",
+    "start": 2.748,
+    "end": 2.798
+   },
+   {
+    "w": "middle,",
+    "start": 2.823,
+    "end": 3.248
+   },
+   {
+    "w": "without",
+    "start": 3.373,
+    "end": 3.573
+   },
+   {
+    "w": "even",
+    "start": 3.623,
+    "end": 3.748
+   },
+   {
+    "w": "swinging?",
+    "start": 3.823,
+    "end": 4.203
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "id": "h2",
+  "text": "It looks like an obvious mistake. But hitting isn\u2019t swinging at every strike.",
+  "spoken": "It looks like an obvious mistake. But hitting isn't swinging at every strike.",
+  "dur": 3.285,
+  "words": [
+   {
+    "w": "It",
+    "start": 0.073,
+    "end": 0.123
+   },
+   {
+    "w": "looks",
+    "start": 0.148,
+    "end": 0.273
+   },
+   {
+    "w": "like",
+    "start": 0.298,
+    "end": 0.473
+   },
+   {
+    "w": "an",
+    "start": 0.473,
+    "end": 0.548
+   },
+   {
+    "w": "obvious",
+    "start": 0.698,
+    "end": 0.998
+   },
+   {
+    "w": "mistake.",
+    "start": 1.023,
+    "end": 1.648
+   },
+   {
+    "w": "But",
+    "start": 1.748,
+    "end": 1.848
+   },
+   {
+    "w": "hitting",
+    "start": 1.898,
+    "end": 2.073
+   },
+   {
+    "w": "isn't",
+    "start": 2.123,
+    "end": 2.273
+   },
+   {
+    "w": "swinging",
+    "start": 2.348,
+    "end": 2.598
+   },
+   {
+    "w": "at",
+    "start": 2.623,
+    "end": 2.673
+   },
+   {
+    "w": "every",
+    "start": 2.748,
+    "end": 2.873
+   },
+   {
+    "w": "strike.",
+    "start": 2.923,
+    "end": 3.285
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "id": "p1",
+  "text": "First, hitters have a plan. They step in looking for a certain pitch, in a certain spot. A strike that isn\u2019t that pitch can go right by.",
+  "spoken": "First, hitters have a plan. They step in looking for a certain pitch, in a certain spot. A strike that isn't that pitch can go right by.",
+  "dur": 5.525,
+  "words": [
+   {
+    "w": "First,",
+    "start": 0.094,
+    "end": 0.344
+   },
+   {
+    "w": "hitters",
+    "start": 0.394,
+    "end": 0.619
+   },
+   {
+    "w": "have",
+    "start": 0.644,
+    "end": 0.769
+   },
+   {
+    "w": "a",
+    "start": 0.769,
+    "end": 0.769
+   },
+   {
+    "w": "plan.",
+    "start": 0.819,
+    "end": 1.344
+   },
+   {
+    "w": "They",
+    "start": 1.444,
+    "end": 1.519
+   },
+   {
+    "w": "step",
+    "start": 1.569,
+    "end": 1.719
+   },
+   {
+    "w": "in",
+    "start": 1.744,
+    "end": 1.794
+   },
+   {
+    "w": "looking",
+    "start": 1.819,
+    "end": 1.994
+   },
+   {
+    "w": "for",
+    "start": 2.044,
+    "end": 2.144
+   },
+   {
+    "w": "a",
+    "start": 2.144,
+    "end": 2.144
+   },
+   {
+    "w": "certain",
+    "start": 2.219,
+    "end": 2.419
+   },
+   {
+    "w": "pitch,",
+    "start": 2.469,
+    "end": 2.744
+   },
+   {
+    "w": "in",
+    "start": 2.794,
+    "end": 2.894
+   },
+   {
+    "w": "a",
+    "start": 2.894,
+    "end": 2.894
+   },
+   {
+    "w": "certain",
+    "start": 2.969,
+    "end": 3.169
+   },
+   {
+    "w": "spot.",
+    "start": 3.219,
+    "end": 3.894
+   },
+   {
+    "w": "A",
+    "start": 3.894,
+    "end": 3.894
+   },
+   {
+    "w": "strike",
+    "start": 3.944,
+    "end": 4.194
+   },
+   {
+    "w": "that",
+    "start": 4.219,
+    "end": 4.294
+   },
+   {
+    "w": "isn't",
+    "start": 4.344,
+    "end": 4.469
+   },
+   {
+    "w": "that",
+    "start": 4.494,
+    "end": 4.594
+   },
+   {
+    "w": "pitch",
+    "start": 4.644,
+    "end": 4.769
+   },
+   {
+    "w": "can",
+    "start": 4.794,
+    "end": 4.869
+   },
+   {
+    "w": "go",
+    "start": 4.894,
+    "end": 4.994
+   },
+   {
+    "w": "right",
+    "start": 5.044,
+    "end": 5.169
+   },
+   {
+    "w": "by.",
+    "start": 5.194,
+    "end": 5.525
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "id": "p2",
+  "text": "Second, recognition. In a few tenths of a second, he has to read the type, the location, and the movement. Sometimes a pitch looks hittable, but he isn\u2019t sure what it is until it\u2019s too late.",
+  "spoken": "Second, recognition. In a few tenths of a second, he has to read the type, the location, and the movement. Sometimes a pitch looks hittable, but he isn't sure what it is until it's too late.",
+  "dur": 8.256,
+  "words": [
+   {
+    "w": "Second,",
+    "start": 0.115,
+    "end": 0.39
+   },
+   {
+    "w": "recognition.",
+    "start": 0.44,
+    "end": 1.19
+   },
+   {
+    "w": "In",
+    "start": 1.315,
+    "end": 1.415
+   },
+   {
+    "w": "a",
+    "start": 1.415,
+    "end": 1.415
+   },
+   {
+    "w": "few",
+    "start": 1.465,
+    "end": 1.59
+   },
+   {
+    "w": "tenths",
+    "start": 1.64,
+    "end": 1.865
+   },
+   {
+    "w": "of",
+    "start": 1.865,
+    "end": 1.915
+   },
+   {
+    "w": "a",
+    "start": 1.915,
+    "end": 1.915
+   },
+   {
+    "w": "second,",
+    "start": 1.99,
+    "end": 2.24
+   },
+   {
+    "w": "he",
+    "start": 2.29,
+    "end": 2.365
+   },
+   {
+    "w": "has",
+    "start": 2.39,
+    "end": 2.515
+   },
+   {
+    "w": "to",
+    "start": 2.54,
+    "end": 2.615
+   },
+   {
+    "w": "read",
+    "start": 2.665,
+    "end": 2.79
+   },
+   {
+    "w": "the",
+    "start": 2.815,
+    "end": 2.865
+   },
+   {
+    "w": "type,",
+    "start": 2.915,
+    "end": 3.315
+   },
+   {
+    "w": "the",
+    "start": 3.39,
+    "end": 3.44
+   },
+   {
+    "w": "location,",
+    "start": 3.465,
+    "end": 3.965
+   },
+   {
+    "w": "and",
+    "start": 4.04,
+    "end": 4.115
+   },
+   {
+    "w": "the",
+    "start": 4.14,
+    "end": 4.19
+   },
+   {
+    "w": "movement.",
+    "start": 4.24,
+    "end": 4.865
+   },
+   {
+    "w": "Sometimes",
+    "start": 5.015,
+    "end": 5.415
+   },
+   {
+    "w": "a",
+    "start": 5.415,
+    "end": 5.415
+   },
+   {
+    "w": "pitch",
+    "start": 5.465,
+    "end": 5.69
+   },
+   {
+    "w": "looks",
+    "start": 5.715,
+    "end": 5.84
+   },
+   {
+    "w": "hittable,",
+    "start": 5.89,
+    "end": 6.39
+   },
+   {
+    "w": "but",
+    "start": 6.44,
+    "end": 6.54
+   },
+   {
+    "w": "he",
+    "start": 6.565,
+    "end": 6.64
+   },
+   {
+    "w": "isn't",
+    "start": 6.69,
+    "end": 6.815
+   },
+   {
+    "w": "sure",
+    "start": 6.89,
+    "end": 7.04
+   },
+   {
+    "w": "what",
+    "start": 7.065,
+    "end": 7.14
+   },
+   {
+    "w": "it",
+    "start": 7.165,
+    "end": 7.215
+   },
+   {
+    "w": "is",
+    "start": 7.29,
+    "end": 7.465
+   },
+   {
+    "w": "until",
+    "start": 7.515,
+    "end": 7.69
+   },
+   {
+    "w": "it's",
+    "start": 7.715,
+    "end": 7.79
+   },
+   {
+    "w": "too",
+    "start": 7.84,
+    "end": 7.94
+   },
+   {
+    "w": "late.",
+    "start": 7.99,
+    "end": 8.256
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "id": "p3",
+  "text": "Then there\u2019s the count. Ahead, a hitter can wait for his pitch. With two strikes, he has to protect, and swing at more.",
+  "spoken": "Then there's the count. Ahead, a hitter can wait for his pitch. With two strikes, he has to protect, and swing at more.",
+  "dur": 4.971,
+  "words": [
+   {
+    "w": "Then",
+    "start": 0.073,
+    "end": 0.173
+   },
+   {
+    "w": "there's",
+    "start": 0.198,
+    "end": 0.323
+   },
+   {
+    "w": "the",
+    "start": 0.348,
+    "end": 0.398
+   },
+   {
+    "w": "count.",
+    "start": 0.448,
+    "end": 0.973
+   },
+   {
+    "w": "Ahead,",
+    "start": 1.098,
+    "end": 1.448
+   },
+   {
+    "w": "a",
+    "start": 1.448,
+    "end": 1.448
+   },
+   {
+    "w": "hitter",
+    "start": 1.498,
+    "end": 1.673
+   },
+   {
+    "w": "can",
+    "start": 1.698,
+    "end": 1.773
+   },
+   {
+    "w": "wait",
+    "start": 1.823,
+    "end": 1.948
+   },
+   {
+    "w": "for",
+    "start": 1.973,
+    "end": 2.073
+   },
+   {
+    "w": "his",
+    "start": 2.098,
+    "end": 2.173
+   },
+   {
+    "w": "pitch.",
+    "start": 2.223,
+    "end": 2.723
+   },
+   {
+    "w": "With",
+    "start": 2.848,
+    "end": 2.923
+   },
+   {
+    "w": "two",
+    "start": 2.973,
+    "end": 3.073
+   },
+   {
+    "w": "strikes,",
+    "start": 3.123,
+    "end": 3.448
+   },
+   {
+    "w": "he",
+    "start": 3.498,
+    "end": 3.573
+   },
+   {
+    "w": "has",
+    "start": 3.598,
+    "end": 3.673
+   },
+   {
+    "w": "to",
+    "start": 3.698,
+    "end": 3.748
+   },
+   {
+    "w": "protect,",
+    "start": 3.773,
+    "end": 4.148
+   },
+   {
+    "w": "and",
+    "start": 4.198,
+    "end": 4.273
+   },
+   {
+    "w": "swing",
+    "start": 4.348,
+    "end": 4.523
+   },
+   {
+    "w": "at",
+    "start": 4.548,
+    "end": 4.598
+   },
+   {
+    "w": "more.",
+    "start": 4.648,
+    "end": 4.971
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "id": "p4",
+  "text": "And the pitcher is part of it. Show a hitter fastballs, and he may take the next one, because he\u2019s expecting something else.",
+  "spoken": "And the pitcher is part of it. Show a hitter fastballs, and he may take the next one, because he's expecting something else.",
+  "dur": 5.013,
+  "words": [
+   {
+    "w": "And",
+    "start": 0.073,
+    "end": 0.148
+   },
+   {
+    "w": "the",
+    "start": 0.173,
+    "end": 0.223
+   },
+   {
+    "w": "pitcher",
+    "start": 0.273,
+    "end": 0.523
+   },
+   {
+    "w": "is",
+    "start": 0.548,
+    "end": 0.598
+   },
+   {
+    "w": "part",
+    "start": 0.648,
+    "end": 0.848
+   },
+   {
+    "w": "of",
+    "start": 0.873,
+    "end": 0.923
+   },
+   {
+    "w": "it.",
+    "start": 0.973,
+    "end": 1.323
+   },
+   {
+    "w": "Show",
+    "start": 1.473,
+    "end": 1.623
+   },
+   {
+    "w": "a",
+    "start": 1.623,
+    "end": 1.623
+   },
+   {
+    "w": "hitter",
+    "start": 1.673,
+    "end": 1.848
+   },
+   {
+    "w": "fastballs,",
+    "start": 1.923,
+    "end": 2.573
+   },
+   {
+    "w": "and",
+    "start": 2.623,
+    "end": 2.698
+   },
+   {
+    "w": "he",
+    "start": 2.723,
+    "end": 2.798
+   },
+   {
+    "w": "may",
+    "start": 2.823,
+    "end": 2.923
+   },
+   {
+    "w": "take",
+    "start": 2.973,
+    "end": 3.098
+   },
+   {
+    "w": "the",
+    "start": 3.123,
+    "end": 3.173
+   },
+   {
+    "w": "next",
+    "start": 3.198,
+    "end": 3.348
+   },
+   {
+    "w": "one,",
+    "start": 3.373,
+    "end": 3.623
+   },
+   {
+    "w": "because",
+    "start": 3.673,
+    "end": 3.898
+   },
+   {
+    "w": "he's",
+    "start": 3.948,
+    "end": 4.048
+   },
+   {
+    "w": "expecting",
+    "start": 4.073,
+    "end": 4.423
+   },
+   {
+    "w": "something",
+    "start": 4.473,
+    "end": 4.673
+   },
+   {
+    "w": "else.",
+    "start": 4.748,
+    "end": 5.013
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "id": "p5",
+  "text": "Because a strike isn\u2019t the same as a good pitch to hit. A strike on the edge is still a strike. The pitch he\u2019s looking for, in his zone, is where he can do damage.",
+  "spoken": "Because a strike isn't the same as a good pitch to hit. A strike on the edge is still a strike. The pitch he's looking for, in his zone, is where he can do damage.",
+  "dur": 6.741,
+  "words": [
+   {
+    "w": "Because",
+    "start": 0.026,
+    "end": 0.226
+   },
+   {
+    "w": "a",
+    "start": 0.226,
+    "end": 0.226
+   },
+   {
+    "w": "strike",
+    "start": 0.301,
+    "end": 0.576
+   },
+   {
+    "w": "isn't",
+    "start": 0.626,
+    "end": 0.776
+   },
+   {
+    "w": "the",
+    "start": 0.801,
+    "end": 0.851
+   },
+   {
+    "w": "same",
+    "start": 0.926,
+    "end": 1.126
+   },
+   {
+    "w": "as",
+    "start": 1.151,
+    "end": 1.251
+   },
+   {
+    "w": "a",
+    "start": 1.251,
+    "end": 1.251
+   },
+   {
+    "w": "good",
+    "start": 1.301,
+    "end": 1.451
+   },
+   {
+    "w": "pitch",
+    "start": 1.501,
+    "end": 1.626
+   },
+   {
+    "w": "to",
+    "start": 1.651,
+    "end": 1.701
+   },
+   {
+    "w": "hit.",
+    "start": 1.751,
+    "end": 2.326
+   },
+   {
+    "w": "A",
+    "start": 2.326,
+    "end": 2.326
+   },
+   {
+    "w": "strike",
+    "start": 2.376,
+    "end": 2.626
+   },
+   {
+    "w": "on",
+    "start": 2.676,
+    "end": 2.726
+   },
+   {
+    "w": "the",
+    "start": 2.726,
+    "end": 2.801
+   },
+   {
+    "w": "edge",
+    "start": 2.976,
+    "end": 3.126
+   },
+   {
+    "w": "is",
+    "start": 3.151,
+    "end": 3.201
+   },
+   {
+    "w": "still",
+    "start": 3.251,
+    "end": 3.451
+   },
+   {
+    "w": "a",
+    "start": 3.451,
+    "end": 3.451
+   },
+   {
+    "w": "strike.",
+    "start": 3.501,
+    "end": 4.101
+   },
+   {
+    "w": "The",
+    "start": 4.226,
+    "end": 4.276
+   },
+   {
+    "w": "pitch",
+    "start": 4.326,
+    "end": 4.451
+   },
+   {
+    "w": "he's",
+    "start": 4.476,
+    "end": 4.576
+   },
+   {
+    "w": "looking",
+    "start": 4.626,
+    "end": 4.826
+   },
+   {
+    "w": "for,",
+    "start": 4.876,
+    "end": 5.051
+   },
+   {
+    "w": "in",
+    "start": 5.101,
+    "end": 5.151
+   },
+   {
+    "w": "his",
+    "start": 5.176,
+    "end": 5.251
+   },
+   {
+    "w": "zone,",
+    "start": 5.301,
+    "end": 5.601
+   },
+   {
+    "w": "is",
+    "start": 5.676,
+    "end": 5.751
+   },
+   {
+    "w": "where",
+    "start": 5.776,
+    "end": 5.876
+   },
+   {
+    "w": "he",
+    "start": 5.901,
+    "end": 5.976
+   },
+   {
+    "w": "can",
+    "start": 6.001,
+    "end": 6.076
+   },
+   {
+    "w": "do",
+    "start": 6.126,
+    "end": 6.226
+   },
+   {
+    "w": "damage.",
+    "start": 6.276,
+    "end": 6.741
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "id": "p6",
+  "text": "Not every take is a plan, though. Sometimes a hitter simply misreads a pitch, or doesn\u2019t commit in time.",
+  "spoken": "Not every take is a plan, though. Sometimes a hitter simply misreads a pitch, or doesn't commit in time.",
+  "dur": 4.565,
+  "words": [
+   {
+    "w": "Not",
+    "start": 0.073,
+    "end": 0.198
+   },
+   {
+    "w": "every",
+    "start": 0.273,
+    "end": 0.398
+   },
+   {
+    "w": "take",
+    "start": 0.448,
+    "end": 0.623
+   },
+   {
+    "w": "is",
+    "start": 0.648,
+    "end": 0.748
+   },
+   {
+    "w": "a",
+    "start": 0.748,
+    "end": 0.748
+   },
+   {
+    "w": "plan,",
+    "start": 0.798,
+    "end": 1.048
+   },
+   {
+    "w": "though.",
+    "start": 1.098,
+    "end": 1.523
+   },
+   {
+    "w": "Sometimes",
+    "start": 1.673,
+    "end": 2.048
+   },
+   {
+    "w": "a",
+    "start": 2.048,
+    "end": 2.048
+   },
+   {
+    "w": "hitter",
+    "start": 2.098,
+    "end": 2.273
+   },
+   {
+    "w": "simply",
+    "start": 2.348,
+    "end": 2.573
+   },
+   {
+    "w": "misreads",
+    "start": 2.598,
+    "end": 3.023
+   },
+   {
+    "w": "a",
+    "start": 3.023,
+    "end": 3.023
+   },
+   {
+    "w": "pitch,",
+    "start": 3.073,
+    "end": 3.473
+   },
+   {
+    "w": "or",
+    "start": 3.573,
+    "end": 3.673
+   },
+   {
+    "w": "doesn't",
+    "start": 3.723,
+    "end": 3.898
+   },
+   {
+    "w": "commit",
+    "start": 3.923,
+    "end": 4.098
+   },
+   {
+    "w": "in",
+    "start": 4.123,
+    "end": 4.173
+   },
+   {
+    "w": "time.",
+    "start": 4.223,
+    "end": 4.565
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "id": "e1",
+  "text": "Hitting isn\u2019t see a strike, swing. It\u2019s choosing the pitch that gives you the best chance to do damage.",
+  "spoken": "Hitting isn't see a strike, swing. It's choosing the pitch that gives you the best chance to do damage.",
+  "dur": 4.011,
+  "words": [
+   {
+    "w": "Hitting",
+    "start": 0.069,
+    "end": 0.244
+   },
+   {
+    "w": "isn't",
+    "start": 0.294,
+    "end": 0.419
+   },
+   {
+    "w": "see",
+    "start": 0.469,
+    "end": 0.619
+   },
+   {
+    "w": "a",
+    "start": 0.619,
+    "end": 0.619
+   },
+   {
+    "w": "strike,",
+    "start": 0.669,
+    "end": 0.994
+   },
+   {
+    "w": "swing.",
+    "start": 1.094,
+    "end": 1.619
+   },
+   {
+    "w": "It's",
+    "start": 1.744,
+    "end": 1.819
+   },
+   {
+    "w": "choosing",
+    "start": 1.869,
+    "end": 2.119
+   },
+   {
+    "w": "the",
+    "start": 2.144,
+    "end": 2.194
+   },
+   {
+    "w": "pitch",
+    "start": 2.244,
+    "end": 2.444
+   },
+   {
+    "w": "that",
+    "start": 2.469,
+    "end": 2.544
+   },
+   {
+    "w": "gives",
+    "start": 2.569,
+    "end": 2.694
+   },
+   {
+    "w": "you",
+    "start": 2.719,
+    "end": 2.794
+   },
+   {
+    "w": "the",
+    "start": 2.819,
+    "end": 2.869
+   },
+   {
+    "w": "best",
+    "start": 2.919,
+    "end": 3.069
+   },
+   {
+    "w": "chance",
+    "start": 3.119,
+    "end": 3.344
+   },
+   {
+    "w": "to",
+    "start": 3.369,
+    "end": 3.419
+   },
+   {
+    "w": "do",
+    "start": 3.444,
+    "end": 3.544
+   },
+   {
+    "w": "damage.",
+    "start": 3.594,
+    "end": 4.011
+   }
+  ]
+ }
+]
