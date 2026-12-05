@@ -1,0 +1,7 @@
+.cache/
+.hyperframes/
+node_modules/
+assets/bed.wav
+assets/mix.wav
+assets/vo.wav
+assets/vo/*.wav

@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:"BC";font-weight:700;src:url("assets/fonts/BarlowCondensed-700.woff2") format("woff2");}
+@font-face{font-family:"BC";font-weight:800;src:url("assets/fonts/BarlowCondensed-800.woff2") format("woff2");}
+:root{--red:#D62828;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:"BC",sans-serif;font-weight:800;color:#fff;text-transform:uppercase;}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;}
+#cam{transform-origin:0 0;}
+svg text{font-family:"BC",sans-serif;font-weight:800;}
+.big{position:absolute;left:0;width:1080px;text-align:center;line-height:.88;text-shadow:0 6px 30px rgba(0,0,0,.9);}
+.r{color:var(--red);}
+.cap{position:absolute;left:0;top:1480px;width:1080px;height:140px;text-align:center;}
+.cl{display:block;font-size:124px;line-height:1.05;text-shadow:0 6px 24px rgba(0,0,0,.95),0 2px 4px rgba(0,0,0,.9);white-space:nowrap;}
+.cw{display:inline-block;margin:0 .1em;opacity:0;color:#fff;}
+.flash{background:#fff;opacity:0;}
+#hook{background:#000;}
+#hook .big span{display:inline-block;}
+#pc{top:196px;font-size:132px;opacity:0;}
+#pc small{font-size:56px;display:block;color:#fff;letter-spacing:.08em;}
+.stamp{opacity:0;font-size:300px;line-height:.85;color:var(--red);top:250px;}
+#same{top:230px;font-size:190px;color:var(--red);opacity:0;}
+#rule{position:absolute;top:250px;left:70px;width:940px;padding:34px 40px 40px;background:#fff;color:#000;border:10px solid #000;box-shadow:0 0 0 6px #fff;font-size:92px;line-height:.95;text-align:center;opacity:0;}
+#rule span{display:inline-block;margin:0 .08em;}
+#rule .tag{display:block;font-size:44px;color:var(--red);letter-spacing:.12em;margin-bottom:10px;}
+#notie{top:560px;left:0;width:1080px;padding:50px 0 60px;background:var(--red);color:#fff;font-size:330px;line-height:.85;text-align:center;opacity:0;box-shadow:0 0 0 10px #000;}
+.note{position:absolute;left:0;width:1080px;text-align:center;font-size:64px;letter-spacing:.06em;opacity:0;text-shadow:0 4px 18px #000;}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="42.0" data-width="1080" data-height="1920">
+  <div id="camwrap" class="clip layer" data-start="0" data-duration="42.0" data-track-index="0"><div id="cam" class="layer">
+<svg id="stage" class="layer" style="overflow:visible" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-allow-overlap>
+  <rect x="-600" y="330" width="2900" height="410" fill="#0c0c0c"/><rect x="-600" y="330" width="2900" height="6" fill="#fff" opacity=".4"/>
+  <rect x="-388" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="-394" y="446" width="42" height="26" fill="#161616"/><rect x="-320" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="-326" y="446" width="42" height="26" fill="#161616"/><rect x="-252" y="412" width="30" height="30" fill="#202020"/><rect x="-258" y="446" width="42" height="26" fill="#161616"/><rect x="-184" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="-190" y="446" width="42" height="26" fill="#161616"/><rect x="-116" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="-122" y="446" width="42" height="26" fill="#161616"/><rect x="-48" y="412" width="30" height="30" fill="#202020"/><rect x="-54" y="446" width="42" height="26" fill="#161616"/><rect x="20" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="14" y="446" width="42" height="26" fill="#161616"/><rect x="88" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="82" y="446" width="42" height="26" fill="#161616"/><rect x="156" y="412" width="30" height="30" fill="#202020"/><rect x="150" y="446" width="42" height="26" fill="#161616"/><rect x="224" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="218" y="446" width="42" height="26" fill="#161616"/><rect x="292" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="286" y="446" width="42" height="26" fill="#161616"/><rect x="360" y="412" width="30" height="30" fill="#202020"/><rect x="354" y="446" width="42" height="26" fill="#161616"/><rect x="428" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="422" y="446" width="42" height="26" fill="#161616"/><rect x="496" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="490" y="446" width="42" height="26" fill="#161616"/><rect x="564" y="412" width="30" height="30" fill="#202020"/><rect x="558" y="446" width="42" height="26" fill="#161616"/><rect x="632" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="626" y="446" width="42" height="26" fill="#161616"/><rect x="700" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="694" y="446" width="42" height="26" fill="#161616"/><rect x="768" y="412" width="30" height="30" fill="#202020"/><rect x="762" y="446" width="42" height="26" fill="#161616"/><rect x="836" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="830" y="446" width="42" height="26" fill="#161616"/><rect x="904" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="898" y="446" width="42" height="26" fill="#161616"/><rect x="972" y="412" width="30" height="30" fill="#202020"/><rect x="966" y="446" width="42" height="26" fill="#161616"/><rect x="1040" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="1034" y="446" width="42" height="26" fill="#161616"/><rect x="1108" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="1102" y="446" width="42" height="26" fill="#161616"/><rect x="1176" y="412" width="30" height="30" fill="#202020"/><rect x="1170" y="446" width="42" height="26" fill="#161616"/><rect x="1244" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="1238" y="446" width="42" height="26" fill="#161616"/><rect x="1312" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="1306" y="446" width="42" height="26" fill="#161616"/><rect x="1380" y="412" width="30" height="30" fill="#202020"/><rect x="1374" y="446" width="42" height="26" fill="#161616"/><rect x="1448" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="1442" y="446" width="42" height="26" fill="#161616"/><rect x="1516" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="1510" y="446" width="42" height="26" fill="#161616"/><rect x="1584" y="412" width="30" height="30" fill="#202020"/><rect x="1578" y="446" width="42" height="26" fill="#161616"/><rect x="1652" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="1646" y="446" width="42" height="26" fill="#161616"/><rect x="1720" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="1714" y="446" width="42" height="26" fill="#161616"/><rect x="1788" y="412" width="30" height="30" fill="#202020"/><rect x="1782" y="446" width="42" height="26" fill="#161616"/><rect x="1856" y="412" width="30" height="30" fill="#2b2b2b"/><rect x="1850" y="446" width="42" height="26" fill="#161616"/><rect x="1924" y="412" width="30" height="30" fill="#3a3a3a"/><rect x="1918" y="446" width="42" height="26" fill="#161616"/><rect x="1992" y="412" width="30" height="30" fill="#202020"/><rect x="1986" y="446" width="42" height="26" fill="#161616"/><rect x="-354" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="-360" y="518" width="42" height="26" fill="#161616"/><rect x="-286" y="484" width="30" height="30" fill="#202020"/><rect x="-292" y="518" width="42" height="26" fill="#161616"/><rect x="-218" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="-224" y="518" width="42" height="26" fill="#161616"/><rect x="-150" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="-156" y="518" width="42" height="26" fill="#161616"/><rect x="-82" y="484" width="30" height="30" fill="#202020"/><rect x="-88" y="518" width="42" height="26" fill="#161616"/><rect x="-14" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="-20" y="518" width="42" height="26" fill="#161616"/><rect x="54" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="48" y="518" width="42" height="26" fill="#161616"/><rect x="122" y="484" width="30" height="30" fill="#202020"/><rect x="116" y="518" width="42" height="26" fill="#161616"/><rect x="190" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="184" y="518" width="42" height="26" fill="#161616"/><rect x="258" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="252" y="518" width="42" height="26" fill="#161616"/><rect x="326" y="484" width="30" height="30" fill="#202020"/><rect x="320" y="518" width="42" height="26" fill="#161616"/><rect x="394" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="388" y="518" width="42" height="26" fill="#161616"/><rect x="462" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="456" y="518" width="42" height="26" fill="#161616"/><rect x="530" y="484" width="30" height="30" fill="#202020"/><rect x="524" y="518" width="42" height="26" fill="#161616"/><rect x="598" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="592" y="518" width="42" height="26" fill="#161616"/><rect x="666" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="660" y="518" width="42" height="26" fill="#161616"/><rect x="734" y="484" width="30" height="30" fill="#202020"/><rect x="728" y="518" width="42" height="26" fill="#161616"/><rect x="802" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="796" y="518" width="42" height="26" fill="#161616"/><rect x="870" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="864" y="518" width="42" height="26" fill="#161616"/><rect x="938" y="484" width="30" height="30" fill="#202020"/><rect x="932" y="518" width="42" height="26" fill="#161616"/><rect x="1006" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="1000" y="518" width="42" height="26" fill="#161616"/><rect x="1074" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="1068" y="518" width="42" height="26" fill="#161616"/><rect x="1142" y="484" width="30" height="30" fill="#202020"/><rect x="1136" y="518" width="42" height="26" fill="#161616"/><rect x="1210" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="1204" y="518" width="42" height="26" fill="#161616"/><rect x="1278" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="1272" y="518" width="42" height="26" fill="#161616"/><rect x="1346" y="484" width="30" height="30" fill="#202020"/><rect x="1340" y="518" width="42" height="26" fill="#161616"/><rect x="1414" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="1408" y="518" width="42" height="26" fill="#161616"/><rect x="1482" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="1476" y="518" width="42" height="26" fill="#161616"/><rect x="1550" y="484" width="30" height="30" fill="#202020"/><rect x="1544" y="518" width="42" height="26" fill="#161616"/><rect x="1618" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="1612" y="518" width="42" height="26" fill="#161616"/><rect x="1686" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="1680" y="518" width="42" height="26" fill="#161616"/><rect x="1754" y="484" width="30" height="30" fill="#202020"/><rect x="1748" y="518" width="42" height="26" fill="#161616"/><rect x="1822" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="1816" y="518" width="42" height="26" fill="#161616"/><rect x="1890" y="484" width="30" height="30" fill="#3a3a3a"/><rect x="1884" y="518" width="42" height="26" fill="#161616"/><rect x="1958" y="484" width="30" height="30" fill="#202020"/><rect x="1952" y="518" width="42" height="26" fill="#161616"/><rect x="2026" y="484" width="30" height="30" fill="#2b2b2b"/><rect x="2020" y="518" width="42" height="26" fill="#161616"/><rect x="-388" y="556" width="30" height="30" fill="#202020"/><rect x="-394" y="590" width="42" height="26" fill="#161616"/><rect x="-320" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="-326" y="590" width="42" height="26" fill="#161616"/><rect x="-252" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="-258" y="590" width="42" height="26" fill="#161616"/><rect x="-184" y="556" width="30" height="30" fill="#202020"/><rect x="-190" y="590" width="42" height="26" fill="#161616"/><rect x="-116" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="-122" y="590" width="42" height="26" fill="#161616"/><rect x="-48" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="-54" y="590" width="42" height="26" fill="#161616"/><rect x="20" y="556" width="30" height="30" fill="#202020"/><rect x="14" y="590" width="42" height="26" fill="#161616"/><rect x="88" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="82" y="590" width="42" height="26" fill="#161616"/><rect x="156" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="150" y="590" width="42" height="26" fill="#161616"/><rect x="224" y="556" width="30" height="30" fill="#202020"/><rect x="218" y="590" width="42" height="26" fill="#161616"/><rect x="292" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="286" y="590" width="42" height="26" fill="#161616"/><rect x="360" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="354" y="590" width="42" height="26" fill="#161616"/><rect x="428" y="556" width="30" height="30" fill="#202020"/><rect x="422" y="590" width="42" height="26" fill="#161616"/><rect x="496" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="490" y="590" width="42" height="26" fill="#161616"/><rect x="564" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="558" y="590" width="42" height="26" fill="#161616"/><rect x="632" y="556" width="30" height="30" fill="#202020"/><rect x="626" y="590" width="42" height="26" fill="#161616"/><rect x="700" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="694" y="590" width="42" height="26" fill="#161616"/><rect x="768" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="762" y="590" width="42" height="26" fill="#161616"/><rect x="836" y="556" width="30" height="30" fill="#202020"/><rect x="830" y="590" width="42" height="26" fill="#161616"/><rect x="904" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="898" y="590" width="42" height="26" fill="#161616"/><rect x="972" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="966" y="590" width="42" height="26" fill="#161616"/><rect x="1040" y="556" width="30" height="30" fill="#202020"/><rect x="1034" y="590" width="42" height="26" fill="#161616"/><rect x="1108" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="1102" y="590" width="42" height="26" fill="#161616"/><rect x="1176" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="1170" y="590" width="42" height="26" fill="#161616"/><rect x="1380" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="1374" y="590" width="42" height="26" fill="#161616"/><rect x="1448" y="556" width="30" height="30" fill="#202020"/><rect x="1442" y="590" width="42" height="26" fill="#161616"/><rect x="1516" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="1510" y="590" width="42" height="26" fill="#161616"/><rect x="1584" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="1578" y="590" width="42" height="26" fill="#161616"/><rect x="1652" y="556" width="30" height="30" fill="#202020"/><rect x="1646" y="590" width="42" height="26" fill="#161616"/><rect x="1720" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="1714" y="590" width="42" height="26" fill="#161616"/><rect x="1788" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="1782" y="590" width="42" height="26" fill="#161616"/><rect x="1856" y="556" width="30" height="30" fill="#202020"/><rect x="1850" y="590" width="42" height="26" fill="#161616"/><rect x="1924" y="556" width="30" height="30" fill="#2b2b2b"/><rect x="1918" y="590" width="42" height="26" fill="#161616"/><rect x="1992" y="556" width="30" height="30" fill="#3a3a3a"/><rect x="1986" y="590" width="42" height="26" fill="#161616"/><rect x="-354" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="-360" y="662" width="42" height="26" fill="#161616"/><rect x="-286" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="-292" y="662" width="42" height="26" fill="#161616"/><rect x="-218" y="628" width="30" height="30" fill="#202020"/><rect x="-224" y="662" width="42" height="26" fill="#161616"/><rect x="-150" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="-156" y="662" width="42" height="26" fill="#161616"/><rect x="-82" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="-88" y="662" width="42" height="26" fill="#161616"/><rect x="-14" y="628" width="30" height="30" fill="#202020"/><rect x="-20" y="662" width="42" height="26" fill="#161616"/><rect x="54" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="48" y="662" width="42" height="26" fill="#161616"/><rect x="122" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="116" y="662" width="42" height="26" fill="#161616"/><rect x="190" y="628" width="30" height="30" fill="#202020"/><rect x="184" y="662" width="42" height="26" fill="#161616"/><rect x="258" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="252" y="662" width="42" height="26" fill="#161616"/><rect x="326" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="320" y="662" width="42" height="26" fill="#161616"/><rect x="394" y="628" width="30" height="30" fill="#202020"/><rect x="388" y="662" width="42" height="26" fill="#161616"/><rect x="462" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="456" y="662" width="42" height="26" fill="#161616"/><rect x="530" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="524" y="662" width="42" height="26" fill="#161616"/><rect x="598" y="628" width="30" height="30" fill="#202020"/><rect x="592" y="662" width="42" height="26" fill="#161616"/><rect x="666" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="660" y="662" width="42" height="26" fill="#161616"/><rect x="734" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="728" y="662" width="42" height="26" fill="#161616"/><rect x="802" y="628" width="30" height="30" fill="#202020"/><rect x="796" y="662" width="42" height="26" fill="#161616"/><rect x="870" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="864" y="662" width="42" height="26" fill="#161616"/><rect x="938" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="932" y="662" width="42" height="26" fill="#161616"/><rect x="1006" y="628" width="30" height="30" fill="#202020"/><rect x="1000" y="662" width="42" height="26" fill="#161616"/><rect x="1074" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="1068" y="662" width="42" height="26" fill="#161616"/><rect x="1142" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="1136" y="662" width="42" height="26" fill="#161616"/><rect x="1346" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="1340" y="662" width="42" height="26" fill="#161616"/><rect x="1414" y="628" width="30" height="30" fill="#202020"/><rect x="1408" y="662" width="42" height="26" fill="#161616"/><rect x="1482" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="1476" y="662" width="42" height="26" fill="#161616"/><rect x="1550" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="1544" y="662" width="42" height="26" fill="#161616"/><rect x="1618" y="628" width="30" height="30" fill="#202020"/><rect x="1612" y="662" width="42" height="26" fill="#161616"/><rect x="1686" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="1680" y="662" width="42" height="26" fill="#161616"/><rect x="1754" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="1748" y="662" width="42" height="26" fill="#161616"/><rect x="1822" y="628" width="30" height="30" fill="#202020"/><rect x="1816" y="662" width="42" height="26" fill="#161616"/><rect x="1890" y="628" width="30" height="30" fill="#2b2b2b"/><rect x="1884" y="662" width="42" height="26" fill="#161616"/><rect x="1958" y="628" width="30" height="30" fill="#3a3a3a"/><rect x="1952" y="662" width="42" height="26" fill="#161616"/><rect x="2026" y="628" width="30" height="30" fill="#202020"/><rect x="2020" y="662" width="42" height="26" fill="#161616"/>
+  <rect x="-600" y="738" width="2900" height="14" fill="#fff"/>
+  <rect x="-600" y="1130" width="2900" height="700" fill="#090909"/><rect x="-600" y="1126" width="2900" height="6" fill="#fff"/>
+  <path d="M -600 1230 L 2300 1230" stroke="rgba(255,255,255,.08)" stroke-width="3"/><path d="M -600 1330 L 2300 1330" stroke="rgba(255,255,255,.06)" stroke-width="3"/>
+  <rect x="20" y="860" width="340" height="270" fill="#111" stroke="#fff" stroke-width="5"/><rect x="8" y="822" width="364" height="40" fill="#fff"/>
+  <rect x="34" y="1056" width="312" height="14" fill="#555"/>
+  <polygon points="538,1128 582,1128 582,1146 560,1160 538,1146" fill="#fff"/>
+  <rect id="base1" x="1216" y="1108" width="84" height="30" fill="#fff" stroke="#000" stroke-width="3"/>
+  <text x="560" y="1216" font-size="40" fill="#fff" text-anchor="middle" opacity=".75">HOME</text>
+  <text x="1258" y="1216" font-size="40" fill="#fff" text-anchor="middle" opacity=".75">FIRST</text>
+  <text x="190" y="1000" font-size="1" fill="none">.</text>
+  <g id="chars"></g>
+  <line id="syncl" x1="1258" y1="1146" x2="1258" y2="982" stroke="#D62828" stroke-width="7" stroke-dasharray="12 9" style="opacity:0"/>
+  <circle id="ball" cx="610" cy="1114" r="13" fill="#fff" stroke="#D62828" stroke-width="4" style="opacity:0"/>
+  <g id="bB1" style="opacity:0"><rect x="1020" y="640" width="420" height="138" rx="22" fill="#fff" stroke="#000" stroke-width="5"/><polygon points="1282,776 1318,776 1314,818" fill="#fff"/><text x="1230.0" y="705.5" text-anchor="middle" font-size="50" fill="#000">TIE GOES TO</text><text x="1230.0" y="755.5" text-anchor="middle" font-size="50" fill="#000">THE RUNNER!</text></g>
+  <g id="bU2" style="opacity:0"><rect x="810" y="700" width="330" height="138" rx="22" fill="#fff" stroke="#000" stroke-width="5"/><polygon points="1092,836 1128,836 1124,878" fill="#fff"/><text x="975.0" y="765.5" text-anchor="middle" font-size="50" fill="#000">SHOW ME</text><text x="975.0" y="815.5" text-anchor="middle" font-size="50" fill="#000">THE RULE.</text></g>
+  <g id="bB2" style="opacity:0"><rect x="1010" y="640" width="400" height="138" rx="22" fill="#fff" stroke="#000" stroke-width="5"/><polygon points="1242,776 1278,776 1274,818" fill="#fff"/><text x="1210.0" y="705.5" text-anchor="middle" font-size="50" fill="#000">SO WHO TOLD</text><text x="1210.0" y="755.5" text-anchor="middle" font-size="50" fill="#000">ME THAT?</text></g>
+  <g id="bW" style="opacity:0"><rect x="950" y="680" width="340" height="140" rx="22" fill="#D62828" stroke="#000" stroke-width="5" stroke-dasharray="14 10"/><polygon points="1132,818 1168,818 1164,860" fill="#D62828"/><text x="1120.0" y="741.7" text-anchor="middle" font-size="46" fill="#fff">TIE GOES TO</text><text x="1120.0" y="787.7" text-anchor="middle" font-size="46" fill="#fff">THE RUNNER...</text></g>
+</svg>
+</div></div>
+  <div id="bookwrap" class="clip layer" data-start="0" data-duration="42.0" data-track-index="2">
+<svg id="bookv" class="layer" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-allow-overlap style="pointer-events:none">
+  <g id="bk" style="opacity:0"><rect x="136" y="736" width="808" height="484" rx="14" fill="#D62828" stroke="#000" stroke-width="6"/>
+    <rect x="166" y="756" width="374" height="444" fill="#f1f1f1"/><rect x="540" y="756" width="374" height="444" fill="#f1f1f1"/>
+    <g id="pages"></g><rect x="534" y="756" width="12" height="444" fill="#bbb"/></g>
+</svg>
+</div>
+  <div id="ovl" class="clip layer" data-start="0" data-duration="42.0" data-track-index="3">
+<div id="sametxt" class="big" style="top:230px;font-size:190px;opacity:0"><span class="r">SAME</span> TIME</div>
+<div id="outstamp" class="big stamp">OUT!</div>
+<div id="pc" class="big"><small>RULEBOOK CHECK</small>PAGE <span id="pcn">1</span></div>
+<div id="rule"><span class="tag">THE RULE</span><span>THE</span><span>RUNNER</span><span>IS</span><span id="rw_out">OUT</span><span>IF</span><span>THE</span><span id="rw_ball">BALL</span><span id="rw_beats">BEATS</span><span id="rw_him">HIM</span><span>TO THE</span><span id="rw_base">BASE.</span></div>
+<div id="notie" class="big">NO<br>TIE.</div>
+</div>
+  
+<div id="hook" class="clip layer" data-start="0" data-duration="42" data-track-index="8">
+  <div id="hookin" class="layer" style="transform-origin:540px 1100px">
+    <div class="big" style="top:214px;font-size:218px;"><span id="hw0">TIE</span> <span id="hw1">GOES</span><br><span id="hw2">TO</span> <span id="hw3">THE</span><br><span id="hw4" class="r" style="font-size:268px">RUNNER</span></div>
+    <svg class="layer" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" data-layout-allow-overlap>
+      <rect x="0" y="1400" width="1080" height="520" fill="#090909"/><rect x="0" y="1396" width="1080" height="6" fill="#fff"/><rect x="700" y="1378" width="150" height="40" fill="#fff"/>
+      <g id="hookchars"></g>
+    </svg>
+  </div>
+</div>
+  <div id="c0" class="clip cap" data-start="2.615" data-duration="0.660" data-track-index="5"><div class="cl"><span class="cw" id="c0w0">SO</span><span class="cw" id="c0w1">HE</span><span class="cw" id="c0w2">TESTS</span></div></div><div id="c1" class="clip cap" data-start="3.265" data-duration="1.285" data-track-index="5"><div class="cl"><span class="cw" id="c1w0">IT.</span><span class="cw" id="c1w1">GROUND</span><span class="cw" id="c1w2">BALL</span><span class="cw" id="c1w3">TO</span></div></div><div id="c2" class="clip cap" data-start="4.540" data-duration="0.560" data-track-index="5"><div class="cl"><span class="cw" id="c2w0">SHORT.</span></div></div><div id="c3" class="clip cap" data-start="5.090" data-duration="0.685" data-track-index="5"><div class="cl"><span class="cw" id="c3w0">HE</span><span class="cw" id="c3w1">RUNS</span><span class="cw" id="c3w2">FULL</span></div></div><div id="c4" class="clip cap" data-start="5.765" data-duration="0.904" data-track-index="5"><div class="cl"><span class="cw" id="c4w0">SPEED.</span></div></div><div id="c5" class="clip cap" data-start="6.576" data-duration="0.710" data-track-index="5"><div class="cl"><span class="cw" id="c5w0">THE</span><span class="cw" id="c5w1">THROW</span><span class="cw" id="c5w2">AND</span></div></div><div id="c6" class="clip cap" data-start="7.276" data-duration="0.785" data-track-index="5"><div class="cl"><span class="cw" id="c6w0">HIS</span><span class="cw" id="c6w1">FOOT</span><span class="cw" id="c6w2">HIT</span></div></div><div id="c7" class="clip cap" data-start="8.051" data-duration="0.935" data-track-index="5"><div class="cl"><span class="cw" id="c7w0">FIRST</span><span class="cw" id="c7w1">BASE</span><span class="cw" id="c7w2">AT</span></div></div><div id="c8" class="clip cap" data-start="8.976" data-duration="0.960" data-track-index="5"><div class="cl"><span class="cw" id="c8w0">THE</span><span class="cw" id="c8w1">EXACT</span><span class="cw" id="c8w2">SAME</span></div></div><div id="c9" class="clip cap" data-start="9.926" data-duration="0.750" data-track-index="5"><div class="cl"><span class="cw" id="c9w0">TIME.</span></div></div><div id="c10" class="clip cap" data-start="10.687" data-duration="0.685" data-track-index="5"><div class="cl"><span class="cw" id="c10w0">UMP</span><span class="cw" id="c10w1">YELLS,</span></div></div><div id="c11" class="clip cap" data-start="11.362" data-duration="0.747" data-track-index="5"><div class="cl"><span class="cw" id="c11w0">OUT!</span></div></div><div id="c12" class="clip cap" data-start="12.181" data-duration="1.035" data-track-index="5"><div class="cl"><span class="cw" id="c12w0">YOUR</span><span class="cw" id="c12w1">BOY</span><span class="cw" id="c12w2">SAYS,</span></div></div><div id="c13" class="clip cap" data-start="13.206" data-duration="0.635" data-track-index="5"><div class="cl"><span class="cw" id="c13w0">TIE</span><span class="cw" id="c13w1">GOES</span><span class="cw" id="c13w2">TO</span></div></div><div id="c14" class="clip cap" data-start="13.831" data-duration="0.846" data-track-index="5"><div class="cl"><span class="cw" id="c14w0">THE</span><span class="cw" id="c14w1">RUNNER!</span></div></div><div id="c15" class="clip cap" data-start="14.812" data-duration="0.560" data-track-index="5"><div class="cl"><span class="cw" id="c15w0">UMP</span><span class="cw" id="c15w1">SAYS,</span></div></div><div id="c16" class="clip cap" data-start="15.362" data-duration="1.320" data-track-index="5"><div class="cl"><span class="cw" id="c16w0">SHOW</span><span class="cw" id="c16w1">ME</span><span class="cw" id="c16w2">THE</span><span class="cw" id="c16w3">RULE.</span></div></div><div id="c17" class="clip cap" data-start="16.722" data-duration="0.685" data-track-index="5"><div class="cl"><span class="cw" id="c17w0">SO</span><span class="cw" id="c17w1">HE</span><span class="cw" id="c17w2">OPENS</span></div></div><div id="c18" class="clip cap" data-start="17.397" data-duration="0.835" data-track-index="5"><div class="cl"><span class="cw" id="c18w0">THE</span><span class="cw" id="c18w1">RULEBOOK.</span></div></div><div id="c19" class="clip cap" data-start="18.222" data-duration="1.435" data-track-index="5"><div class="cl"><span class="cw" id="c19w0">PAGE</span><span class="cw" id="c19w1">AFTER</span><span class="cw" id="c19w2">PAGE.</span></div></div><div id="c20" class="clip cap" data-start="19.647" data-duration="0.787" data-track-index="5"><div class="cl"><span class="cw" id="c20w0">NOTHING.</span></div></div><div id="c21" class="clip cap" data-start="20.376" data-duration="1.160" data-track-index="5"><div class="cl"><span class="cw" id="c21w0">THE</span><span class="cw" id="c21w1">COACH</span><span class="cw" id="c21w2">HELPS.</span></div></div><div id="c22" class="clip cap" data-start="21.526" data-duration="0.910" data-track-index="5"><div class="cl"><span class="cw" id="c22w0">THE</span><span class="cw" id="c22w1">WHOLE</span><span class="cw" id="c22w2">DUGOUT</span></div></div><div id="c23" class="clip cap" data-start="22.426" data-duration="0.735" data-track-index="5"><div class="cl"><span class="cw" id="c23w0">HELPS.</span></div></div><div id="c24" class="clip cap" data-start="23.151" data-duration="0.685" data-track-index="5"><div class="cl"><span class="cw" id="c24w0">HIS</span><span class="cw" id="c24w1">MOM</span><span class="cw" id="c24w2">IN</span></div></div><div id="c25" class="clip cap" data-start="23.826" data-duration="0.735" data-track-index="5"><div class="cl"><span class="cw" id="c25w0">THE</span><span class="cw" id="c25w1">STANDS</span><span class="cw" id="c25w2">IS</span></div></div><div id="c26" class="clip cap" data-start="24.551" data-duration="1.375" data-track-index="5"><div class="cl"><span class="cw" id="c26w0">CHECKING</span><span class="cw" id="c26w1">HER</span><span class="cw" id="c26w2">PHONE.</span></div></div><div id="c27" class="clip cap" data-start="26.312" data-duration="0.635" data-track-index="5"><div class="cl"><span class="cw" id="c27w0">UMP</span><span class="cw" id="c27w1">READS</span><span class="cw" id="c27w2">IT</span></div></div><div id="c28" class="clip cap" data-start="26.937" data-duration="1.160" data-track-index="5"><div class="cl"><span class="cw" id="c28w0">OUT.</span><span class="cw" id="c28w1">THE</span><span class="cw" id="c28w2">RUNNER</span><span class="cw" id="c28w3">IS</span></div></div><div id="c29" class="clip cap" data-start="28.087" data-duration="0.450" data-track-index="5"><div class="cl"><span class="cw" id="c29w0">OUT</span><span class="cw" id="c29w1">IF</span><span class="cw" id="c29w2">THE</span></div></div><div id="c30" class="clip cap" data-start="28.512" data-duration="0.785" data-track-index="5"><div class="cl"><span class="cw" id="c30w0">BALL</span><span class="cw" id="c30w1">BEATS</span><span class="cw" id="c30w2">HIM</span></div></div><div id="c31" class="clip cap" data-start="29.287" data-duration="1.010" data-track-index="5"><div class="cl"><span class="cw" id="c31w0">TO</span><span class="cw" id="c31w1">THE</span><span class="cw" id="c31w2">BASE.</span></div></div><div id="c32" class="clip cap" data-start="30.287" data-duration="0.810" data-track-index="5"><div class="cl"><span class="cw" id="c32w0">THAT'S</span><span class="cw" id="c32w1">IT.</span></div></div><div id="c33" class="clip cap" data-start="31.087" data-duration="1.081" data-track-index="5"><div class="cl"><span class="cw" id="c33w0">NO</span><span class="cw" id="c33w1">TIE.</span></div></div><div id="c34" class="clip cap" data-start="32.184" data-duration="1.035" data-track-index="5"><div class="cl"><span class="cw" id="c34w0">YOUR</span><span class="cw" id="c34w1">BOY</span><span class="cw" id="c34w2">SAYS,</span></div></div><div id="c35" class="clip cap" data-start="33.209" data-duration="0.510" data-track-index="5"><div class="cl"><span class="cw" id="c35w0">SO</span><span class="cw" id="c35w1">WHO</span><span class="cw" id="c35w2">TOLD</span></div></div><div id="c36" class="clip cap" data-start="33.709" data-duration="0.822" data-track-index="5"><div class="cl"><span class="cw" id="c36w0">ME</span><span class="cw" id="c36w1">THAT?</span></div></div><div id="c37" class="clip cap" data-start="34.529" data-duration="0.710" data-track-index="5"><div class="cl"><span class="cw" id="c37w0">THE</span><span class="cw" id="c37w1">WHOLE</span><span class="cw" id="c37w2">TEAM</span></div></div><div id="c38" class="clip cap" data-start="35.229" data-duration="0.860" data-track-index="5"><div class="cl"><span class="cw" id="c38w0">SLOWLY</span><span class="cw" id="c38w1">POINTS</span><span class="cw" id="c38w2">AT</span></div></div><div id="c39" class="clip cap" data-start="36.079" data-duration="0.779" data-track-index="5"><div class="cl"><span class="cw" id="c39w0">COACH.</span></div></div><div id="c40" class="clip cap" data-start="36.841" data-duration="1.010" data-track-index="5"><div class="cl"><span class="cw" id="c40w0">NEXT</span><span class="cw" id="c40w1">BATTER</span><span class="cw" id="c40w2">WALKS</span></div></div><div id="c41" class="clip cap" data-start="37.841" data-duration="0.535" data-track-index="5"><div class="cl"><span class="cw" id="c41w0">UP.</span></div></div><div id="c42" class="clip cap" data-start="38.366" data-duration="1.035" data-track-index="5"><div class="cl"><span class="cw" id="c42w0">YOUR</span><span class="cw" id="c42w1">BOY</span><span class="cw" id="c42w2">WHISPERS,</span></div></div><div id="c43" class="clip cap" data-start="39.391" data-duration="0.735" data-track-index="5"><div class="cl"><span class="cw" id="c43w0">TIE</span><span class="cw" id="c43w1">GOES</span><span class="cw" id="c43w2">TO</span></div></div><div id="c44" class="clip cap" data-start="40.116" data-duration="0.564" data-track-index="5"><div class="cl"><span class="cw" id="c44w0">THE</span><span class="cw" id="c44w1">RUNNER.</span></div></div>
+  <div id="flash" class="clip layer flash" data-start="0" data-duration="42.0" data-track-index="9"></div>
+  <audio id="mix" src="assets/mix.wav" data-start="0" data-duration="42.0" data-track-index="10" data-volume="1"></audio>
+</div>
+<script>
+const T = {"tie": 1.134, "goes": 1.509, "to": 1.809, "runner": 2.009, "swears": 0.559, "ground": 3.65, "short": 4.6, "runs": 5.275, "speed": 5.825, "throw": 6.811, "foot": 7.536, "exact": 9.186, "same": 9.686, "time": 9.986, "ump": 10.747, "out": 11.422, "tie2": 13.266, "show": 15.422, "rule": 15.822, "opens": 17.082, "rulebook": 17.582, "page": 18.282, "nothing": 19.707, "coach": 20.561, "dugout": 21.586, "mom": 23.436, "phone": 25.161, "reads": 26.572, "rule_the": 27.472, "r_out": 28.147, "beats": 28.922, "him": 29.172, "base": 29.522, "thats": 30.347, "no": 31.147, "notie": 31.397, "so": 33.269, "who": 33.394, "team": 34.964, "points": 35.739, "coach2": 36.139, "next": 36.901, "whispers": 38.851, "tie3": 39.451, "runner3": 40.301, "end": 40.657};
+const CAPS = [];
+function cap(n, times) { CAPS.push([n, times]); }
+cap(0,[[2.645, 2.775], [2.77, 2.875], [2.92, 3.275]]);
+cap(1,[[3.295, 3.525], [3.62, 4.025], [4.07, 4.375], [4.395, 4.5]]);
+cap(2,[[4.57, 5.05]]);
+cap(3,[[5.12, 5.225], [5.245, 5.525], [5.545, 5.75]]);
+cap(4,[[5.795, 6.389]]);
+cap(5,[[6.606, 6.711], [6.781, 7.186], [7.206, 7.311]]);
+cap(6,[[7.306, 7.461], [7.506, 7.811], [7.831, 8.036]]);
+cap(7,[[8.081, 8.386], [8.431, 8.911], [8.931, 9.011]]);
+cap(8,[[9.006, 9.136], [9.156, 9.611], [9.656, 9.936]]);
+cap(9,[[9.956, 10.396]]);
+cap(10,[[10.717, 10.897], [10.917, 11.272]]);
+cap(11,[[11.392, 11.829]]);
+cap(12,[[12.211, 12.341], [12.361, 12.641], [12.686, 13.141]]);
+cap(13,[[13.236, 13.491], [13.511, 13.766], [13.786, 13.866]]);
+cap(14,[[13.861, 13.966], [13.986, 14.397]]);
+cap(15,[[14.842, 15.022], [15.042, 15.347]]);
+cap(16,[[15.392, 15.522], [15.517, 15.647], [15.642, 15.747], [15.792, 16.402]]);
+cap(17,[[16.752, 16.882], [16.877, 16.982], [17.052, 17.407]]);
+cap(18,[[17.427, 17.532], [17.552, 18.132]]);
+cap(19,[[18.252, 18.632], [18.677, 18.907], [18.952, 19.557]]);
+cap(20,[[19.677, 20.154]]);
+cap(21,[[20.406, 20.511], [20.531, 20.861], [20.881, 21.461]]);
+cap(22,[[21.556, 21.636], [21.656, 21.936], [21.981, 22.436]]);
+cap(23,[[22.456, 23.086]]);
+cap(24,[[23.181, 23.361], [23.406, 23.761], [23.756, 23.886]]);
+cap(25,[[23.856, 23.936], [23.981, 24.386], [24.406, 24.536]]);
+cap(26,[[24.581, 24.936], [24.931, 25.061], [25.131, 25.646]]);
+cap(27,[[26.342, 26.522], [26.542, 26.797], [26.792, 26.872]]);
+cap(28,[[26.967, 27.347], [27.442, 27.547], [27.567, 27.872], [27.892, 28.022]]);
+cap(29,[[28.117, 28.272], [28.267, 28.397], [28.392, 28.497]]);
+cap(30,[[28.542, 28.847], [28.892, 29.147], [29.142, 29.297]]);
+cap(31,[[29.317, 29.397], [29.392, 29.472], [29.492, 30.172]]);
+cap(32,[[30.317, 30.672], [30.717, 30.997]]);
+cap(33,[[31.117, 31.322], [31.367, 31.888]]);
+cap(34,[[32.214, 32.394], [32.414, 32.694], [32.739, 33.169]]);
+cap(35,[[33.239, 33.369], [33.364, 33.494], [33.514, 33.744]]);
+cap(36,[[33.739, 33.869], [33.889, 34.251]]);
+cap(37,[[34.559, 34.639], [34.659, 34.914], [34.934, 35.214]]);
+cap(38,[[35.259, 35.689], [35.709, 36.014], [36.009, 36.089]]);
+cap(39,[[36.109, 36.578]]);
+cap(40,[[36.871, 37.151], [37.171, 37.476], [37.496, 37.776]]);
+cap(41,[[37.871, 38.251]]);
+cap(42,[[38.396, 38.526], [38.546, 38.801], [38.821, 39.351]]);
+cap(43,[[39.421, 39.726], [39.746, 40.026], [40.046, 40.126]]);
+cap(44,[[40.146, 40.251], [40.271, 40.657]]);
+const NS = "http://www.w3.org/2000/svg";
+const DUR = 42;
+function el(p, tag, a) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; }
+// ---- block characters: feet at (0,0) of the group, facing +x (dir -1 flips). Arm rotation -90 = pointing forward, 180 = up, +90 = back.
+function mk(parent, id, o) {
+  const g = el(parent, "g", { id }); const f = el(g, "g", { id: id + "_f" }); const st = o.stroke || "#fff", sw = 3;
+  const limb = (sub, w, h, fill) => { const l = el(f, "g", { id: id + "_" + sub }); el(l, "rect", { x: -w / 2, y: 0, width: w, height: h, fill, stroke: st, "stroke-width": sw }); return l; };
+  limb("al", 20, 90, o.arm || o.body); limb("ll", 24, 86, o.legs || o.body); limb("lr", 24, 86, o.legs || o.body);
+  el(f, "rect", { x: -42, y: -206, width: 84, height: 124, fill: o.body, stroke: st, "stroke-width": sw });
+  if (o.stripe) el(f, "rect", { x: -39, y: -152, width: 78, height: 20, fill: o.stripe });
+  if (o.chest) el(f, "rect", { x: -28, y: -192, width: 56, height: 54, fill: "none", stroke: "#fff", "stroke-width": 4 });
+  const h = el(f, "g", { id: id + "_h" });
+  if (o.hair) el(h, "rect", { x: -42, y: -78, width: 40, height: 92, fill: "#000", stroke: st, "stroke-width": sw });
+  el(h, "rect", { x: -36, y: -72, width: 72, height: 72, fill: o.head || "#e9e9e9", stroke: st, "stroke-width": sw });
+  const eyes = el(h, "g", { id: id + "_eyes" }); el(eyes, "rect", { x: 3, y: -50, width: 9, height: 13, fill: "#000" }); el(eyes, "rect", { x: 21, y: -50, width: 9, height: 13, fill: "#000" });
+  el(h, "path", { id: id + "_mouth", d: "M 5 -26 Q 18 -13 31 -26", fill: "none", stroke: "#000", "stroke-width": 5, "stroke-linecap": "round" });
+  if (o.cap) { const cs = o.capStroke || "#fff"; el(h, "rect", { x: -39, y: -90, width: 78, height: 26, fill: o.cap, stroke: cs, "stroke-width": sw }); el(h, "rect", { x: 12, y: -68, width: 50, height: 11, fill: o.cap, stroke: cs, "stroke-width": sw }); }
+  const ar = limb("ar", 20, 90, o.arm || o.body);
+  if (o.mitt) el(ar, "rect", { x: -9, y: 80, width: 40, height: 40, fill: "#D62828", stroke: "#fff", "stroke-width": 3 });
+  if (o.phone) { el(ar, "rect", { x: -10, y: 78, width: 30, height: 48, fill: "#222", stroke: "#fff", "stroke-width": 3 }); el(ar, "rect", { id: id + "_scr", x: -5, y: 84, width: 20, height: 36, fill: "#fff" }); }
+  if (o.book) { el(ar, "rect", { x: -16, y: 70, width: 56, height: 70, fill: "#D62828", stroke: "#fff", "stroke-width": 3 }); el(ar, "rect", { id: id + "_pg", x: -10, y: 74, width: 40, height: 62, fill: "#f1f1f1" }); }
+  gsap.set(f, { svgOrigin: "0 0", scaleX: (o.dir || 1) * (o.s || 1), scaleY: o.s || 1 });
+  gsap.set([`#${id}_al`, `#${id}_ar`, `#${id}_ll`, `#${id}_lr`], { transformOrigin: "50% 0%" });
+  gsap.set(`#${id}_al`, { x: -42, y: -196 }); gsap.set(`#${id}_ar`, { x: 42, y: -196 });
+  gsap.set(`#${id}_ll`, { x: -14, y: -86 }); gsap.set(`#${id}_lr`, { x: 14, y: -86 });
+  gsap.set(`#${id}_h`, { y: -206, transformOrigin: "50% 100%" });
+  gsap.set(g, { x: o.x, y: o.y });
+  return g;
+}
+const CH = document.getElementById("chars");
+const BOY = { body: "#fff", stripe: "#D62828", cap: "#D62828", legs: "#fff" };
+const MATE = { body: "#6e6e6e", legs: "#6e6e6e", head: "#d6d6d6" };
+mk(CH, "NB", { ...MATE, x: 300, y: 1130, cap: "#000", body: "#8a8a8a", legs: "#8a8a8a" });
+mk(CH, "M1", { ...MATE, x: 95, y: 1130, book: 1 }); mk(CH, "M2", { ...MATE, x: 185, y: 1130, book: 1 }); mk(CH, "M3", { ...MATE, x: 270, y: 1130, book: 1 });
+mk(CH, "CO", { body: "#bdbdbd", legs: "#bdbdbd", cap: "#fff", capStroke: "#000", x: 398, y: 1130, book: 1 });
+mk(CH, "SS", { ...MATE, x: 900, y: 1130, dir: -1 });
+mk(CH, "UM", { body: "#0b0b0b", legs: "#0b0b0b", cap: "#0b0b0b", chest: 1, x: 1120, y: 1180 });
+mk(CH, "B", { ...BOY, x: 560, y: 1130 });
+mk(CH, "F1", { ...MATE, x: 1395, y: 1130, dir: -1, mitt: 1 });
+mk(CH, "MOM", { body: "#fff", legs: "#fff", hair: 1, head: "#e9e9e9", x: 1250, y: 738, dir: -1, phone: 1 });
+gsap.set("#NB", { opacity: 0 });
+// hook: the same Your Boy, big, arms crossed
+const HC = document.getElementById("hookchars");
+mk(HC, "HB", { ...BOY, x: 540, y: 1560, s: 1.9 });
+gsap.set(["#HB_al", "#HB_ar"], { opacity: 0 });
+el(document.querySelector("#HB_f"), "rect", { x: -52, y: -176, width: 104, height: 26, fill: "#fff", stroke: "#fff", "stroke-width": 3 });
+el(document.querySelector("#HB_f"), "rect", { x: -52, y: -176, width: 104, height: 26, fill: "none", stroke: "#000", "stroke-width": 3 });
+gsap.set("#cam", { x: 0, y: 0, scale: 1, transformOrigin: "0 0" });
+gsap.set(["#bB1", "#bU2", "#bB2", "#bW"], { transformOrigin: "50% 100%" });
+
+const tl = gsap.timeline({ paused: true });
+const CUES = [];
+const cue = (n, t, g = 0) => CUES.push([n, +t.toFixed(3), g]);
+const cam = (t, x, y, s, d = 0.4, ease = "power3.inOut", ty = 960) => tl.to("#cam", { x: 540 - x * s, y: ty - y * s, scale: s, duration: d, ease }, t);
+const camF = (t, x, y, s, d, e, ty) => cam(t, x + 420, y, s, d, e, ty);
+const flash = (t, a = 0.22, d = 0.16) => { tl.fromTo("#flash", { opacity: a }, { opacity: 0, duration: d, ease: "power2.out", immediateRender: false }, t); };
+const pop = (sel, t, from = { opacity: 0, scale: 0.6, y: 24 }, d = 0.34) => tl.fromTo(sel, from, { opacity: 1, scale: 1, y: 0, duration: d, ease: "back.out(2.4)", immediateRender: false }, t);
+const hide = (sel, t, d = 0.18) => tl.to(sel, { opacity: 0, duration: d, ease: "power2.in" }, t);
+const cutw = (t, g = -9) => { flash(t, 0.35, 0.2); cue("whoosh", t, g); };
+const swing = (sel, t, a, b, per, n, from, to) => tl.fromTo(sel, { rotation: from }, { rotation: to, duration: per, repeat: n, yoyo: true, ease: "sine.inOut", immediateRender: false }, t);
+
+// ======================================================= 0-2.9 HOOK (frame 0 = the loop frame)
+tl.to("#hookin", { scale: 1.09, duration: 2.8, ease: "power1.inOut" }, 0);
+tl.to("#HB_lr", { rotation: 16, duration: 0.18, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.05);   // foot tap
+tl.to("#HB_h", { rotation: 7, duration: 0.2, yoyo: true, repeat: 1, ease: "power2.out" }, T.swears);
+tl.to("#HB_h", { rotation: -6, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, T.tie - 0.1);
+[["#hw0", T.tie], ["#hw1", T.goes], ["#hw2", T.to], ["#hw3", T.to + 0.075], ["#hw4", T.runner]].forEach(([s, t]) => tl.fromTo(s, { scale: 1 }, { scale: 1.16, duration: 0.11, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, t));
+cue("impact", 0.0, -8); cue("tick", T.tie, -4); cue("tick", T.goes, -4); cue("tick", T.runner, -2);
+// cut to the field
+tl.set("#hook", { opacity: 0 }, 2.86); cutw(2.86, -7);
+
+// ======================================================= 2.9-10.6 THE TEST: ground ball, the run, the throw, SAME TIME
+camF(2.88, 200, 1000, 1.5, 0.3, "power4.out");
+// Your Boy: crouch, then run. Run legs fast, then slow-mo for the last stretch.
+tl.to("#B", { x: 980, duration: T.throw - 3.65 + 0.1, ease: "power1.in" }, 3.65);
+tl.to("#B", { x: 1210, duration: 9.65 - (T.throw + 0.1), ease: "power2.out" }, T.throw + 0.1 + (3.65 - 3.65) + 3.65 - 3.65 + 0.0);
+swing("#B_ll", 3.65, 0, 19, 0.15, 19, -45, 45); swing("#B_lr", 3.65, 0, 19, 0.15, 19, 45, -45);
+swing("#B_al", 3.65, 0, 19, 0.15, 19, 50, -50); swing("#B_ar", 3.65, 0, 19, 0.15, 19, -50, 50);
+swing("#B_ll", 6.7, 0, 5, 0.45, 5, -45, 45); swing("#B_lr", 6.7, 0, 5, 0.45, 5, 45, -45);
+swing("#B_al", 6.7, 0, 5, 0.45, 5, 50, -50); swing("#B_ar", 6.7, 0, 5, 0.45, 5, -50, 50);
+tl.to("#B_ll", { rotation: 38, duration: 0.2, ease: "power2.out" }, 9.42); tl.to("#B_lr", { rotation: -52, duration: 0.2, ease: "power2.out" }, 9.42);
+tl.to("#B_ar", { rotation: -70, duration: 0.2 }, 9.42); tl.to("#B_al", { rotation: 55, duration: 0.2 }, 9.42);
+// ground ball to short
+tl.set("#ball", { opacity: 1, attr: { cx: 610, cy: 1114 } }, 3.62); cue("hit", 3.62, 0); cue("whoosh", 3.62, -10);
+tl.to("#ball", { attr: { cx: 868 }, duration: 0.98, ease: "power1.out" }, 3.65);
+tl.fromTo("#ball", { attr: { cy: 1114 } }, { attr: { cy: 1060 }, duration: 0.14, yoyo: true, repeat: 6, ease: "power1.out", immediateRender: false }, 3.65);
+tl.to("#ball", { attr: { cy: 1054 }, duration: 0.1 }, 4.64);
+tl.to("#SS_ar", { rotation: -40, duration: 0.3, ease: "power2.out" }, 4.2);
+tl.to("#SS_f", { y: 14, duration: 0.2, yoyo: true, repeat: 1 }, 4.5); cue("glove", 4.64, -2);
+camF(3.62, 340, 1000, 1.35, 0.55, "power2.out");            // follows the ball (starts as the first punch ends)
+camF(4.55, 480, 1000, 1.6, 0.35, "power4.out");
+camF(5.25, 560, 1000, 1.25, 0.9, "power2.inOut");
+cue("whoosh", 5.25, -12);
+// SS turns and throws
+tl.to("#SS_f", { scaleX: 1, duration: 0.15 }, 6.35);
+tl.to("#ball", { attr: { cx: 925, cy: 930 }, duration: 0.25, ease: "power2.out" }, 6.4);
+tl.to("#SS_ar", { rotation: 140, duration: 0.25, ease: "power2.out" }, 6.4);
+tl.to("#SS_ar", { rotation: -70, duration: 0.14, ease: "power3.in" }, 6.7);
+tl.to("#ball", { attr: { cx: 1258 }, duration: 9.65 - 6.84, ease: "power2.out" }, 6.84);
+tl.to("#ball", { attr: { cy: 800 }, duration: 1.3, ease: "power2.out" }, 6.84);
+tl.to("#ball", { attr: { cy: 992 }, duration: 9.65 - 6.84 - 1.3, ease: "power1.in" }, 6.84 + 1.3);
+cue("whoosh", 6.8, -4); cue("riser-s", 9.65, -4);
+camF(6.65, 650, 1000, 1.45, 0.4, "power4.out");
+camF(7.2, 790, 1040, 1.8, 2.4, "power1.inOut");
+// first baseman stretches
+tl.to("#F1_ar", { rotation: -55, duration: 0.8, ease: "power2.out" }, 7.6);
+// the freeze: foot and ball arrive on the same frame
+tl.to("#F1_ar", { rotation: -60, duration: 0.1, yoyo: true, repeat: 1 }, 9.65);
+camF(9.64, 838, 1050, 2.7, 0.22, "power4.out");
+tl.fromTo("#stage", { filter: "grayscale(0)" }, { filter: "grayscale(1)", duration: 0.12, immediateRender: false }, 9.65);
+tl.to("#stage", { filter: "grayscale(0)", duration: 0.2 }, 10.55);
+tl.fromTo("#syncl", { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, 9.68); hide("#syncl", 10.5);
+tl.fromTo("#sametxt", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(2.2)", immediateRender: false }, T.same);
+hide("#sametxt", 10.52, 0.12);
+flash(9.65, 0.55, 0.3); cue("impact", 9.65, 1); cue("glove", 9.65, 0);
+
+tl.set("#ball", { opacity: 0 }, 10.58);
+// ======================================================= 10.6-16.7 OUT! and the argument
+cutw(10.6); camF(10.62, 690, 1000, 1.55, 0.3, "power3.out");
+tl.to("#B_ll", { rotation: 0, duration: 0.2 }, 10.6); tl.to("#B_lr", { rotation: 0, duration: 0.2 }, 10.6);
+tl.to("#UM_ar", { rotation: 175, duration: 0.3, ease: "power2.out" }, T.ump + 0.15);
+tl.to("#UM_ar", { rotation: 150, duration: 0.1, yoyo: true, repeat: 3, ease: "power1.inOut" }, T.out);
+tl.to("#UM_h", { rotation: -6, duration: 0.1, yoyo: true, repeat: 1 }, T.out);
+camF(T.out - 0.1, 690, 990, 2.0, 0.22, "power4.out");
+tl.fromTo("#outstamp", { opacity: 0, scale: 2.4, rotation: -14 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.26, ease: "power4.in", immediateRender: false }, T.out);
+tl.to("#outstamp", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, T.out + 0.28); hide("#outstamp", 12.15, 0.12);
+flash(T.out, 0.4, 0.2); cue("impact", T.out, 1); cue("popup", T.out + 0.02, -8);
+// Your Boy argues
+camF(12.25, 790, 1000, 1.9, 0.3, "power3.out");
+pop("#bB1", T.tie2 - 0.05, { opacity: 0, scale: 0.5 }); cue("popup", T.tie2 - 0.05, -6);
+tl.to("#B_ar", { rotation: 170, duration: 0.14, yoyo: true, repeat: 7, ease: "sine.inOut" }, 12.4);
+tl.to("#B_al", { rotation: -170, duration: 0.14, yoyo: true, repeat: 7, ease: "sine.inOut" }, 12.5);
+tl.to("#B_h", { rotation: 8, duration: 0.12, yoyo: true, repeat: 9, ease: "sine.inOut" }, 12.4);
+camF(T.tie2 + 0.1, 800, 970, 2.2, 0.3, "power3.out");
+hide("#bB1", 14.62, 0.14);
+// Ump: "Show me the rule."
+cutw(14.7, -12); camF(14.72, 640, 980, 2.0, 0.3, "power3.out");
+pop("#bU2", T.show - 0.08, { opacity: 0, scale: 0.5 }); cue("popup", T.show - 0.08, -6);
+tl.to("#UM_ar", { rotation: -80, duration: 0.2 }, T.show); tl.to("#UM_ar", { rotation: -95, duration: 0.12, yoyo: true, repeat: 3 }, T.show + 0.3);
+hide("#bU2", 16.5, 0.14);
+camF(15.95, 740, 1000, 1.4, 0.45, "power2.inOut");
+
+// ======================================================= 16.7-26.2 THE RULEBOOK
+cutw(16.68, -8); camF(16.7, 560, 1000, 1.0, 0.5, "power2.inOut");
+tl.fromTo("#bk", { opacity: 0, scale: 0.3, y: 160, transformOrigin: "540px 980px" }, { opacity: 1, scale: 1, y: 0, duration: 0.38, ease: "back.out(2)", immediateRender: false }, T.opens + 0.1); cue("popup", T.opens + 0.1, -6);
+// pages
+const PG = document.getElementById("pages"); const NP = 27;
+for (let i = NP - 1; i >= 0; i--) {
+  const g = el(PG, "g", { id: "pg" + i });
+  el(g, "rect", { x: 540, y: 756, width: 374, height: 444, fill: "#f6f6f6", stroke: "#c7c7c7", "stroke-width": 2 });
+  for (let k = 0; k < 7; k++) el(g, "rect", { x: 575, y: 800 + k * 52, width: 180 + ((i * 37 + k * 53) % 110), height: 14, fill: "#bdbdbd" });
+  gsap.set(g, { svgOrigin: "540 0", scaleX: 1 });
+}
+const FA = [], FB = [];
+for (let i = 0; i < 12; i++) FA.push(17.78 + i * 0.165);
+for (let i = 0; i < 15; i++) FB.push(20.55 + i * 0.34);
+FA.concat(FB).forEach((t, i) => { tl.fromTo("#pg" + i, { scaleX: 1 }, { scaleX: -1, duration: 0.22, ease: "power1.inOut", immediateRender: false }, t); cue("page", t, i < 12 ? -4 : -10); });
+// page counter
+const pcn = document.getElementById("pcn"); const ctr = { n: 1 };
+tl.fromTo("#pc", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.25, ease: "back.out(2)", immediateRender: false }, 17.7);
+tl.to(ctr, { n: 212, duration: T.nothing - 17.7, ease: "power2.out", onUpdate: () => { pcn.textContent = Math.round(ctr.n); } }, 17.7);
+tl.to("#bk", { x: 6, duration: 0.05, yoyo: true, repeat: 5 }, T.nothing); cue("womp", T.nothing + 0.1, -10);
+tl.fromTo("#pcn", { color: "#fff" }, { color: "#D62828", duration: 0.1, immediateRender: false }, T.nothing);
+// the dugout joins in
+cutw(20.4, -9);
+tl.to("#bk", { scale: 0.42, x: 300, y: -420, duration: 0.5, ease: "power3.inOut", transformOrigin: "540px 980px" }, 20.45);
+cam(20.42, 340, 1000, 1.25, 0.5, "power2.inOut");
+tl.to("#CO_ar", { rotation: -80, duration: 0.2 }, T.coach); tl.to("#CO_al", { rotation: 80, duration: 0.2 }, T.coach);
+["M1", "M2", "M3", "CO"].forEach((id, i) => {
+  const t0 = id === "CO" ? T.coach : T.dugout + i * 0.12;
+  tl.to(`#${id}_ar`, { rotation: -78, duration: 0.2, ease: "power2.out" }, t0);
+  tl.fromTo(`#${id}_pg`, { scaleX: 1 }, { scaleX: -1, duration: 0.18, repeat: 13, yoyo: true, ease: "sine.inOut", immediateRender: false }, t0 + 0.2 + i * 0.05);
+  tl.to(`#${id}_h`, { rotation: 9 - i * 4, duration: 0.3 + i * 0.04, repeat: 9, yoyo: true, ease: "sine.inOut" }, t0 + 0.1);
+});
+cam(T.dugout - 0.05, 300, 1000, 1.45, 0.4, "power3.out"); cue("popup", T.dugout, -9);
+const ctr2 = { n: 212 };
+tl.to(ctr2, { n: 389, duration: 25.4 - 20.4, ease: "none", onUpdate: () => { pcn.textContent = Math.round(ctr2.n); } }, 20.4);
+tl.to("#pc", { scale: 0.7, y: -10, duration: 0.3 }, 20.45);
+// Mom, checking her phone
+cutw(T.mom - 0.05, -9); cam(T.mom - 0.05, 1270, 600, 1.7, 0.5, "power3.inOut");
+tl.to("#MOM_ar", { rotation: -75, duration: 0.25, ease: "power2.out" }, T.mom);
+tl.to("#MOM_h", { rotation: 14, duration: 0.3, ease: "power2.out" }, T.mom + 0.1);
+tl.fromTo("#MOM_scr", { opacity: 0.4 }, { opacity: 1, duration: 0.18, repeat: 9, yoyo: true, immediateRender: false }, T.mom + 0.2);
+tl.to("#MOM_ar", { y: -190, duration: 0.14, yoyo: true, repeat: 5 }, T.phone - 0.4);
+cue("tick", T.phone - 0.1, -3); cue("ding", T.phone, -8);
+hide("#pc", 25.45, 0.2);
+
+// ======================================================= 26.2-31.8 THE RULE (Ump reads it) then NO TIE
+cutw(25.7, -9); camF(25.72, 640, 1000, 1.0, 0.4, "power2.inOut");
+tl.to("#bk", { opacity: 0, duration: 0.2 }, 25.7);
+camF(T.reads - 0.1, 700, 1000, 1.7, 0.3, "power4.out");
+tl.to("#UM_ar", { rotation: -88, duration: 0.2 }, T.reads);
+tl.fromTo("#rule", { opacity: 0, y: -80, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.34, ease: "back.out(2)", immediateRender: false }, T.rule_the - 0.1);
+cue("popup", T.rule_the - 0.1, -4); camF(T.rule_the, 700, 1000, 2.0, 0.3, "power3.out");
+[["#rw_out", T.r_out], ["#rw_beats", T.beats], ["#rw_him", T.him], ["#rw_base", T.base]].forEach(([s, t]) => { tl.to(s, { color: "#D62828", scale: 1.12, duration: 0.14, ease: "power2.out" }, t); cue("tick", t, -2); });
+camF(28.95, 700, 990, 2.5, 2.0, "power1.inOut");
+cue("riser-s", T.no - 0.05, -3);
+tl.to("#rule", { opacity: 0, duration: 0.1 }, T.no - 0.06);
+// NO TIE.
+tl.fromTo("#notie", { opacity: 0, scale: 2.2, rotation: -5 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.24, ease: "power4.in", immediateRender: false }, T.no);
+flash(T.no + 0.18, 0.6, 0.3); cue("impact", T.no + 0.2, 3);
+tl.to("#notie", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, T.no + 0.46);
+camF(T.no + 0.15, 790, 1000, 2.3, 0.2, "power4.out");
+// Your Boy's face drops
+tl.to("#B_mouth", { scaleY: -1, duration: 0.1 }, T.no + 0.5);
+tl.to("#B_eyes", { y: 9, duration: 0.25 }, T.no + 0.5);
+tl.to("#B_h", { rotation: 16, y: -196, duration: 0.35, ease: "power2.out" }, T.no + 0.5);
+tl.to("#B_ar", { rotation: 4, duration: 0.3 }, T.no + 0.5); tl.to("#B_al", { rotation: -4, duration: 0.3 }, T.no + 0.5);
+tl.to("#B", { y: 1142, duration: 0.3, ease: "power2.out" }, T.no + 0.5);
+cue("womp", T.no + 0.55, -2);
+hide("#notie", 32.2, 0.14);
+
+// ======================================================= 32.2-36.8 so who told me that? / the team points at coach
+camF(32.2, 790, 1000, 2.0, 0.3, "power3.out");
+pop("#bB2", T.who - 0.1, { opacity: 0, scale: 0.5 }); cue("popup", T.who - 0.1, -6);
+tl.to("#B_ar", { rotation: 150, duration: 0.2 }, T.who + 0.2); tl.to("#B_ar", { rotation: 4, duration: 0.2 }, T.who + 0.9);
+hide("#bB2", 34.3, 0.14);
+cutw(34.5, -8); cam(34.52, 760, 1000, 0.72, 0.5, "power2.inOut");
+tl.to("#B_f", { scaleX: -1, duration: 0.12 }, T.team); tl.to("#SS_f", { scaleX: -1, duration: 0.12 }, T.team);
+tl.to("#B_mouth", { scaleY: -1, duration: 0.01 }, T.team);
+["M1", "M2", "M3"].forEach((id, i) => tl.to(`#${id}_ar`, { rotation: -90, duration: 0.25, ease: "back.out(2)" }, T.team + 0.2 + i * 0.28));
+["B", "SS", "F1"].forEach((id, i) => tl.to(`#${id}_ar`, { rotation: -90, duration: 0.25, ease: "back.out(2)" }, T.team + 0.45 + i * 0.3));
+["M1", "M2", "M3", "B", "SS", "F1"].forEach((id, i) => cue("popup", T.team + 0.25 + i * 0.28, -12));
+tl.to("#UM", { x: 1430, duration: 1.4, ease: "power1.inOut" }, 34.7);
+tl.to("#UM_ll", { rotation: 40, duration: 0.2, repeat: 6, yoyo: true }, 34.7); tl.to("#UM_lr", { rotation: -40, duration: 0.2, repeat: 6, yoyo: true }, 34.7);
+tl.to("#CO_ar", { rotation: 170, duration: 0.2 }, T.points); tl.to("#CO_al", { rotation: -170, duration: 0.2 }, T.points);
+tl.to("#CO_h", { rotation: 10, duration: 0.1, yoyo: true, repeat: 7 }, T.points);
+cam(T.coach2 - 0.15, 400, 1000, 1.6, 0.35, "power3.out"); cue("impact", T.coach2, -6);
+
+// ======================================================= 36.85-40.7 next batter + the whisper
+cutw(36.84, -8); camF(36.85, 640, 1000, 1.5, 0.4, "power2.out");
+tl.to("#NB", { opacity: 1, duration: 0.01 }, 36.84);
+tl.to("#NB", { x: 1030, duration: 1.5, ease: "power1.out" }, T.next);
+tl.to("#NB_ll", { rotation: 40, duration: 0.2, repeat: 6, yoyo: true }, T.next); tl.to("#NB_lr", { rotation: -40, duration: 0.2, repeat: 6, yoyo: true }, T.next);
+tl.to("#B_ar", { rotation: 4, duration: 0.1 }, T.next); tl.to("#B", { x: 1200, duration: 0.01 }, T.next);
+tl.to("#B_ar", { rotation: 160, duration: 0.25, ease: "power2.out" }, T.whispers - 0.3);     // hand up to the mouth
+tl.to("#B", { rotation: -5, duration: 0.3, transformOrigin: "50% 100%" }, T.whispers - 0.3);
+tl.to("#B_h", { rotation: -10, y: -206, duration: 0.3 }, T.whispers - 0.3);
+tl.to("#B_mouth", { scaleY: 1, duration: 0.01 }, T.whispers - 0.3);
+tl.to("#B_eyes", { y: 0, duration: 0.01 }, T.whispers - 0.3);
+camF(T.whispers - 0.3, 700, 990, 1.9, 0.45, "power3.inOut");
+pop("#bW", T.tie3 - 0.1, { opacity: 0, scale: 0.6 }); cue("popup", T.tie3 - 0.1, -8);
+hide("#bW", T.end + 0.05, 0.12);
+// ======================================================= back to the hook frame: the loop
+tl.set("#hook", { opacity: 1 }, 40.7); tl.set("#hookin", { scale: 1 }, 40.7); flash(40.7, 0.7, 0.35); cue("whoosh", 40.7, -6); cue("impact", 40.7, -6);
+
+// ======================================================= captions: word-by-word, the active word in red
+CAPS.forEach(([n, ts]) => ts.forEach(([a, b], i) => {
+  const s = `#c${n}w${i}`;
+  tl.fromTo(s, { opacity: 0, y: 50, scale: 0.55 }, { opacity: 1, y: 0, scale: 1, duration: 0.28, ease: "back.out(2.6)", immediateRender: false }, a);
+  tl.set(s, { color: "#D62828" }, a); tl.set(s, { color: "#fff" }, Math.max(b, a + 0.12));
+}));
+tl.set({}, {}, DUR);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+window.__cues = CUES;
+
+</script></body></html>

@@ -1,0 +1,16 @@
+Baseball Decoded: Tie goes to the runner reel (voice: Kokoro am_michael, speed 1.05). Times are seconds on the video clock.
+
+[ 0.00 -  2.32]  Your boy swears the tie goes to the runner.
+[ 2.60 -  6.31]  So he tests it. Ground ball to short. He runs full speed.
+[ 6.60 - 10.36]  The throw and his foot hit first base at the exact same time.
+[10.65 - 11.67]  Ump yells, "Out!"
+[12.20 - 14.35]  Your boy: "Tie goes to the runner!"
+[14.70 - 16.17]  Ump: "Show me the rule."
+[16.70 - 20.11]  So he opens the rulebook. Page after page. Nothing.
+[20.40 - 25.57]  The coach helps. The whole dugout helps. His mom in the stands is checking her phone.
+[26.20 - 31.79]  Ump reads it out. The runner is out if the ball beats him to the base. That's it. No tie.
+[32.20 - 34.16]  Your boy: "So who told me that?"
+[34.55 - 36.55]  The whole team slowly points at coach.
+[36.85 - 40.63]  Next batter walks up. Your boy whispers, "Tie goes to the runner."
+
+Final frame (40.7 - 42.0): the hook text returns so the Reel loops.
