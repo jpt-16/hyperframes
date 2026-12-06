@@ -1,0 +1,333 @@
+[
+ {
+  "i": 0,
+  "id": "v1",
+  "text": "Runner on third. One out. The pitch bounces in the dirt.",
+  "spoken": "Runner on third. One out. The pitch bounces in the dirt.",
+  "dur": 4.245,
+  "words": [
+   {
+    "w": "Runner",
+    "start": 0.187,
+    "end": 0.487
+   },
+   {
+    "w": "on",
+    "start": 0.587,
+    "end": 0.687
+   },
+   {
+    "w": "third.",
+    "start": 0.787,
+    "end": 1.312
+   },
+   {
+    "w": "One",
+    "start": 1.487,
+    "end": 1.712
+   },
+   {
+    "w": "out.",
+    "start": 1.887,
+    "end": 2.337
+   },
+   {
+    "w": "The",
+    "start": 2.487,
+    "end": 2.562
+   },
+   {
+    "w": "pitch",
+    "start": 2.637,
+    "end": 2.912
+   },
+   {
+    "w": "bounces",
+    "start": 2.987,
+    "end": 3.487
+   },
+   {
+    "w": "in",
+    "start": 3.537,
+    "end": 3.637
+   },
+   {
+    "w": "the",
+    "start": 3.637,
+    "end": 3.712
+   },
+   {
+    "w": "dirt.",
+    "start": 3.787,
+    "end": 4.245
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "id": "v2",
+  "text": "Most fans think he should catch it. Watch what he does instead.",
+  "spoken": "Most fans think he should catch it. Watch what he does instead.",
+  "dur": 4.309,
+  "words": [
+   {
+    "w": "Most",
+    "start": 0.162,
+    "end": 0.462
+   },
+   {
+    "w": "fans",
+    "start": 0.512,
+    "end": 0.887
+   },
+   {
+    "w": "think",
+    "start": 0.937,
+    "end": 1.062
+   },
+   {
+    "w": "he",
+    "start": 1.087,
+    "end": 1.162
+   },
+   {
+    "w": "should",
+    "start": 1.212,
+    "end": 1.362
+   },
+   {
+    "w": "catch",
+    "start": 1.437,
+    "end": 1.837
+   },
+   {
+    "w": "it.",
+    "start": 1.887,
+    "end": 2.287
+   },
+   {
+    "w": "Watch",
+    "start": 2.512,
+    "end": 2.862
+   },
+   {
+    "w": "what",
+    "start": 2.912,
+    "end": 3.012
+   },
+   {
+    "w": "he",
+    "start": 3.037,
+    "end": 3.137
+   },
+   {
+    "w": "does",
+    "start": 3.212,
+    "end": 3.537
+   },
+   {
+    "w": "instead.",
+    "start": 3.587,
+    "end": 4.309
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "id": "v3",
+  "text": "He doesn\u2019t reach. He drops, closes his body, and smothers it right in front of him.",
+  "spoken": "He doesn't reach. He drops, closes his body, and smothers it right in front of him.",
+  "dur": 5.355,
+  "words": [
+   {
+    "w": "He",
+    "start": 0.087,
+    "end": 0.162
+   },
+   {
+    "w": "doesn't",
+    "start": 0.212,
+    "end": 0.512
+   },
+   {
+    "w": "reach.",
+    "start": 0.587,
+    "end": 1.362
+   },
+   {
+    "w": "He",
+    "start": 1.537,
+    "end": 1.612
+   },
+   {
+    "w": "drops,",
+    "start": 1.687,
+    "end": 2.237
+   },
+   {
+    "w": "closes",
+    "start": 2.362,
+    "end": 2.762
+   },
+   {
+    "w": "his",
+    "start": 2.787,
+    "end": 2.912
+   },
+   {
+    "w": "body,",
+    "start": 2.987,
+    "end": 3.437
+   },
+   {
+    "w": "and",
+    "start": 3.512,
+    "end": 3.587
+   },
+   {
+    "w": "smothers",
+    "start": 3.687,
+    "end": 4.137
+   },
+   {
+    "w": "it",
+    "start": 4.187,
+    "end": 4.287
+   },
+   {
+    "w": "right",
+    "start": 4.362,
+    "end": 4.587
+   },
+   {
+    "w": "in",
+    "start": 4.612,
+    "end": 4.712
+   },
+   {
+    "w": "front",
+    "start": 4.787,
+    "end": 4.962
+   },
+   {
+    "w": "of",
+    "start": 4.987,
+    "end": 5.037
+   },
+   {
+    "w": "him.",
+    "start": 5.087,
+    "end": 5.355
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "id": "v4",
+  "text": "His job isn\u2019t to catch it. It\u2019s to make sure it never gets past him. Send this to your catcher.",
+  "spoken": "His job isn't to catch it. It's to make sure it never gets past him. Send this to your catcher.",
+  "dur": 4.928,
+  "words": [
+   {
+    "w": "His",
+    "start": 0.051,
+    "end": 0.201
+   },
+   {
+    "w": "job",
+    "start": 0.251,
+    "end": 0.626
+   },
+   {
+    "w": "isn't",
+    "start": 0.676,
+    "end": 0.851
+   },
+   {
+    "w": "to",
+    "start": 0.876,
+    "end": 0.926
+   },
+   {
+    "w": "catch",
+    "start": 0.976,
+    "end": 1.251
+   },
+   {
+    "w": "it.",
+    "start": 1.301,
+    "end": 1.601
+   },
+   {
+    "w": "It's",
+    "start": 1.726,
+    "end": 1.826
+   },
+   {
+    "w": "to",
+    "start": 1.876,
+    "end": 1.926
+   },
+   {
+    "w": "make",
+    "start": 1.951,
+    "end": 2.126
+   },
+   {
+    "w": "sure",
+    "start": 2.176,
+    "end": 2.276
+   },
+   {
+    "w": "it",
+    "start": 2.301,
+    "end": 2.351
+   },
+   {
+    "w": "never",
+    "start": 2.401,
+    "end": 2.626
+   },
+   {
+    "w": "gets",
+    "start": 2.676,
+    "end": 2.901
+   },
+   {
+    "w": "past",
+    "start": 2.951,
+    "end": 3.251
+   },
+   {
+    "w": "him.",
+    "start": 3.276,
+    "end": 3.626
+   },
+   {
+    "w": "Send",
+    "start": 3.776,
+    "end": 3.976
+   },
+   {
+    "w": "this",
+    "start": 4.026,
+    "end": 4.176
+   },
+   {
+    "w": "to",
+    "start": 4.226,
+    "end": 4.276
+   },
+   {
+    "w": "your",
+    "start": 4.301,
+    "end": 4.401
+   },
+   {
+    "w": "catcher.",
+    "start": 4.451,
+    "end": 4.928
+   }
+  ]
+ }
+]

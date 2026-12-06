@@ -4,9 +4,9 @@ import json, os, subprocess, wave
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); VO = os.path.join(HERE, "..", "assets", "vo")
 SR = 48000
-GAP_AFTER = {"h1": 0.25, "h2": 0.1, "p1": 0.1, "p2": 0.1, "p3": 0.1, "p4": 0.1, "p5": 0.1, "p6": 0.1, "e1": 1.4}
-AT = {}                                            # continuous narration: the read sets the scene starts
-START = 0.2
+GAP_AFTER = {"v1": 0.1, "v2": 0.1, "v3": 0.1, "v4": 0.0}
+AT = {"v1": 2.0, "v2": 8.0, "v3": 16.0, "v4": 22.4}                                            # continuous narration: the read sets the scene starts
+START = 2.0
 
 def load(path):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout

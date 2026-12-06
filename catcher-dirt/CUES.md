@@ -1,31 +1,30 @@
-# Captions and scenes (silent build)
+# Captions and scenes
 
-The video is 28.0 s. Captions are timed to a natural read; retime them when the voiceover arrives.
+The video is 28.0 s. Captions follow the voiceover word times (assets/vo/timing.json).
 
 | From | To | Caption |
 |---|---|---|
 | 0.0 | 2.0 | Runner on third. |
-| 2.1 | 3.5 | Runner on third. |
-| 3.5 | 4.7 | One out. |
-| 4.9 | 6.4 | The pitch bounces |
-| 6.4 | 7.9 | in the dirt. |
-| 8.2 | 9.5 | Most fans think |
-| 9.5 | 11.3 | he should catch it. |
-| 11.9 | 13.2 | Watch what |
-| 13.2 | 15.2 | he does instead. |
-| 16.1 | 17.5 | He doesn't reach. |
-| 17.5 | 18.6 | He drops, |
-| 18.6 | 19.9 | closes his body, |
-| 19.9 | 21.2 | and smothers it |
-| 21.2 | 22.2 | right in front |
-| 22.2 | 23.0 | of him. |
-| 23.0 | 23.8 | His job isn't |
-| 23.8 | 24.6 | to catch it. |
-| 24.6 | 25.3 | It's to make |
-| 25.3 | 26.0 | sure it never |
-| 26.0 | 26.8 | gets past him. |
-| 26.8 | 27.4 | Send this |
-| 27.4 | 28.0 | to your catcher. |
+| 2.1 | 3.4 | Runner on third |
+| 3.4 | 4.4 | One out |
+| 4.4 | 5.4 | The pitch bounces |
+| 5.4 | 6.5 | in the dirt |
+| 8.1 | 9.1 | Most fans think he |
+| 9.1 | 10.4 | should catch it |
+| 10.4 | 10.9 | Watch what |
+| 10.9 | 12.5 | he does instead |
+| 16.0 | 17.5 | He doesn’t reach |
+| 17.5 | 18.3 | He drops |
+| 18.3 | 19.4 | closes his body |
+| 19.4 | 20.5 | and smothers it right |
+| 20.5 | 21.6 | in front of him |
+| 22.4 | 23.2 | His job isn’t |
+| 23.2 | 24.1 | to catch it |
+| 24.1 | 24.5 | It’s to make |
+| 24.5 | 25.0 | sure it never |
+| 25.0 | 26.1 | gets past him |
+| 26.1 | 26.6 | Send this |
+| 26.6 | 27.6 | to your catcher |
 
 | From | To | Scene | Shots | On screen |
 |---|---|---|---|---|

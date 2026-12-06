@@ -96,13 +96,25 @@ spd("s2", 24.0, 26.3, "SLOW MOTION")
 
 # ---------------------------------------------------------------- captions (silent build: timed to a natural read of the script; retime to the voiceover when it arrives)
 KEY = {"third", "dirt", "catch", "instead", "reach", "drops", "smothers", "front", "stop", "never", "past", "block", "job"}
-CAPT = [  # (start, end, text)
-    (0.0, 2.0, "Runner on third."),
-    (2.1, 3.5, "Runner on third."), (3.5, 4.7, "One out."), (4.9, 6.4, "The pitch bounces"), (6.4, 7.9, "in the dirt."),
-    (8.2, 9.5, "Most fans think"), (9.5, 11.3, "he should catch it."), (11.9, 13.2, "Watch what"), (13.2, 15.2, "he does instead."),
-    (16.1, 17.5, "He doesn't reach."), (17.5, 18.6, "He drops,"), (18.6, 19.9, "closes his body,"), (19.9, 21.2, "and smothers it"), (21.2, 22.2, "right in front"), (22.2, 23.0, "of him."),
-    (23.0, 23.8, "His job isn't"), (23.8, 24.6, "to catch it."), (24.6, 25.3, "It's to make"), (25.3, 26.0, "sure it never"), (26.0, 26.8, "gets past him."), (26.8, 27.4, "Send this"), (27.4, D, "to your catcher."),
-]
+TM = json.load(open(os.path.join(HERE, "assets", "vo", "timing.json")))
+CAPT = [(0.0, 2.0, "Runner on third.")]                              # frame 0: the small hook caption (the voice starts at 2.0)
+for ln in TM["lines"]:
+    wd, parts = ln["words"], []
+    toks = ln["text"].split()
+    assert len(toks) == len(wd), ln["id"]
+    for n_, w_ in enumerate(wd): w_["w"] = toks[n_]
+    sent, cur = [], []
+    for n, w in enumerate(wd):
+        cur.append(n)
+        if w["w"].endswith((".", "!", "?", ",")) or n == len(wd) - 1: sent.append(cur); cur = []
+    for sn in sent:                                                  # each sentence in balanced chunks of 2-4 words
+        k_ = -(-len(sn) // 4); size = len(sn) / k_
+        parts += [sn[round(i * size):round((i + 1) * size)] for i in range(k_)]
+    for pi, ch in enumerate(parts):
+        a_ = wd[ch[0]]["t0"] - 0.05
+        b_ = wd[parts[pi + 1][0]]["t0"] - 0.05 if pi + 1 < len(parts) else min(ln["t1"] + 0.3, D)
+        CAPT.append((round(a_, 3), round(b_, 3), " ".join(wd[n]["w"].rstrip(",.") for n in ch)))
+assert TM["duration"] <= D + 1e-6, TM["duration"]
 for k, (a, b, txt) in enumerate(CAPT):
     cid = f"cap{k}"; ws = txt.replace("'", "’").split(); sp = []
     for n, w in enumerate(ws):
@@ -145,6 +157,8 @@ def mixdown():
         if j > i: fx[i:j] += x[: j - i] * 10 ** ((LEVEL.get(name, -8.0) + gdb) / 20)
     crowd = read(os.path.join(HERE, "assets", "sfx", "crowd.wav")); crowd = np.concatenate([crowd] * (n // len(crowd) + 1))[:n]
     fx += crowd * 10 ** (-30 / 20)
+    vo = read(os.path.join(HERE, "assets", "vo", "vo.wav"))[:n]; vo = np.pad(vo, ((0, n - len(vo)), (0, 0)))
+    fx = fx * 10 ** (-7 / 20) + vo                                          # voiceover on top, effects and crowd quietly under it; no music
     pre = os.path.join(HERE, ".pre.wav"); w = wave.open(pre, "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(fx * 0.5, -1, 1) * 32767).astype(np.int16).tobytes()); w.close()
     m = master(pre, os.path.join(HERE, "assets", "mix.wav")); os.remove(pre); return m
@@ -269,7 +283,7 @@ if __name__ == "__main__":
         '<script src="assets/vendor/gsap.min.js"></script>\n    ' + HEAD + f'\n    <script>window.__CC = {json.dumps(cc)}; window.__PLAY = {json.dumps(P)};</script>')
     h = h.replace("</body>", '  <script type="module" src="./assets/field.js"></script>\n  </body>')
     open(os.path.join(HERE, "index.html"), "w").write(h)
-    lines = ["# Captions and scenes (silent build)", "", f"The video is {D:.1f} s. Captions are timed to a natural read; retime them when the voiceover arrives.", "", "| From | To | Caption |", "|---|---|---|"]
+    lines = ["# Captions and scenes", "", f"The video is {D:.1f} s. Captions follow the voiceover word times (assets/vo/timing.json).", "", "| From | To | Caption |", "|---|---|---|"]
     lines += [f"| {a:.1f} | {b:.1f} | {t} |" for a, b, t in CAPT]
     lines += ["", "| From | To | Scene | Shots | On screen |", "|---|---|---|---|---|"] + [f"| {a:.1f} | {b:.1f} | {n} | {d} | {t} |" for a, b, n, d, t in SCENES]
     open(os.path.join(HERE, "CUES.md"), "w").write("\n".join(lines) + "\n")

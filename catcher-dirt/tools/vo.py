@@ -23,16 +23,12 @@ VOICE, SPEED = "am_michael", 1.36
 
 # (caption = the script exactly as written, spoken = what the voice reads; None = the same with plain apostrophes)
 LINES = [   # (id, caption, spoken)
-    ('h1', 'Have you ever seen an MLB hitter watch a pitch go right down the middle… without even swinging?', 'Have you ever seen an M L B hitter watch a pitch go right down the middle, without even swinging?'),
-    ('h2', 'It looks like an obvious mistake. But hitting isn’t swinging at every strike.', None),
-    ('p1', 'First, hitters have a plan. They step in looking for a certain pitch, in a certain spot. A strike that isn’t that pitch can go right by.', None),
-    ('p2', 'Second, recognition. In a few tenths of a second, he has to read the type, the location, and the movement. Sometimes a pitch looks hittable, but he isn’t sure what it is until it’s too late.', None),
-    ('p3', 'Then there’s the count. Ahead, a hitter can wait for his pitch. With two strikes, he has to protect, and swing at more.', None),
-    ('p4', 'And the pitcher is part of it. Show a hitter fastballs, and he may take the next one, because he’s expecting something else.', None),
-    ('p5', 'Because a strike isn’t the same as a good pitch to hit. A strike on the edge is still a strike. The pitch he’s looking for, in his zone, is where he can do damage.', None),
-    ('p6', 'Not every take is a plan, though. Sometimes a hitter simply misreads a pitch, or doesn’t commit in time.', None),
-    ('e1', 'Hitting isn’t see a strike, swing. It’s choosing the pitch that gives you the best chance to do damage.', None),
+    ('v1', 'Runner on third. One out. The pitch bounces in the dirt.', None),
+    ('v2', 'Most fans think he should catch it. Watch what he does instead.', None),
+    ('v3', 'He doesn’t reach. He drops, closes his body, and smothers it right in front of him.', None),
+    ('v4', 'His job isn’t to catch it. It’s to make sure it never gets past him. Send this to your catcher.', None),
 ]
+SPEEDS = {"v1": 0.9, "v2": 0.85, "v3": 0.92, "v4": 1.25}
 
 def timed_model():
     if not os.path.exists(TIMED):
@@ -82,9 +78,9 @@ if __name__ == "__main__":
     for i, (lid, caption, spoken) in enumerate(LINES):
         spoken = spoken or caption.replace("’", "'")
         path = os.path.join(OUT, f"{i:02d}.wav")
-        subprocess.run(["npx", "--yes", "hyperframes@0.8.154", "tts", spoken, "-v", VOICE, "-s", str(SPEED), "-o", path], check=True, capture_output=True)
+        subprocess.run(["npx", "--yes", "hyperframes@0.8.154", "tts", spoken, "-v", VOICE, "-s", str(SPEEDS[lid]), "-o", path], check=True, capture_output=True)
         cli, sr = sf.read(path, dtype="float64")
-        audio, sr2, tim = kokoro.create_timed(spoken, voice=VOICE, speed=SPEED, sentence_pause=0, clause_pause=0)
+        audio, sr2, tim = kokoro.create_timed(spoken, voice=VOICE, speed=SPEEDS[lid], sentence_pause=0, clause_pause=0)
         audio = np.asarray(audio, dtype=np.float64)
         n = min(len(cli), len(audio))
         err = float(np.max(np.abs(cli[:n] - audio[:n])))
