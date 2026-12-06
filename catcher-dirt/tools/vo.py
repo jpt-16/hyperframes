@@ -28,7 +28,7 @@ LINES = [   # (id, caption, spoken)
     ('v3', 'He doesn’t reach. He drops, closes his body, and smothers it right in front of him.', None),
     ('v4', 'His job isn’t to catch it. It’s to make sure it never gets past him. Send this to your catcher.', None),
 ]
-SPEEDS = {"v1": 0.9, "v2": 0.85, "v3": 0.92, "v4": 1.25}
+SPEEDS = {"v1": 1.3, "v2": 1.3, "v3": 1.3, "v4": 1.4}
 
 def timed_model():
     if not os.path.exists(TIMED):

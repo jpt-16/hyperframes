@@ -16,7 +16,8 @@ from mix import read, master, ANCHOR
 from audio import SR
 
 P = json.load(open(os.path.join(HERE, "assets", "play.json")))
-D = 28.0
+TM = json.load(open(os.path.join(HERE, "assets", "vo", "timing.json")))
+D = round(TM["duration"] + 0.04, 2)                                    # the video ends right after the last word
 Y, CYAN, WHITE, HOT, MUTED, GREEN, RED, AMBER = "#FFD84D", "#56D1FF", "#F4F6F8", "#FF6A3D", "#AEB8C6", "#3DD68C", "#FF4D4D", "#FFB547"
 BLUE = "#4DA3FF"
 
@@ -36,23 +37,30 @@ CAMS_ = dict(
     SIDE=dict(c0=[10, 2.4, 3], c1=[9.5, 2.2, 2.6], l=[0, 1.0, 1.8], f0=24, noump=1),                               # low from his first-base side: the drop
     FRONT=dict(c0=[-6, 2.5, -12], c1=[-5.5, 2.4, -10.5], l=[0, 0.5, 0], f0=22, noump=1),
     FRONTR=dict(c0=[4.5, 2.6, -6], c1=[3.6, 2.4, -5.0], l=[0.4, 0.9, 1.8], f0=20, noump=1),                          # from in front: chin down, glove between the legs, the ball dying
+    RUN=dict(c0=[-46, 2.4, -44], c1=[-47.5, 2.5, -45.6], l=[-55.2, 3.2, -55.2], f0=24, f1=15, noump=1),                       # the runner off third, from behind
+    RUNF=dict(c0=[-30, 3, -30], c1=[-34, 3, -34], l=[-55.2, 3.2, -55.2], f0=20, f1=13, noump=1),                              # the runner, facing us
     WIDE2=dict(c0=[16, 7.5, 16], c1=[15.5, 7.3, 15.5], l=[-34, 0.8, -44], f0=34, noump=1),
 )
 CM = lambda k, **kw: dict(CAMS_[k], **kw)
 PL = P["pitches"]["cdirt"]; FL = PL["flight"]
 # play time 0 = the ball at the catcher; ct = the catcher's own time (so the freeze can show him still in his crouch)
-shot(0.0, 2.0, "world", [0.0, 2.0], [-0.07, -0.07], c=dict(BASE, ct=-0.6), rn=RN, bglow=1, bgs=0.08, **CM("HOOK"))
-shot(2.0, 4.6, "world", [2.0, 4.6], [-1.05, -0.5], c=BASE, rn=RN, bglow=1, **CM("WIDE"))
-shot(4.6, 8.0, "world", [4.6, 8.0], [-0.5, 0.0], c=BASE, rn=RN, **CM("BOUNCE"))
 REACH = dict(pts=[[-0.39, 1.74, 0.83], [-0.1, 1.3, 0.2], [0.25, 0.7, -0.5], [0.4, 0.3, -1.0]], c="#E5484D")
 RECV = dict(kind="recv", id="cdirt", base="low")
-shot(8.0, 12.0, "world", [8.0, 12.0], [-0.45, 0.1], c=RECV, rn=RN, trails=[dict(REACH, v=[8.4, 12.0])], **CM("GLOVE"))
-shot(12.0, 16.0, "world", [12.0, 16.0], [-0.45, 0.1], c=RECV, rn=RN, trails=[dict(REACH, v=[12.0, 16.0], fin=0.01)], **CM("GLOVE2"))
-shot(16.0, 19.2, "world", [16.0, 19.2], [-0.35, 0.5], c=BASE, rn=RN, **CM("SIDE"))
-shot(19.2, 21.6, "world", [19.2, 21.6], [0.5, 1.5], c=BASE, rn=RN, **CM("FRONT"))
-shot(21.6, 24.0, "world", [21.6, 24.0], [1.5, 2.0], c=BASE, rn=RN, **CM("WIDE2"))
-shot(24.0, 26.3, "world", [24.0, 26.3], [-0.35, 1.0], c=BASE, rn=RN, **CM("FRONTR"))
-shot(26.3, D, "world", [26.3, D], [0.9, 1.4], c=BASE, rn=RN, **CM("WIDE2"))
+RC = dict(BASE, ct=-0.6)
+shot(0.0, 1.2, "world", [0.0, 1.2], [-0.07, -0.07], c=RC, rn=RN, bglow=1, bgs=0.08, **CM("HOOK", f0=34, f1=27))                 # freeze, with a slow push
+shot(1.2, 2.2, "world", [1.2, 2.2], [-0.9, -0.8], c=RC, rn=RN, **CM("RUN"))                                                     # "Runner on third." the runner
+shot(2.2, 2.95, "world", [2.2, 2.95], [-0.8, -0.65], c=RC, rn=RN, **CM("RUNF"))                                                 # "One out." a fast cut to the front, pushing in
+shot(2.95, 4.2, "world", [2.95, 4.2], [-0.45, 0.0], c=BASE, rn=RN, bglow=1, **CM("BOUNCE", f0=30, f1=19))                      # "The pitch bounces in the dirt." slow motion
+shot(4.2, 5.7, "world", [4.2, 5.7], [-0.4, 0.05], c=RECV, rn=RN, trails=[dict(REACH, v=[4.4, 6.7])], **CM("GLOVE", f0=28, f1=17))   # "Most fans think he should catch it." the reach
+shot(5.7, 6.7, "world", [5.7, 6.7], [-0.4, 0.05], c=RECV, rn=RN, trails=[dict(REACH, v=[4.4, 6.7], fin=0.01)], **CM("GLOVE2", f0=28, f1=18))
+shot(6.7, 7.4, "world", [6.7, 7.4], [-0.7, -0.3], c=BASE, rn=RN, **CM("FRONT", f0=30, f1=14))                                    # "...he does instead." a hard push in
+shot(7.4, 8.45, "world", [7.4, 8.45], [-0.5, -0.06], c=BASE, rn=RN, **CM("SIDE", f0=28, f1=22))                                 # "He doesn't reach." the drop starts
+shot(8.45, 9.5, "world", [8.45, 9.5], [-0.15, 0.3], c=BASE, rn=RN, **CM("FRONTR", f0=24, f1=16))                                 # "He drops,"
+shot(9.5, 10.5, "world", [9.5, 10.5], [0.3, 0.7], c=BASE, rn=RN, **CM("SIDE", c0=[8, 3.6, 8], c1=[7, 3.0, 6], l=[0, 0.9, 2], f0=26, f1=18))   # "closes his body,"
+shot(10.5, 11.6, "world", [10.5, 11.6], [0.7, 1.4], c=BASE, rn=RN, **CM("FRONT", f0=24, f1=14))                                 # "smothers it right in front of him."
+shot(11.6, 12.9, "world", [11.6, 12.9], [-0.3, 0.5], c=BASE, rn=RN, **CM("FRONTR", f0=22, f1=15))                                # the replay
+shot(12.9, 14.3, "world", [12.9, 14.3], [1.2, 1.6], c=BASE, rn=RN, **CM("HOOK", f0=30, f1=22))                                  # he stays down; the runner holds
+shot(14.3, D, "world", [14.3, D], [1.6, 1.8], c=BASE, rn=RN, **CM("WIDE2", f0=30, f1=34))                                       # end card
 for x, y in zip(SHOTS, SHOTS[1:]): assert abs(x["b"] - y["a"]) < 1e-3 and x["b"] > x["a"], (x, y)
 CUTS = [x["a"] for x in SHOTS[1:]]
 
@@ -82,22 +90,22 @@ def tag(tid, t0, t1, text, top=290):
 def spd(sid, t0, t1, text):
     c.clip(sid, t0, t1, f'<div class="spd on">{esc(text)}</div>', cls="layer", style="z-index:30")
 
-# 0-2 s: the hook (on screen from frame 0: no entrance animation); the section tags are THE SETUP and THE BLOCK (two in the whole video)
-title("t1", 0.0, 2.0, [("One ball in the dirt.", ""), ("One run.", "yl")], 300, "hook", anim=False)
-spd("s0", 0.0, 2.0, "FREEZE")
-tag("g1t", 2.0, 5.4, "THE SETUP")
-chip("k2", 2.1, 8.0, "RUNNER ON 3RD &middot; 1 OUT", 1540, "sm bl")
-chip("k3", 8.0, 16.0, "MOST PEOPLE GET THIS WRONG", 1540, "sm or")
-tag("g2t", 16.0, 19.2, "THE BLOCK")
-chip("k4", 16.0, 24.0, "BLOCK IT", 1540, "sm gr")
-spd("s1", 2.0, 24.0, "SLOW MOTION")
-title("t5", 24.0, D, [("Don't catch it.", ""), ("Stop it.", "yl")], 300, "hook")
-spd("s2", 24.0, 26.3, "SLOW MOTION")
+# the hook is on screen from frame 0 (no entrance animation); two section tags (THE SETUP, THE BLOCK)
+title("t1", 0.0, 1.2, [("One ball in the dirt.", ""), ("One run.", "yl")], 300, "hook", anim=False)
+spd("s0", 0.0, 1.2, "FREEZE")
+tag("g1t", 1.2, 4.2, "THE SETUP")
+chip("k2", 1.3, 4.2, "RUNNER ON 3RD &middot; 1 OUT", 1540, "sm bl")
+chip("k3", 4.2, 7.4, "MOST PEOPLE GET THIS WRONG", 1540, "sm or")
+tag("g2t", 7.4, 10.5, "THE BLOCK")
+chip("k4", 7.4, 11.6, "BLOCK IT", 1540, "sm gr")
+spd("s1", 2.95, 11.6, "SLOW MOTION")
+VBRAND = round(D - 1.4, 2)
+title("t5", 11.6, D, [("Don't catch it.", ""), ("Stop it.", "yl")], 300, "hook")
+spd("s2", 11.6, 12.9, "SLOW MOTION")
 
 # ---------------------------------------------------------------- captions (silent build: timed to a natural read of the script; retime to the voiceover when it arrives)
 KEY = {"third", "dirt", "catch", "instead", "reach", "drops", "smothers", "front", "stop", "never", "past", "block", "job"}
-TM = json.load(open(os.path.join(HERE, "assets", "vo", "timing.json")))
-CAPT = [(0.0, 2.0, "Runner on third.")]                              # frame 0: the small hook caption (the voice starts at 2.0)
+CAPT = [(0.0, 1.2, "Runner on third.")]                              # frame 0: the small hook caption (the voice starts at 2.0)
 for ln in TM["lines"]:
     wd, parts = ln["words"], []
     toks = ln["text"].split()
@@ -112,7 +120,7 @@ for ln in TM["lines"]:
         parts += [sn[round(i * size):round((i + 1) * size)] for i in range(k_)]
     for pi, ch in enumerate(parts):
         a_ = wd[ch[0]]["t0"] - 0.05
-        b_ = wd[parts[pi + 1][0]]["t0"] - 0.05 if pi + 1 < len(parts) else min(ln["t1"] + 0.3, D)
+        b_ = wd[parts[pi + 1][0]]["t0"] - 0.05 if pi + 1 < len(parts) else min(ln["t1"] + 0.3, D, (TM["lines"][TM["lines"].index(ln) + 1]["t0"] - 0.04) if ln is not TM["lines"][-1] else D)
         CAPT.append((round(a_, 3), round(b_, 3), " ".join(wd[n]["w"].rstrip(",.") for n in ch)))
 assert TM["duration"] <= D + 1e-6, TM["duration"]
 for k, (a, b, txt) in enumerate(CAPT):
@@ -124,7 +132,6 @@ for k, (a, b, txt) in enumerate(CAPT):
     if k > 0:
         for n in range(len(ws)): c.ft(f"#{cid}w{n}", o(opacity=0, y=34, filter="blur(10px)"), o(opacity=1, y=0, filter="blur(0px)", duration=0.15, ease="power3.out"), a + 0.04 * n)
 
-VBRAND = 26.3
 c.clip("brand", VBRAND, D, """<div class="brand" id="brx"><div class="bmark"><svg viewBox="0 0 100 100" width="150" height="150"><circle cx="50" cy="50" r="44" fill="#f4f2ec" stroke="#05080d" stroke-width="3"/>
   <path d="M26 16 C40 34 40 66 26 84" fill="none" stroke="#ff6a3d" stroke-width="4" stroke-dasharray="6 5"/><path d="M74 16 C60 34 60 66 74 84" fill="none" stroke="#ff6a3d" stroke-width="4" stroke-dasharray="6 5"/></svg></div>
   <div class="bname"><span>Baseball</span><em>Decoded</em></div></div>""", cls="layer", style="z-index:24")
@@ -272,11 +279,11 @@ html, body {{ width:1080px; height:1920px; overflow:hidden; background:#05080d; 
 """])
 
 HEAD = '<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>'
-SCENES = [(0.0, 2.0, "Hook", "Freeze: catcher set behind the plate, the runner off third behind him, the ball a few feet from the plate", "ONE BALL IN THE DIRT. / ONE RUN."),
-          (2.0, 8.0, "The setup", "Slow motion, behind the plate: the pitch bounces in front of the plate", "THE SETUP / RUNNER ON 3RD - 1 OUT"),
-          (8.0, 16.0, "The reach most expect", "Close on the glove, the red ghost line is the reach most people expect", "MOST PEOPLE GET THIS WRONG"),
-          (16.0, 24.0, "The block", "Knees down, chin down, glove between the legs, body square; the ball dies in front; the runner holds", "THE BLOCK / BLOCK IT"),
-          (24.0, D, "End card", "Replay of the block, then the end card", "DON'T CATCH IT. / STOP IT.")]
+SCENES = [(0.0, 1.2, "Hook", "Freeze: catcher set, runner off third, the ball a few feet from the plate", "ONE BALL IN THE DIRT. / ONE RUN."),
+          (1.2, 4.2, "Setup", "The runner, a fast cut, then the pitch bounces in slow motion", "THE SETUP / RUNNER ON 3RD - 1 OUT"),
+          (4.2, 7.4, "Escalation", "Close on the glove: the reach most people expect (red line), then a hard push in", "MOST PEOPLE GET THIS WRONG"),
+          (7.4, 11.6, "Punchline", "Drop, knees, chin down, glove between the legs, body square; the ball dies in front", "THE BLOCK / BLOCK IT"),
+          (11.6, D, "CTA", "Slow-motion replay, the runner holds, end card", "DON'T CATCH IT. / STOP IT.")]
 if __name__ == "__main__":
     cc = {"duration": D, "shots": {"list": SHOTS}, "pins": PINS, "gauge": []}
     h = c.page(CSS, "How a catcher blocks a ball in the dirt", script=True).replace('<script src="assets/gsap.min.js"></script>',
