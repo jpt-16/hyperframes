@@ -13,3 +13,4 @@ assets/bed.wav
 *.full.wav
 *.test.m4a
 chunks/
+rr*.log
