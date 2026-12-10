@@ -1,0 +1,325 @@
+{
+ "duration": 27.92,
+ "lines": [
+  {
+   "i": 0,
+   "id": "v1",
+   "text": "Ground ball to short. Runner breaking from first. Second base has one job.",
+   "spoken": "Ground ball to short. Runner breaking from first. Second base has one job.",
+   "t0": 2.0,
+   "t1": 7.09,
+   "words": [
+    {
+     "w": "Ground",
+     "t0": 2.044,
+     "t1": 2.319
+    },
+    {
+     "w": "ball",
+     "t0": 2.394,
+     "t1": 2.669
+    },
+    {
+     "w": "to",
+     "t0": 2.719,
+     "t1": 2.794
+    },
+    {
+     "w": "short.",
+     "t0": 2.894,
+     "t1": 3.419
+    },
+    {
+     "w": "Runner",
+     "t0": 3.594,
+     "t1": 3.894
+    },
+    {
+     "w": "breaking",
+     "t0": 3.944,
+     "t1": 4.319
+    },
+    {
+     "w": "from",
+     "t0": 4.369,
+     "t1": 4.519
+    },
+    {
+     "w": "first.",
+     "t0": 4.594,
+     "t1": 5.219
+    },
+    {
+     "w": "Second",
+     "t0": 5.419,
+     "t1": 5.719
+    },
+    {
+     "w": "base",
+     "t0": 5.769,
+     "t1": 6.044
+    },
+    {
+     "w": "has",
+     "t0": 6.094,
+     "t1": 6.244
+    },
+    {
+     "w": "one",
+     "t0": 6.319,
+     "t1": 6.519
+    },
+    {
+     "w": "job.",
+     "t0": 6.569,
+     "t1": 7.123
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "id": "v2",
+   "text": "Most people think he catches it, then turns. Watch his feet instead.",
+   "spoken": "Most people think he catches it, then turns. Watch his feet instead.",
+   "t0": 8.0,
+   "t1": 12.11,
+   "words": [
+    {
+     "w": "Most",
+     "t0": 8.062,
+     "t1": 8.287
+    },
+    {
+     "w": "people",
+     "t0": 8.337,
+     "t1": 8.662
+    },
+    {
+     "w": "think",
+     "t0": 8.712,
+     "t1": 8.837
+    },
+    {
+     "w": "he",
+     "t0": 8.862,
+     "t1": 8.937
+    },
+    {
+     "w": "catches",
+     "t0": 8.987,
+     "t1": 9.412
+    },
+    {
+     "w": "it,",
+     "t0": 9.462,
+     "t1": 9.562
+    },
+    {
+     "w": "then",
+     "t0": 9.637,
+     "t1": 9.812
+    },
+    {
+     "w": "turns.",
+     "t0": 9.887,
+     "t1": 10.637
+    },
+    {
+     "w": "Watch",
+     "t0": 10.837,
+     "t1": 11.112
+    },
+    {
+     "w": "his",
+     "t0": 11.137,
+     "t1": 11.262
+    },
+    {
+     "w": "feet",
+     "t0": 11.337,
+     "t1": 11.512
+    },
+    {
+     "w": "instead.",
+     "t0": 11.562,
+     "t1": 12.138
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "id": "v3",
+   "text": "His feet move before the ball arrives. Catch, touch the bag, throw. One motion, with the runner bearing down.",
+   "spoken": "His feet move before the ball arrives. Catch, touch the bag, throw. One motion, with the runner bearing down.",
+   "t0": 16.0,
+   "t1": 22.779,
+   "words": [
+    {
+     "w": "His",
+     "t0": 16.048,
+     "t1": 16.198
+    },
+    {
+     "w": "feet",
+     "t0": 16.273,
+     "t1": 16.498
+    },
+    {
+     "w": "move",
+     "t0": 16.548,
+     "t1": 16.773
+    },
+    {
+     "w": "before",
+     "t0": 16.823,
+     "t1": 17.048
+    },
+    {
+     "w": "the",
+     "t0": 17.073,
+     "t1": 17.123
+    },
+    {
+     "w": "ball",
+     "t0": 17.173,
+     "t1": 17.448
+    },
+    {
+     "w": "arrives.",
+     "t0": 17.498,
+     "t1": 18.323
+    },
+    {
+     "w": "Catch,",
+     "t0": 18.498,
+     "t1": 18.848
+    },
+    {
+     "w": "touch",
+     "t0": 18.948,
+     "t1": 19.198
+    },
+    {
+     "w": "the",
+     "t0": 19.248,
+     "t1": 19.323
+    },
+    {
+     "w": "bag,",
+     "t0": 19.373,
+     "t1": 19.698
+    },
+    {
+     "w": "throw.",
+     "t0": 19.798,
+     "t1": 20.473
+    },
+    {
+     "w": "One",
+     "t0": 20.648,
+     "t1": 20.848
+    },
+    {
+     "w": "motion,",
+     "t0": 20.898,
+     "t1": 21.323
+    },
+    {
+     "w": "with",
+     "t0": 21.373,
+     "t1": 21.498
+    },
+    {
+     "w": "the",
+     "t0": 21.498,
+     "t1": 21.573
+    },
+    {
+     "w": "runner",
+     "t0": 21.648,
+     "t1": 21.923
+    },
+    {
+     "w": "bearing",
+     "t0": 21.998,
+     "t1": 22.323
+    },
+    {
+     "w": "down.",
+     "t0": 22.373,
+     "t1": 22.816
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "id": "v4",
+   "text": "The turn starts before the catch. Send this to your second baseman.",
+   "spoken": "The turn starts before the catch. Send this to your second baseman.",
+   "t0": 24.0,
+   "t1": 27.923,
+   "words": [
+    {
+     "w": "The",
+     "t0": 24.05,
+     "t1": 24.125
+    },
+    {
+     "w": "turn",
+     "t0": 24.2,
+     "t1": 24.5
+    },
+    {
+     "w": "starts",
+     "t0": 24.55,
+     "t1": 24.9
+    },
+    {
+     "w": "before",
+     "t0": 24.95,
+     "t1": 25.2
+    },
+    {
+     "w": "the",
+     "t0": 25.225,
+     "t1": 25.3
+    },
+    {
+     "w": "catch.",
+     "t0": 25.375,
+     "t1": 26.025
+    },
+    {
+     "w": "Send",
+     "t0": 26.225,
+     "t1": 26.45
+    },
+    {
+     "w": "this",
+     "t0": 26.5,
+     "t1": 26.7
+    },
+    {
+     "w": "to",
+     "t0": 26.75,
+     "t1": 26.8
+    },
+    {
+     "w": "your",
+     "t0": 26.85,
+     "t1": 26.975
+    },
+    {
+     "w": "second",
+     "t0": 27.05,
+     "t1": 27.35
+    },
+    {
+     "w": "baseman.",
+     "t0": 27.4,
+     "t1": 28.045
+    }
+   ]
+  }
+ ]
+}

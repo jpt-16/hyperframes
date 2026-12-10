@@ -19,7 +19,8 @@ from audio import SR
 P = json.load(open(os.path.join(HERE, "assets", "play.json")))
 PLN = json.load(open(os.path.join(HERE, "tools", "plan.json")))
 DP = PLN["dp"]                                                          # tf fielded, tr1 the short throw, ta the catch at second, tr2 the throw to first, ta2 the catch at first
-D = 29.0
+TM = json.load(open(os.path.join(HERE, "assets", "vo", "timing.json")))
+D = round(TM["duration"] + 0.04, 2)                                    # the video ends right after the last word
 Y, CYAN, WHITE, HOT, MUTED, GREEN, RED, AMBER = "#FFD84D", "#56D1FF", "#F4F6F8", "#FF6A3D", "#AEB8C6", "#3DD68C", "#FF4D4D", "#FFB547"
 BLUE = "#4DA3FF"
 TF, TR1, TA, TR2, TA2 = DP["tf"], DP["tr1"], DP["ta"], DP["tr2"], DP["ta2"]
@@ -66,8 +67,8 @@ shot(16.0, 18.5, "world", [16.0, 18.5], [2.35, 2.85], dpt=DT, **BASE, **CM("BAGW
 shot(18.5, 21.2, "follow2", [18.5, 21.2], [2.7, 3.2], dpt=DT, streak=1, **BASE, **CM("FOOT", f0=36, f1=32))
 shot(21.2, 24.0, "world", [21.2, 24.0], [3.1, 3.75], dpt=DT, streak=1, **BASE, **CM("SIDE", f0=40, f1=34))
 # 24-29 s: the replay, then the end card
-shot(24.0, 27.2, "world", [24.0, 27.2], [2.3, 3.75], dpt=DT, streak=1, **BASE, **CM("WIDEDP"))
-shot(27.2, D, "world", [27.2, D], [3.75, 3.95], dpt=DT, **BASE, **CM("WIDEDP", c0=[-12, 11, -148], c1=[-16, 12, -150]))
+shot(24.0, 26.4, "world", [24.0, 26.4], [2.3, 3.75], dpt=DT, streak=1, **BASE, **CM("WIDEDP"))
+shot(26.4, D, "world", [26.4, D], [3.75, 3.95], dpt=DT, **BASE, **CM("WIDEDP", c0=[-12, 11, -148], c1=[-16, 12, -150]))
 for x, y in zip(SHOTS, SHOTS[1:]): assert abs(x["b"] - y["a"]) < 1e-3 and x["b"] > x["a"], (x, y)
 CUTS = [x["a"] for x in SHOTS[1:]]
 
@@ -108,17 +109,27 @@ tag("g2t", 16.0, 24.0, "THE TURN")
 chip("k4", 16.0, 24.0, "ONE MOTION", 1540, "sm gr")
 VBRAND = round(D - 1.4, 2)
 title("t5", 24.0, D, [("The turn starts", ""), ("before the ball.", "yl")], 300, "hook")
-spd("s2", 24.0, 27.2, "SLOW MOTION")
+spd("s2", 24.0, 26.4, "SLOW MOTION")
 
 # ---------------------------------------------------------------- captions (silent build: timed to a natural read of the script, starting at each section's window; retime to the voiceover when it arrives)
 KEY = {"short", "first", "job", "catches", "feet", "instead", "move", "before", "arrives", "touch", "throw", "motion", "bearing", "starts", "catch", "baseman"}
 CAPT = [(0.0, 2.0, "Runner on first. One out.")]                   # frame 0: the small hook caption
-SCRIPT = [(2.1, 3.9, "Ground ball to short."), (4.0, 5.9, "Runner breaking from first."), (6.0, 8.0, "Second base has one job."),
-          (8.1, 9.7, "Most people think he catches it,"), (9.8, 11.4, "then turns."), (12.0, 14.2, "Watch his feet instead."),
-          (16.1, 18.2, "His feet move before the ball arrives."), (18.4, 19.4, "Catch,"), (19.5, 20.5, "touch the bag,"), (20.6, 21.6, "throw."),
-          (21.9, 22.7, "One motion,"), (22.8, 24.0, "with the runner bearing down."),
-          (24.1, 26.0, "The turn starts before the catch."), (26.2, 28.8, "Send this to your second baseman.")]
-CAPT += SCRIPT
+for ln in TM["lines"]:                                              # captions follow the voiceover's word times: balanced chunks of 2-4 words per sentence
+    wd, parts = ln["words"], []
+    toks = ln["text"].split(); assert len(toks) == len(wd), ln["id"]
+    for n_, w_ in enumerate(wd): w_["w"] = toks[n_]
+    sent, cur = [], []
+    for n, w in enumerate(wd):
+        cur.append(n)
+        if w["w"].endswith((".", "!", "?", ",")) or n == len(wd) - 1: sent.append(cur); cur = []
+    for sn in sent:
+        k_ = -(-len(sn) // 4); size = len(sn) / k_
+        import math; parts += [sn[math.ceil(i * size - 1e-9):math.ceil((i + 1) * size - 1e-9)] for i in range(k_)]
+    last = ln is TM["lines"][-1]
+    for pi, ch in enumerate(parts):
+        a_ = wd[ch[0]]["t0"] - 0.05
+        b_ = wd[parts[pi + 1][0]]["t0"] - 0.05 if pi + 1 < len(parts) else (D if last else min(ln["t1"] + 0.3, TM["lines"][TM["lines"].index(ln) + 1]["t0"] - 0.04))
+        CAPT.append((round(a_, 3), round(b_, 3), " ".join(wd[n]["w"].rstrip(",.") for n in ch)))
 for k, (a, b, txt) in enumerate(CAPT):
     cid = f"cap{k}"; ws = txt.replace("'", "’").split(); sp = []
     for n, w in enumerate(ws):

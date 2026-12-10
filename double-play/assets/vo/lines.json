@@ -1,0 +1,318 @@
+[
+ {
+  "i": 0,
+  "id": "v1",
+  "text": "Ground ball to short. Runner breaking from first. Second base has one job.",
+  "spoken": "Ground ball to short. Runner breaking from first. Second base has one job.",
+  "dur": 5.141,
+  "words": [
+   {
+    "w": "Ground",
+    "start": 0.062,
+    "end": 0.337
+   },
+   {
+    "w": "ball",
+    "start": 0.412,
+    "end": 0.687
+   },
+   {
+    "w": "to",
+    "start": 0.737,
+    "end": 0.812
+   },
+   {
+    "w": "short.",
+    "start": 0.912,
+    "end": 1.437
+   },
+   {
+    "w": "Runner",
+    "start": 1.612,
+    "end": 1.912
+   },
+   {
+    "w": "breaking",
+    "start": 1.962,
+    "end": 2.337
+   },
+   {
+    "w": "from",
+    "start": 2.387,
+    "end": 2.537
+   },
+   {
+    "w": "first.",
+    "start": 2.612,
+    "end": 3.237
+   },
+   {
+    "w": "Second",
+    "start": 3.437,
+    "end": 3.737
+   },
+   {
+    "w": "base",
+    "start": 3.787,
+    "end": 4.062
+   },
+   {
+    "w": "has",
+    "start": 4.112,
+    "end": 4.262
+   },
+   {
+    "w": "one",
+    "start": 4.337,
+    "end": 4.537
+   },
+   {
+    "w": "job.",
+    "start": 4.587,
+    "end": 5.141
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "id": "v2",
+  "text": "Most people think he catches it, then turns. Watch his feet instead.",
+  "spoken": "Most people think he catches it, then turns. Watch his feet instead.",
+  "dur": 4.16,
+  "words": [
+   {
+    "w": "Most",
+    "start": 0.084,
+    "end": 0.309
+   },
+   {
+    "w": "people",
+    "start": 0.359,
+    "end": 0.684
+   },
+   {
+    "w": "think",
+    "start": 0.734,
+    "end": 0.859
+   },
+   {
+    "w": "he",
+    "start": 0.884,
+    "end": 0.959
+   },
+   {
+    "w": "catches",
+    "start": 1.009,
+    "end": 1.434
+   },
+   {
+    "w": "it,",
+    "start": 1.484,
+    "end": 1.584
+   },
+   {
+    "w": "then",
+    "start": 1.659,
+    "end": 1.834
+   },
+   {
+    "w": "turns.",
+    "start": 1.909,
+    "end": 2.659
+   },
+   {
+    "w": "Watch",
+    "start": 2.859,
+    "end": 3.134
+   },
+   {
+    "w": "his",
+    "start": 3.159,
+    "end": 3.284
+   },
+   {
+    "w": "feet",
+    "start": 3.359,
+    "end": 3.534
+   },
+   {
+    "w": "instead.",
+    "start": 3.584,
+    "end": 4.16
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "id": "v3",
+  "text": "His feet move before the ball arrives. Catch, touch the bag, throw. One motion, with the runner bearing down.",
+  "spoken": "His feet move before the ball arrives. Catch, touch the bag, throw. One motion, with the runner bearing down.",
+  "dur": 6.827,
+  "words": [
+   {
+    "w": "His",
+    "start": 0.059,
+    "end": 0.209
+   },
+   {
+    "w": "feet",
+    "start": 0.284,
+    "end": 0.509
+   },
+   {
+    "w": "move",
+    "start": 0.559,
+    "end": 0.784
+   },
+   {
+    "w": "before",
+    "start": 0.834,
+    "end": 1.059
+   },
+   {
+    "w": "the",
+    "start": 1.084,
+    "end": 1.134
+   },
+   {
+    "w": "ball",
+    "start": 1.184,
+    "end": 1.459
+   },
+   {
+    "w": "arrives.",
+    "start": 1.509,
+    "end": 2.334
+   },
+   {
+    "w": "Catch,",
+    "start": 2.509,
+    "end": 2.859
+   },
+   {
+    "w": "touch",
+    "start": 2.959,
+    "end": 3.209
+   },
+   {
+    "w": "the",
+    "start": 3.259,
+    "end": 3.334
+   },
+   {
+    "w": "bag,",
+    "start": 3.384,
+    "end": 3.709
+   },
+   {
+    "w": "throw.",
+    "start": 3.809,
+    "end": 4.484
+   },
+   {
+    "w": "One",
+    "start": 4.659,
+    "end": 4.859
+   },
+   {
+    "w": "motion,",
+    "start": 4.909,
+    "end": 5.334
+   },
+   {
+    "w": "with",
+    "start": 5.384,
+    "end": 5.509
+   },
+   {
+    "w": "the",
+    "start": 5.509,
+    "end": 5.584
+   },
+   {
+    "w": "runner",
+    "start": 5.659,
+    "end": 5.934
+   },
+   {
+    "w": "bearing",
+    "start": 6.009,
+    "end": 6.334
+   },
+   {
+    "w": "down.",
+    "start": 6.384,
+    "end": 6.827
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "id": "v4",
+  "text": "The turn starts before the catch. Send this to your second baseman.",
+  "spoken": "The turn starts before the catch. Send this to your second baseman.",
+  "dur": 4.075,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.08,
+    "end": 0.155
+   },
+   {
+    "w": "turn",
+    "start": 0.23,
+    "end": 0.53
+   },
+   {
+    "w": "starts",
+    "start": 0.58,
+    "end": 0.93
+   },
+   {
+    "w": "before",
+    "start": 0.98,
+    "end": 1.23
+   },
+   {
+    "w": "the",
+    "start": 1.255,
+    "end": 1.33
+   },
+   {
+    "w": "catch.",
+    "start": 1.405,
+    "end": 2.055
+   },
+   {
+    "w": "Send",
+    "start": 2.255,
+    "end": 2.48
+   },
+   {
+    "w": "this",
+    "start": 2.53,
+    "end": 2.73
+   },
+   {
+    "w": "to",
+    "start": 2.78,
+    "end": 2.83
+   },
+   {
+    "w": "your",
+    "start": 2.88,
+    "end": 3.005
+   },
+   {
+    "w": "second",
+    "start": 3.08,
+    "end": 3.38
+   },
+   {
+    "w": "baseman.",
+    "start": 3.43,
+    "end": 4.075
+   }
+  ]
+ }
+]
