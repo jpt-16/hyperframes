@@ -113,7 +113,7 @@ spd("s2", 24.0, 26.4, "SLOW MOTION")
 
 # ---------------------------------------------------------------- captions (silent build: timed to a natural read of the script, starting at each section's window; retime to the voiceover when it arrives)
 KEY = {"short", "first", "job", "catches", "feet", "instead", "move", "before", "arrives", "touch", "throw", "motion", "bearing", "starts", "catch", "baseman"}
-CAPT = [(0.0, 2.0, "Runner on first. One out.")]                   # frame 0: the small hook caption
+CAPT = [(0.0, 1.9, "Runner on first. One out.")]                   # frame 0: the small hook caption
 for ln in TM["lines"]:                                              # captions follow the voiceover's word times: balanced chunks of 2-4 words per sentence
     wd, parts = ln["words"], []
     toks = ln["text"].split(); assert len(toks) == len(wd), ln["id"]
