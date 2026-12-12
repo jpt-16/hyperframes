@@ -209,7 +209,7 @@ function makePlayer(kit, { glove = false, catcher = false, helmet = false, bat =
   const hat = new THREE.Mesh(new THREE.SphereGeometry(0.385, 20, 12, 0, Math.PI * 2, 0, Math.PI * (helmet || catcher ? 0.6 : 0.5)), cap);
   hat.position.y = 0.34; hat.castShadow = true; neck.add(hat);
   const bill = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.04, 16, 1, false, -Math.PI / 2, Math.PI), cap); bill.position.set(0, 0.36, 0.26); neck.add(bill);
-  if (catcher) { const mask = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.62, 0.12), M(0x23262b, 0.4)); mask.position.set(0, 0.28, 0.36); neck.add(mask); }
+  let maskM = null; if (catcher) { const mask = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.62, 0.12), M(0x23262b, 0.4)); mask.position.set(0, 0.28, 0.36); neck.add(mask); maskM = mask; }
   const limbs = {};
   for (const s of [-1, 1]) {   // s = -1 right, +1 left (figure faces +z, so its right is -x)
     const sh = new THREE.Group(); sh.position.set(s * 0.74, 1.62, 0); spine.add(sh);
@@ -234,7 +234,7 @@ function makePlayer(kit, { glove = false, catcher = false, helmet = false, bat =
     const b = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.045, 2.8, 10), M(0xb8834e, 0.5)); b.position.y = 1.3; b.castShadow = true;
     const holder = new THREE.Group(); holder.add(b); limbs.handR.add(holder); limbs.bat = holder;
   }
-  return { root, pelvis, spine, neck, ...limbs, mats: { jersey, pants, cap, skin, legR, hipM, foreM } };
+  return { root, pelvis, spine, neck, maskM, ...limbs, mats: { jersey, pants, cap, skin, legR, hipM, foreM } };
 }
 // a pose: angles in degrees. flex = forward, abd = out to the side, twist = about the vertical
 const D2R = Math.PI / 180;
@@ -2256,7 +2256,7 @@ function setCover(s, v, t) {
   COVARROW.set(v3(), v3(), 0, 0);
 }
 // cameras that follow a player or the ball
-const followTgt = (who) => who === "ball" ? BB.position.clone() : who === "mitt" ? wpos(C.handL) : who === "catcher" ? wpos(C.pelvis) : who === "runner" ? wpos(R.pelvis) : wpos(FP[who] ? FP[who].pelvis : SSP.pelvis);
+const followTgt = (who) => who === "ball" ? BB.position.clone() : who === "mitt" ? wpos(C.handL) : who === "catcher" ? wpos(C.pelvis) : who === "runner" ? wpos(R.pelvis) : who === "batter" ? wpos(batter.pelvis) : who === "runner2" ? wpos(R2.pelvis) : wpos(FP[who] ? FP[who].pelvis : SSP.pelvis);
 CAMS.follow2 = (u, t, s) => { const g = followTgt(s.who); return [g.clone().add(A(s.off)), g.clone().add(A(s.lo ?? [0, 0, 0])), lerp(s.f0 ?? 40, s.f1 ?? s.f0 ?? 40, easeIO(u))]; };
 CAMS.chase = (u, t, s) => { const id = s.play, th = throwOf(id), tr = PLAN[id].tr, k = clamp(t - tr, 0, th.T), b = throwPos(th, k), d = th.p1.clone().sub(th.p0).normalize();
   const cpos = b.clone().addScaledVector(d, -(s.back ?? 7)).add(v3(0, s.rise ?? 2.2, 0)).add(hz(d).cross(v3(0, 1, 0)).normalize().multiplyScalar(s.side ?? 2.5));
@@ -2470,6 +2470,101 @@ function setSceneC(t, s, v) {
   BGLOW.position.copy(BB.position); BGLOW.material.opacity = s.bglow ? 0.9 : 0;
   SUP = 0.5; KNOW = t;
 }
+
+// ================================================================== the catcher's-balk myth: the detached mask, runners on 1st and 2nd, the catcher's box, the intentional walk, the walk signal
+// s.k = { kind: "scoop" | "ibb" | "walk" | "rest", ... }.  scoop: t = 0 is the moment the mask touches the loose ball; ibb: t = 0 is the pitcher's release.
+const MASKP = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.62, 0.12), C.maskM.material); MASKP.castShadow = true; MASKP.visible = false; scene.add(MASKP);
+const KBOX = new THREE.Group(); KBOX.visible = false; scene.add(KBOX);
+const KBOX_L = [0, 1, 2, 3].map(() => { const m = new THREE.Mesh(new THREE.BoxGeometry(1, 0.04, 0.14), glowM(0xffd84d, 0.95)); m.renderOrder = 8; KBOX.add(m); return m; });
+const REDRING = ringM(0xff4d4d, 0.95, 2.2, 0.12); REDRING.rotation.x = Math.PI / 2; scene.add(REDRING);
+const UWALK = { drop: -0.5, lean: 8, nod: -2, hipL: [14, 8], hipR: [14, 8], knL: 20, knR: 20, shL: [10, 8, 0], elL: 30, shR: [24, 88, 0], elR: 8 };   // the umpire's right arm out toward first
+const K_CP = v3(1.0, 0.12, 1.8), K_TB = -0.30, K_F0 = CPITCH.cdirt.bounce_t;
+function kBall(t) {                                                   // the pitch in the dirt, a short skip, then it rolls to rest where the mask lands
+  if (t < K_TB) return pathAt(CPITCH.cdirt.path, Math.max(0, t - K_TB + K_F0));
+  const u = clamp((t - K_TB) / -K_TB, 0, 1), B = V(CPITCH.cdirt.bounce), e = 1 - (1 - u) * (1 - u);
+  return v3(lerp(B.x, K_CP.x, e), K_CP.y + 0.9 * Math.abs(Math.sin(Math.PI * u * 2)) * (1 - u) * (u > 0 ? 1 : 0), lerp(B.z, K_CP.z, e));
+}
+const KSPR = (u) => 28.5 * (Math.max(0, u) - 0.62 * (1 - Math.exp(-Math.max(0, u) / 0.62)));
+const K_LEAD1 = FIRSTB.clone().addScaledVector(TO_2ND, 13), K_DIR23 = BAG3.clone().sub(BAG2).normalize(), K_LEAD2 = BAG2.clone().addScaledVector(K_DIR23, 12);
+function kRun(P, from, to, t, t0) {                                  // from his lead to the next bag: stands, runs, stands on the bag
+  const L = from.distanceTo(to), d = to.clone().sub(from).normalize(), sg = Math.min(L, KSPR(t - t0));
+  P.root.visible = true; P.root.position.copy(from).addScaledVector(d, sg); P.root.rotation.set(0, Math.atan2(d.x, d.z), 0, "YXZ");
+  const q = t < t0 ? XPOSE.lead : sg >= L - 0.01 ? { ...STAND, lean: 12, nod: -4, look: 0 } : runPose((sg / 11) % 1, clamp(sg / 24, 0.3, 1));
+  applyPose(P, q); groundFix(P, 0.07, [P.ftL, P.ftR]);
+}
+const K_SC = { drop: -2.05, lean: 62, nod: -14, hipL: [92, 22], hipR: [96, 26], knL: 128, knR: 128, ankL: 40, ankR: 40, shL: [40, 24, 0], elL: 40, shR: [50, -4, 0], elR: 30 };
+const K_MO = v3(-0.3, -0.09, 0);                                    // the mask's centre relative to the hand that holds it
+function poseCScoop(t) {                                             // he lunges to his right (toward first), takes his mask off and sweeps it over the ball
+  const w = smooth((t + 0.45) / 0.35), f = smooth((t + 0.3) / 0.3);
+  C.root.position.set(lerp(0.3, 0.75, w), 0, lerp(3.0, 2.45, w)); C.root.rotation.set(0, lerp(Math.PI, Math.PI - 0.35, w), 0);
+  applyPose(C, mixPose(CPOSE.set, K_SC, w)); C.root.updateMatrixWorld(true);
+  const rest = wpos(C.handR), over = K_CP.clone().add(v3(0, 0.2, 0)).sub(K_MO);
+  ikBlend(C, "R", rest.clone().lerp(over, f), v3(0.5, 0.2, 0.6).normalize(), f);
+  C.root.updateMatrixWorld(true);
+  C.maskM.visible = t < -0.8; MASKP.visible = t >= -0.8;
+  MASKP.position.copy(wpos(C.handR)).add(K_MO); MASKP.rotation.set(-Math.PI / 2 * f, 0, 0);
+}
+function setSceneK(t, s, v) {
+  BB.scale.set(1, 1, 1);
+  setLab(false); for (const P of Object.values(PLATES)) P.g.visible = false;
+  BOARD.visible = false; COACH.root.visible = false; HAND.root.visible = false; C_FORE_M.visible = true; HAND.fore.visible = false; RING_OP = 0; ZONE.visible = false; MARK.visible = MARKR.visible = false; CHASE.visible = false;
+  GHOSTS.forEach((m) => (m.visible = false)); TR_KNOB.set([]); TR_TIP.set([]); TR_KNOB2.set([]); AR_INTENT.set(v3(), v3(), 0, 0); AR_STRAIGHT.set(v3(), v3(), 0, 0);
+  HIPRING.visible = HIPHALO.visible = false; ROT.visible = false; barrelHL.material.opacity = 0; KNOBHL.material.opacity = 0; ROTARC.visible = false; ELBOWGLOW.material.opacity = 0;
+  F_REAR.set(v3(), v3(0, 1, 0), 0, 0); F_LEAD.set(v3(), v3(0, 1, 0), 0, 0); SEP.visible = false; RANGE.visible = false; COVRING.visible = false; COVARROW.set(v3(), v3(), 0, 0);
+  for (const id of Object.keys(ROUTE)) ROUTE[id].set([]);
+  for (const b of Object.values(BONES)) b.forEach((m) => (m.visible = false)); for (const j of Object.values(JOINTS)) j.forEach((m) => (m.visible = false));
+  U1.root.position.set(70, 0, -56); U1.root.rotation.y = Math.atan2(-70, 56); applyPose(U1, { drop: -0.7, lean: 26, nod: -6, hipL: [40, 16], hipR: [40, 16], knL: 48, knR: 48, shL: [30, 12, 0], elL: 50, shR: [30, 12, 0], elR: 50 });
+  ump.root.position.set(0.5, 0, 6.0); ump.root.rotation.y = Math.PI; applyPose(ump, U_SET); ump.root.visible = !s.noump;
+  R.root.visible = false; R2.root.visible = false; MASKP.visible = false; C.maskM.visible = true; REDRING.visible = false; KBOX.visible = false; BB.visible = true;
+  STREAK.forEach((m) => (m.visible = false)); FLASH.material.opacity = 0; BGLOW.material.opacity = 0;
+  const kk = s.k, kind = kk.kind;
+  for (const [k, p] of Object.entries(HD)) { poseIdle(p, v3(homeD[k][0], 0, homeD[k][1]), v3(0, 0, 0)); }
+  poseIdle(B1P, START.b1, v3(0, 0, 0));
+  poseIdle(SSP, v3(-27, 0, -114), v3(0, 0, 0)); poseIdle(B2P, v3(26, 0, -116), v3(0, 0, 0));
+  batter.root.visible = true; BAT.visible = true; dressHitter("B");
+  let bp = v3(0, 3, -30);
+  if (kind === "scoop") {
+    posePitcher(t - K_TB + K_F0); pitcher.root.visible = true;
+    poseHitter("B", -1.5, t, t < K_TB ? kBall(t) : v3(0, 3, -30));
+    poseCScoop(t);
+    bp = kBall(t); BB.position.copy(bp);
+    if (kk.runners) {
+      const tr = t - (kk.rt ?? 0.0);
+      kRun(R2, K_LEAD1, BAG2, tr, 0.3);
+      kRun(R, K_LEAD2, BAG3, tr, 0.3);
+    }
+  } else if (kind === "ibb") {
+    posePitcher(t); pitcher.root.visible = true;
+    poseHitter("B", -1.5, t, v3(0, 3, -30));
+    const w = smooth((t + 0.8) / 0.55);
+    C.root.position.set(lerp(0.15, 3.9, w), 0, 3.0); C.root.rotation.set(0, Math.PI, 0);
+    applyPose(C, mixPose(CPOSE.set, CPOSE.point, w)); groundFix(C, 0.07, [C.ftL, C.ftR]);
+    if (t < 0) bp = ballInFingers(); else bp = ballInFingers().lerp(v3(4.2, 3.0, 2.2), clamp(t / 0.4, 0, 1));
+    BB.position.copy(bp);
+  } else if (kind === "walk") {
+    posePitcher(-1.35); pitcher.root.visible = true;
+    C.root.position.set(0.15, 0, 3.0); C.root.rotation.set(0, Math.PI, 0); applyPose(C, CPOSE.stand); groundFix(C, 0.07, [C.ftL, C.ftR]);
+    const uw = smooth((t - (kk.sig ?? 0.2)) / 0.35); applyPose(ump, mixPose(U_SET, UWALK, uw)); groundFix(ump, 0.07, [ump.ftL, ump.ftR]);
+    poseHitter("B", -1.5, t, FIRSTB.clone());
+    const j = smooth((t - (kk.go ?? 0.9)) / 0.01);
+    if (t > (kk.go ?? 0.9)) {                                         // ball four: he drops the bat and trots to first
+      BAT.visible = false; const a = v3(-3.2, 0, -0.4), d = FIRSTB.clone().sub(a), L = d.length(); d.normalize();
+      const sg = Math.min(L, KSPR((t - (kk.go ?? 0.9)) * 0.8) * 0.7); batter.root.position.copy(a).addScaledVector(d, sg); batter.root.rotation.set(0, Math.atan2(d.x, d.z), 0, "YXZ");
+      applyPose(batter, sg >= L - 0.01 ? { ...STAND } : runPose((sg / 11) % 1, 0.55)); groundFix(batter, 0.07, [batter.ftL, batter.ftR]); }
+    BB.visible = false;
+  } else { posePitcher(-1.35); C.root.position.set(0.15, 0, 3.0); C.root.rotation.set(0, Math.PI, 0); applyPose(C, CPOSE.set); poseHitter("B", -1.5, t, v3(0, 3, -30)); }
+  // the catcher's box on the ground (a chalk-yellow outline that draws itself), a ring on the pitcher, a red ring on the catcher
+  const bw = winOp(v, s.box, 0.2);
+  if (bw > 0.01) {
+    KBOX.visible = true; const x0 = -1.79, x1 = 1.79, z0 = 0.35, z1 = 8.35, g = smooth((v - s.box[0]) / (s.boxd ?? 0.6)), W = x1 - x0, Hh = z1 - z0;
+    [[0, (x0 + x1) / 2, z0, W, 0, 1], [1, (x0 + x1) / 2, z1, W, 0, 1], [2, x0, (z0 + z1) / 2, Hh, Math.PI / 2, 1], [3, x1, (z0 + z1) / 2, Hh, Math.PI / 2, 1]].forEach(([i, x, z, len, ry]) => { const m = KBOX_L[i]; m.position.set(x, 0.05, z); m.rotation.y = ry; m.scale.set(len * g, 1, 1); m.material.opacity = 0.95 * bw; });
+  }
+  if (s.hiP) { const o = winOp(v, s.hiP, 0.2); COVRING.visible = o > 0.01; COVRING.position.copy(RUB).add(v3(0, 0.2 - MOUND_H, 0)); COVRING.material.opacity = 0.95 * o; COVRING.scale.setScalar(1.15 + 0.05 * Math.sin(v * 8)); }
+  if (s.redC) { const o = winOp(v, s.redC, 0.2); REDRING.visible = o > 0.01; const cp = C.root.position; REDRING.position.set(cp.x, 0.18, cp.z); REDRING.material.opacity = 0.95 * o; REDRING.scale.setScalar(1.0 + 0.05 * Math.sin(v * 8)); }
+  setArrows(s, v);
+  BB.quaternion.setFromAxisAngle(v3(1, 0, 0), t * 24); BGLOW.position.copy(BB.position); BGLOW.material.opacity = s.bglow ? 0.9 : 0;
+  SUP = 0.5; KNOW = t;
+}
 CAMS.pride = (u, t, s) => { const id = s.pid, k = clamp(t + cflight(id), 0, cflight(id)), b = cBall(id, t), o = A(s.off ?? [-0.9, 0.5, -2.4]);
   const ahead = cBall(id, Math.min(0, t + 0.12)); return [b.clone().add(o), ahead.clone().lerp(v3(0.3, 2.6, 2.4), smooth((k - cflight(id) + 0.25) / 0.2)), lerp(s.f0 ?? 36, s.f1 ?? s.f0 ?? 36, easeIO(u))]; };
 CAMS.schase = (u, t, s) => { const S = stealPlan(), k = clamp(t, S_REL, S.tTag), b = stealThrow(k), d = S.p1.clone().sub(S.p0).normalize();       // rides behind the throw
@@ -2618,7 +2713,7 @@ function renderAt(v) {
     if (w < 2 || h < 2) return;
     BB2.visible = false; R2.root.visible = false; BGLOW2.material.opacity = 0; EYES.visible = false; TR_EXP.forEach((T) => T.set([]));
     if (sh.room) { renderClips(th, sh); setRoom(th, sh); }
-    else (sh.c ? setSceneC : sh.gym ? setSceneG : sh.film ? setSceneF : (sh.hit || (sh.who && !(sh.who in FP) && !["ball", "mitt", "catcher", "runner"].includes(sh.who))) ? setSceneH : setSceneS)(th, sh, v);
+    else (sh.k ? setSceneK : sh.c ? setSceneC : sh.gym ? setSceneG : sh.film ? setSceneF : (sh.hit || (sh.who && !(sh.who in FP) && !["ball", "mitt", "catcher", "runner"].includes(sh.who))) ? setSceneH : setSceneS)(th, sh, v);
     view(CAMS[sh.cam](u, th, sh, v), sh, w / h);
     if (!sh.room) tellRing(RING_OP, cam);
     if (sh.ballhand) { const L = A(sh.l); ballInHand(L.clone().add(v3(0, -0.42, 0)), cam.position, sh.roll ?? 0); }
@@ -2640,6 +2735,6 @@ let last = -1;
 function seek(time) { if (time === last) return; last = time; renderAt(time); }
 window.addEventListener("hf-seek", (e) => seek(e.detail.time));
 window.__fieldRender = renderAt;
-window.__dbg = { dpPlan, BB2, EYES, TR_EXP, lookEyes, setSceneF, STY, BAL: () => BAL_STATE, BB, BGLOW, CAMS, setSceneH, setSceneG, BUILD, poseHitter, ROOT, C, cam, setSceneS, setSceneC, stealPlan, blockPlan, poseCRecv, poseCSteal, poseB2Steal, CPOSE, TAG_PT, SSP, B2P, B1P, PLAN, PLAYS, poseFielder, throwOf, HG, pitcher, posePitcher, ballInFingers, pbodyAt, ARMQ, pfoot, PLEAD, PDRIVE, FOLOFF, ROOT, H0, batAt, poseHitter, setSceneH, REACH: () => REACH_ERR, BODY, catchPose, drawBoard, ZONE, MARK, ROOM, SCREEN, RT, COACH, R, TELL, ballInHand, BALL_GRIP, renderClips, setRoom, batter, BAT, HL, HR, GL, GRt, wpos, v3, setScene, fixFor, PI_, handsMid, GRIP_Q, renderer, cam, scene, frame, setBokeh, closeLights, CC, C, ump };
+window.__dbg = { setSceneK, kBall, MASKP, KBOX, dpPlan, BB2, EYES, TR_EXP, lookEyes, setSceneF, STY, BAL: () => BAL_STATE, BB, BGLOW, CAMS, setSceneH, setSceneG, BUILD, poseHitter, ROOT, C, cam, setSceneS, setSceneC, stealPlan, blockPlan, poseCRecv, poseCSteal, poseB2Steal, CPOSE, TAG_PT, SSP, B2P, B1P, PLAN, PLAYS, poseFielder, throwOf, HG, pitcher, posePitcher, ballInFingers, pbodyAt, ARMQ, pfoot, PLEAD, PDRIVE, FOLOFF, ROOT, H0, batAt, poseHitter, setSceneH, REACH: () => REACH_ERR, BODY, catchPose, drawBoard, ZONE, MARK, ROOM, SCREEN, RT, COACH, R, TELL, ballInHand, BALL_GRIP, renderClips, setRoom, batter, BAT, HL, HR, GL, GRt, wpos, v3, setScene, fixFor, PI_, handsMid, GRIP_Q, renderer, cam, scene, frame, setBokeh, closeLights, CC, C, ump };
 document.fonts.ready.then(() => seek(window.__hfThreeTime || 0));
 seek(window.__hfThreeTime || 0);
