@@ -33,18 +33,18 @@ CAMS_ = dict(
     SCOOP=dict(c0=[7, 1.8, -4.5], c1=[6.4, 1.7, -4.0], l=[1.0, 0.9, 2.3], f0=30, f1=30),
     R1=dict(who="runner2", off=[10, 3.6, 8], lo=[-4, 2.0, -8], f0=40, f1=40),
     R2C=dict(who="runner", off=[10, 3.8, -8], lo=[-6, 2.0, 6], f0=40, f1=40),
-    CATM=dict(c0=[6, 3.4, -1.5], c1=[5.2, 3.4, -0.9], l=[0.7, 2.0, 2.6], f0=32, f1=32),
-    WHIP0=dict(c0=[6, 3.4, -1.5], c1=[-9, 5.2, -43], l=[0.7, 2.0, 2.6], f0=32),
+    CATM=dict(c0=[9, 4.0, -9], c1=[8, 3.8, -8], l=[0.7, 2.0, 2.6], f0=30, f1=30),
+    WHIP0=dict(c0=[9, 4.0, -9], c1=[-9, 5.2, -43], l=[0.7, 2.0, 2.6], f0=30),
     PITCH=dict(c0=[-9, 5.2, -43], c1=[-8, 5.0, -44], l=[0, 3.4, -60], f0=34, f1=36),
-    CLOSE=dict(c0=[5.8, 1.5, -1.6], c1=[4.6, 1.3, -1.2], l=[0.9, 0.6, 2.1], f0=44, f1=40),
+    CLOSE=dict(c0=[7, 1.6, -5.5], c1=[6.4, 1.5, -4.8], l=[1.0, 0.6, 2.2], f0=28, f1=26),
     OVER=dict(c0=[0, 175, -10], c1=[0, 170, -14], l=[0, 0, -82], f0=48, f1=48),
     BOXA=dict(c0=[-4, 11, -9], c1=[-3, 10, -7], l=[0, 0.5, 4.0], f0=34, f1=36),
-    BOXB=dict(c0=[7, 3.0, 9.5], c1=[6, 3.0, 8.5], l=[0.5, 2.2, 2.0], f0=36, f1=38),
+    BOXB=dict(c0=[9, 6, -8], c1=[8, 5.5, -7], l=[0.5, 0.5, 3.5], f0=36, f1=36),
     DELIV=dict(c0=[-1.8, 5.6, 9.6], c1=[-1.4, 5.4, 9.0], l=[1.0, 3.2, -34], f0=24, f1=26),
-    SPLITC=dict(c0=[8, 4.6, -5.5], c1=[7, 4.4, -5], l=[2.2, 1.6, 2.6], f0=30, f1=32),
+    SPLITC=dict(c0=[11, 5, -8], c1=[10, 4.8, -7.5], l=[1.5, 1.6, 2.6], f0=36, f1=36),
     SPLITP=dict(c0=[8, 6.5, -48], c1=[7, 6.3, -49], l=[0.2, 3.2, -60], f0=34, f1=36),
-    UMP=dict(c0=[7.5, 4.2, -5], c1=[6.5, 4.0, -4], l=[0.6, 3.6, 6.0], f0=34, f1=38),
-    JOG=dict(who="batter", off=[-12, 6, -8], lo=[0, 2, -4], f0=40, f1=40),
+    UMP=dict(c0=[12, 3.5, -2], c1=[11, 3.5, -1], l=[0.5, 3.4, 6.0], f0=30, f1=30),
+    JOG=dict(c0=[-24, 10, 12], c1=[-14, 9, 4], l=[10, 1, -30], f0=36, f1=36),
     JOGW=dict(c0=[-30, 26, 22], c1=[-26, 24, 18], l=[24, 0, -34], f0=34, f1=36),
 )
 CM = lambda k, **kw: dict(CAMS_[k], **kw)
@@ -52,17 +52,16 @@ CM = lambda k, **kw: dict(CAMS_[k], **kw)
 # 0-1.9 s  the hook: FREEZE on the catcher with his mask on the loose ball, runners on 1st and 2nd
 shot(0.0, 1.9, "world", [0.0, 1.9], [0.06, 0.06], k=SC, **CM("SCOOP", f0=36, f1=38))
 # 1.9-3.36 s  "Every runner moves up."
-shot(1.9, 2.62, "follow2", [1.9, 2.62], [0.3, 1.5], k=SC, **CM("R1"))
-shot(2.62, 3.36, "follow2", [2.62, 3.36], [0.3, 1.5], k=SC, **CM("R2C"))
+shot(1.9, 3.36, "world", [1.9, 3.36], [0.2, 2.1], k=SC, **CM("OVER"))
 # 3.36-5.04 s  "Everyone calls it a catcher's balk."
 shot(3.36, 5.04, "world", [3.36, 5.04], [0.7, 1.1], k=SC, **CM("CATM"))
 # 5.04-6.95 s  "But only a pitcher can balk." the whip to the pitcher, highlighted
 shot(5.04, 5.3, "world", [5.04, 5.3], [0.0, 0.0], k=dict(kind="rest"), **CM("WHIP0"))
 shot(5.3, 6.95, "world", [5.3, 6.95], [0.0, 0.0], k=dict(kind="rest"), hiP=[5.3, 99.0], **CM("PITCH"))
 # 6.95-9.04 s  "It's actually a detached equipment rule."  slow-motion scoop, the mask in his hand
-shot(6.95, 9.04, "world", [6.95, 9.04], [-0.7, -0.12], k=SC, **CM("CLOSE", f0=40, f1=46))
+shot(6.95, 9.04, "world", [6.95, 9.04], [-0.7, -0.12], k=SC, **CM("CLOSE"))
 # 9.04-9.95 s  "Mask touches a pitched ball,"
-shot(9.04, 9.95, "world", [9.04, 9.95], [-0.12, 0.5], k=SC, **CM("CLOSE", c0=[4.6, 1.3, -1.2], c1=[4.2, 1.2, -1.0], f0=52, f1=56))
+shot(9.04, 9.95, "world", [9.04, 9.95], [-0.12, 0.5], k=SC, **CM("CLOSE", f0=24, f1=22))
 # 9.95-11.76 s  "everyone gets a base."  ghost arrows: each runner advances one base
 ARR = [dict(a=[63.64 - 13 * 0.707, -63.64 - 13 * 0.707], b=[0, -127.28], v=[10.0, 99], dur=0.5, c=0xffd84d),
        dict(a=[-8.5, -127.28 + 8.5], b=[-63.64, -63.64], v=[10.2, 99], dur=0.5, c=0xffd84d)]
@@ -80,10 +79,10 @@ shot(17.04, 20.06, "world", [17.04, 20.06], [-0.7, -0.05], k=dict(kind="ibb"), b
 # 20.06-21.8 s  "In the majors, they just signal the walk now."
 WALK = dict(kind="walk", sig=0.15, go=1.0)
 shot(20.06, 21.8, "world", [20.06, 21.8], [0.0, 1.0], k=WALK, **CM("UMP"))
-shot(21.8, 23.1, "follow2", [21.8, 23.1], [1.0, 2.4], k=WALK, **CM("JOG"))
+shot(21.8, 23.1, "world", [21.8, 23.1], [1.0, 2.4], k=WALK, **CM("JOG"))
 shot(23.1, 24.0, "world", [23.1, 24.0], [2.4, 3.5], k=WALK, **CM("JOGW"))
 # 24.0-end  the replay (slow motion), then the end card
-shot(24.0, D, "world", [24.0, D], [-0.5, 0.35], k=SC, **CM("CLOSE", f0=40, f1=46))
+shot(24.0, D, "world", [24.0, D], [-0.5, 0.35], k=SC, **CM("CLOSE"))
 for x, y in zip(SHOTS, SHOTS[1:]): assert abs(x["b"] - y["a"]) < 1e-3 and x["b"] > x["a"], (x, y)
 CUTS = [x["a"] for x in SHOTS[1:]]
 
