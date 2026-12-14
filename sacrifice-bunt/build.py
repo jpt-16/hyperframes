@@ -38,7 +38,7 @@ CAMS_ = dict(
     OVER=dict(c0=[0, 175, -10], c1=[0, 170, -14], l=[0, 0, -82], f0=48, f1=48),
     LOW3=dict(c0=[-40, 9, -50], c1=[-36, 9, -54], l=[0, 2.6, -118], f0=36, f1=36),
     BEHIND=dict(c0=[-3, 6, 14], c1=[-2, 5.5, 11], l=[10, 2.0, -24], f0=44, f1=40),
-    CHARGE=dict(c0=[-20, 9, 18], c1=[-16, 8, 12], l=[10, 2, -22], f0=40, f1=40),
+    CHARGE=dict(c0=[-6, 5, 9], c1=[-3, 4.5, 5], l=[16, 2, -20], f0=38, f1=36),
     CHARGE2=dict(c0=[-6, 4, 6], c1=[-5, 3.8, 4], l=[12, 2.2, -14], f0=44, f1=40),
 )
 CM = lambda k, **kw: dict(CAMS_[k], **kw)
@@ -104,8 +104,8 @@ tag("g1t", 3.49, 10.5, "THE TRADE")
 chip("k1", 3.49, 5.6, "AT-BAT FOR A BASE", 1540, "sm yl")
 chip("k2", 5.64, 8.6, "BUNTER OUT AT FIRST", 1540, "sm or")
 chip("k3", 8.83, 11.3, "ONE BASE VS. ONE OUT", 1540, "sm bl")
-chip("k4", 11.44, 13.6, "2ND: SCORES ON A SINGLE", 1540, "sm yl")
-chip("k5", 13.7, 16.9, "1ST: ONLY TO 2ND", 1540, "sm yl")
+chip("k4", 11.44, 13.6, "SCORES ON A SINGLE", 1540, "sm yl")
+chip("k5", 13.7, 16.9, "ONLY TO 2ND", 1540, "sm yl")
 tag("g2t", 17.08, 24.1, "THE ARGUMENT")
 chip("k6", 19.16, 20.7, "3 OUTS PER INNING", 1540, "sm or")
 chip("k7", 20.77, 24.1, "1 OF 3 OUTS GONE", 1540, "sm or")
